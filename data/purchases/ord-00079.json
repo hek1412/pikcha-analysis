@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00079",
+  "customer": {
+    "customer_id": "cus-1023",
+    "first_name": "Клавдий",
+    "last_name": "Мамонтов",
+    "email": "izmail_1997@example.net",
+    "phone": "+79163482756",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-16715E16D5"
+  },
+  "store": {
+    "store_id": "str-16",
+    "store_name": "Большая Пикча — Магазин на ш. Гафури",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Касимов",
+      "street": "ул. Микрорайон",
+      "house": "4/2",
+      "postal_code": "937871",
+      "coordinates": {
+        "latitude": 68.629775,
+        "longitude": 61.305904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1013",
+      "name": "Бублики традиционные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 101.13,
+      "total_price": 303.39,
+      "kbju": {
+        "calories": 346.7,
+        "protein": 6.7,
+        "fat": 18.3,
+        "carbohydrates": 40.2
+      },
+      "manufacturer": {
+        "name": "ОТП Банк",
+        "country": "Россия",
+        "website": "https://zao.net",
+        "inn": "5262234073"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Булочка с маком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 32.33,
+      "total_price": 64.66,
+      "kbju": {
+        "calories": 217.9,
+        "protein": 20.1,
+        "fat": 17.2,
+        "carbohydrates": 11.3
+      },
+      "manufacturer": {
+        "name": "ЗАО «Лобанов Панова»",
+        "country": "Россия",
+        "website": "https://gk.org",
+        "inn": "2064946087"
+      }
+    },
+    {
+      "product_id": "prd-1017",
+      "name": "Торт бисквитный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 744.62,
+      "total_price": 1489.24,
+      "kbju": {
+        "calories": 135.6,
+        "protein": 18.5,
+        "fat": 19.0,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "ВО Машиноимпорт",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "8569019804"
+      }
+    },
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 530.64,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    }
+  ],
+  "total_amount": 2387.93,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Абинск",
+    "street": "ул. Озерная",
+    "house": "12",
+    "apartment": "24",
+    "postal_code": "174066"
+  },
+  "purchase_datetime": "2025-09-02T15:28:02.398328"
+}

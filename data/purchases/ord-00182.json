@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00182",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Макар",
+    "last_name": "Аксенова",
+    "email": "andronik_10@example.com",
+    "phone": "+7 324 619 36 08",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-A35C670E04"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1045",
+      "name": "Йогурт питьевой",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "бутылка",
+      "price_per_unit": 63.2,
+      "total_price": 189.6,
+      "kbju": {
+        "calories": 311.7,
+        "protein": 6.8,
+        "fat": 10.1,
+        "carbohydrates": 5.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Лаврентьев-Копылова»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6464616857"
+      }
+    },
+    {
+      "product_id": "prd-1062",
+      "name": "Бананы",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 117.45,
+      "total_price": 117.45,
+      "kbju": {
+        "calories": 178.9,
+        "protein": 9.4,
+        "fat": 7.7,
+        "carbohydrates": 59.4
+      },
+      "manufacturer": {
+        "name": "РАО «Никитина»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "0839856714"
+      }
+    },
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 150.48,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    }
+  ],
+  "total_amount": 457.53,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "purchase_datetime": "2025-09-29T05:40:02.452397"
+}

@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00200",
+  "customer": {
+    "customer_id": "cus-1008",
+    "first_name": "Казимир",
+    "last_name": "Андреев",
+    "email": "ermakovaviktorija@example.com",
+    "phone": "+75381044834",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4F972F65CD"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1099",
+      "name": "Петрушка",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "пучок",
+      "price_per_unit": 55.92,
+      "total_price": 111.84,
+      "kbju": {
+        "calories": 385.4,
+        "protein": 1.8,
+        "fat": 14.0,
+        "carbohydrates": 13.5
+      },
+      "manufacturer": {
+        "name": "ИП «Комиссаров Горбунова»",
+        "country": "Россия",
+        "website": "https://sharapova.net",
+        "inn": "9822695453"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Хлеб белый",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "булка",
+      "price_per_unit": 68.23,
+      "total_price": 136.46,
+      "kbju": {
+        "calories": 77.0,
+        "protein": 15.1,
+        "fat": 9.7,
+        "carbohydrates": 19.2
+      },
+      "manufacturer": {
+        "name": "РАО «Королева»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "5209171258"
+      }
+    },
+    {
+      "product_id": "prd-1063",
+      "name": "Апельсины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 155.26,
+      "total_price": 310.52,
+      "kbju": {
+        "calories": 323.5,
+        "protein": 10.2,
+        "fat": 14.9,
+        "carbohydrates": 4.9
+      },
+      "manufacturer": {
+        "name": "ИП «Назаров Авдеева»",
+        "country": "Россия",
+        "website": "https://russki.info",
+        "inn": "6737490232"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 96.04,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    }
+  ],
+  "total_amount": 654.86,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курск",
+    "street": "пер. Кузнецкий",
+    "house": "7/6",
+    "apartment": "16",
+    "postal_code": "028846"
+  },
+  "purchase_datetime": "2025-09-29T15:32:02.461437"
+}

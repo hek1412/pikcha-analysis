@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00196",
+  "customer": {
+    "customer_id": "cus-1037",
+    "first_name": "Сократ",
+    "last_name": "Моисеев",
+    "email": "matveevalidija@example.org",
+    "phone": "+7 921 602 94 48",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-61DFE7B66C"
+  },
+  "store": {
+    "store_id": "str-16",
+    "store_name": "Большая Пикча — Магазин на ш. Гафури",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Касимов",
+      "street": "ул. Микрорайон",
+      "house": "4/2",
+      "postal_code": "937871",
+      "coordinates": {
+        "latitude": 68.629775,
+        "longitude": 61.305904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Вафли шоколадные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 165.36,
+      "total_price": 330.72,
+      "kbju": {
+        "calories": 265.4,
+        "protein": 8.7,
+        "fat": 4.8,
+        "carbohydrates": 17.4
+      },
+      "manufacturer": {
+        "name": "ООО «Ефимова-Чернова»",
+        "country": "Россия",
+        "website": "https://rao.info",
+        "inn": "1520050733"
+      }
+    },
+    {
+      "product_id": "prd-1051",
+      "name": "Сливки 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 117.4,
+      "total_price": 234.8,
+      "kbju": {
+        "calories": 97.7,
+        "protein": 16.7,
+        "fat": 15.5,
+        "carbohydrates": 51.8
+      },
+      "manufacturer": {
+        "name": "АО «Константинов-Константинов»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "6453620962"
+      }
+    },
+    {
+      "product_id": "prd-1095",
+      "name": "Свекла",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 69.56,
+      "total_price": 208.68,
+      "kbju": {
+        "calories": 240.7,
+        "protein": 7.7,
+        "fat": 5.2,
+        "carbohydrates": 18.5
+      },
+      "manufacturer": {
+        "name": "Маркова Групп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "5458530985"
+      }
+    },
+    {
+      "product_id": "prd-1043",
+      "name": "Сметана 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.34,
+      "total_price": 192.68,
+      "kbju": {
+        "calories": 230.3,
+        "protein": 3.9,
+        "fat": 13.0,
+        "carbohydrates": 44.8
+      },
+      "manufacturer": {
+        "name": "АО «Медведева, Суханов и Лукин»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "8646794662"
+      }
+    },
+    {
+      "product_id": "prd-1021",
+      "name": "Говядина вырезка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 661.74,
+      "total_price": 661.74,
+      "kbju": {
+        "calories": 256.2,
+        "protein": 1.3,
+        "fat": 10.4,
+        "carbohydrates": 46.9
+      },
+      "manufacturer": {
+        "name": "НПО «Рыбакова Ершова»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "7475046202"
+      }
+    }
+  ],
+  "total_amount": 1628.62,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "ул. Вишневая",
+    "house": "84",
+    "apartment": "30",
+    "postal_code": "972387"
+  },
+  "purchase_datetime": "2025-10-14T11:33:02.459437"
+}

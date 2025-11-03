@@ -1,0 +1,24 @@
+{
+  "id": "prd-1099",
+  "name": "Петрушка",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежая петрушка",
+  "kbju": {
+    "calories": 385.4,
+    "protein": 1.8,
+    "fat": 14.0,
+    "carbohydrates": 13.5
+  },
+  "price": 55.92,
+  "unit": "пучок",
+  "origin_country": "Беларусь",
+  "expiry_days": 22,
+  "is_organic": false,
+  "barcode": "3787819679296",
+  "manufacturer": {
+    "name": "ИП «Комиссаров Горбунова»",
+    "country": "Россия",
+    "website": "https://sharapova.net",
+    "inn": "9822695453"
+  }
+}

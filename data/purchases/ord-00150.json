@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00150",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Макушино",
+      "street": "ул. Малая",
+      "house": "1",
+      "postal_code": "122409",
+      "coordinates": {
+        "latitude": -88.8095785,
+        "longitude": -179.806809
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 712.5,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    }
+  ],
+  "total_amount": 712.5,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-09-08T16:58:02.436931"
+}

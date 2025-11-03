@@ -1,0 +1,24 @@
+{
+  "id": "prd-1018",
+  "name": "Пирожное эклер",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Заварное пирожное с кремом",
+  "kbju": {
+    "calories": 265.9,
+    "protein": 5.4,
+    "fat": 7.8,
+    "carbohydrates": 0.7
+  },
+  "price": 85.27,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 18,
+  "is_organic": false,
+  "barcode": "2398067425897",
+  "manufacturer": {
+    "name": "ЗАО «Рогов»",
+    "country": "Россия",
+    "website": "https://zao.edu",
+    "inn": "1480230320"
+  }
+}

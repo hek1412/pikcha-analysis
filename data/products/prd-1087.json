@@ -1,0 +1,24 @@
+{
+  "id": "prd-1087",
+  "name": "Баклажаны",
+  "group": "🥦 Овощи и зелень",
+  "description": "Синие баклажаны",
+  "kbju": {
+    "calories": 279.0,
+    "protein": 10.8,
+    "fat": 15.1,
+    "carbohydrates": 55.3
+  },
+  "price": 166.95,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 25,
+  "is_organic": false,
+  "barcode": "5186534995991",
+  "manufacturer": {
+    "name": "АО «Шилов Владимирова»",
+    "country": "Россия",
+    "website": "https://bankovski.info",
+    "inn": "1384983320"
+  }
+}

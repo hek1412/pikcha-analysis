@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00025",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-18",
+    "store_name": "Большая Пикча — Магазин на пр. Специалистов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Краснокамск",
+      "street": "бул. Энергетический",
+      "house": "7/9",
+      "postal_code": "621097",
+      "coordinates": {
+        "latitude": -9.85449,
+        "longitude": -47.266943
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 265.32,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 37.46,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    }
+  ],
+  "total_amount": 302.78,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-09-29T06:29:02.368656"
+}

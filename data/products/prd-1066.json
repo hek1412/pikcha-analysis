@@ -1,0 +1,24 @@
+{
+  "id": "prd-1066",
+  "name": "Виноград зеленый",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Виноград без косточек",
+  "kbju": {
+    "calories": 323.2,
+    "protein": 19.8,
+    "fat": 12.3,
+    "carbohydrates": 3.1
+  },
+  "price": 296.34,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 21,
+  "is_organic": false,
+  "barcode": "7696312181013",
+  "manufacturer": {
+    "name": "Гала-Форм",
+    "country": "Россия",
+    "website": "https://pahomov.biz",
+    "inn": "9132922883"
+  }
+}

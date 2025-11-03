@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00065",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Анна",
+    "last_name": "Корнилова",
+    "email": "tihonorlov@example.net",
+    "phone": "8 675 094 1996",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-26041D7E9A"
+  },
+  "store": {
+    "store_id": "str-02",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Волгодонск",
+      "street": "бул. Черняховского",
+      "house": "9",
+      "postal_code": "743493",
+      "coordinates": {
+        "latitude": 58.5147205,
+        "longitude": 102.589748
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 908.36,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 446.58,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    },
+    {
+      "product_id": "prd-1072",
+      "name": "Ананас",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 200.2,
+      "total_price": 200.2,
+      "kbju": {
+        "calories": 344.9,
+        "protein": 17.0,
+        "fat": 4.3,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Тетерина Лобанова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "4102446352"
+      }
+    },
+    {
+      "product_id": "prd-1021",
+      "name": "Говядина вырезка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 661.74,
+      "total_price": 661.74,
+      "kbju": {
+        "calories": 256.2,
+        "protein": 1.3,
+        "fat": 10.4,
+        "carbohydrates": 46.9
+      },
+      "manufacturer": {
+        "name": "НПО «Рыбакова Ершова»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "7475046202"
+      }
+    }
+  ],
+  "total_amount": 2216.88,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "алл. Ломоносова",
+    "house": "7",
+    "apartment": "105",
+    "postal_code": "043133"
+  },
+  "purchase_datetime": "2025-10-14T20:06:02.391268"
+}

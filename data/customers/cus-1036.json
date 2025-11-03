@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1036",
+  "first_name": "Анна",
+  "last_name": "Корнилова",
+  "email": "tihonorlov@example.net",
+  "phone": "8 675 094 1996",
+  "birth_date": "1961-04-27",
+  "gender": "male",
+  "registration_date": "2024-12-25T21:50:02.351485",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-26041D7E9A",
+  "purchase_location": {
+    "store_id": "str-37",
+    "store_name": "Маленькая Пикча — Магазин на бул. Карьерный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "ш. Союзное",
+    "house": "31",
+    "postal_code": "945209"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "алл. Ломоносова",
+    "house": "7",
+    "apartment": "105",
+    "postal_code": "043133"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00099",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Варлаам",
+    "last_name": "Симонов",
+    "email": "aleksandr_19@example.net",
+    "phone": "+7 (901) 970-5651",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-A67A8D2C0D"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 410.83,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    },
+    {
+      "product_id": "prd-1093",
+      "name": "Руккола",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 101.42,
+      "total_price": 202.84,
+      "kbju": {
+        "calories": 162.9,
+        "protein": 19.1,
+        "fat": 16.3,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Носков Лимитед",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "9532665396"
+      }
+    },
+    {
+      "product_id": "prd-1058",
+      "name": "Бифидок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 101.47,
+      "total_price": 202.94,
+      "kbju": {
+        "calories": 53.7,
+        "protein": 17.3,
+        "fat": 1.4,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Цветкова»",
+        "country": "Россия",
+        "website": "https://bragina.ru",
+        "inn": "7707885088"
+      }
+    }
+  ],
+  "total_amount": 816.61,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Усолье Сибирское",
+    "street": "наб. Макарова",
+    "house": "2",
+    "apartment": "47",
+    "postal_code": "386152"
+  },
+  "purchase_datetime": "2025-09-11T10:26:02.408534"
+}

@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00003",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-34",
+    "store_name": "Маленькая Пикча — Магазин на бул. Гаражный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Пушкинские Горы",
+      "street": "алл. Сплавная",
+      "house": "8",
+      "postal_code": "707714",
+      "coordinates": {
+        "latitude": 74.07021,
+        "longitude": -59.891897
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 75.24,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    },
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 3277.08,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    },
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 398.3,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    },
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 539.3,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    }
+  ],
+  "total_amount": 4289.92,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-10-07T09:47:02.357203"
+}

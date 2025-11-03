@@ -1,0 +1,24 @@
+{
+  "id": "prd-1075",
+  "name": "Персики",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сочные персики",
+  "kbju": {
+    "calories": 168.6,
+    "protein": 12.6,
+    "fat": 7.5,
+    "carbohydrates": 1.5
+  },
+  "price": 229.63,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 5,
+  "is_organic": false,
+  "barcode": "0725550760852",
+  "manufacturer": {
+    "name": "АО «Устинова Сысоев»",
+    "country": "Россия",
+    "website": "https://nova.ru",
+    "inn": "9950617205"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1051",
+  "name": "Сливки 20%",
+  "group": "🥛 Молочные продукты",
+  "description": "Питьевые сливки",
+  "kbju": {
+    "calories": 97.7,
+    "protein": 16.7,
+    "fat": 15.5,
+    "carbohydrates": 51.8
+  },
+  "price": 117.4,
+  "unit": "упаковка",
+  "origin_country": "Беларусь",
+  "expiry_days": 9,
+  "is_organic": false,
+  "barcode": "6771070052254",
+  "manufacturer": {
+    "name": "АО «Константинов-Константинов»",
+    "country": "Россия",
+    "website": "https://ao.org",
+    "inn": "6453620962"
+  }
+}

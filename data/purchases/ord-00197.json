@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00197",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Фока",
+    "last_name": "Некрасов",
+    "email": "david_15@example.com",
+    "phone": "+72571730078",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-8D03700CFF"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1082",
+      "name": "Лук репчатый",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 52.58,
+      "total_price": 105.16,
+      "kbju": {
+        "calories": 176.2,
+        "protein": 17.4,
+        "fat": 8.7,
+        "carbohydrates": 17.0
+      },
+      "manufacturer": {
+        "name": "АО «Прохоров»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1924039738"
+      }
+    },
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 602.85,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    },
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 265.32,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    }
+  ],
+  "total_amount": 973.33,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Плесецк",
+    "street": "пр. Орловский",
+    "house": "3/7",
+    "apartment": "49",
+    "postal_code": "520604"
+  },
+  "purchase_datetime": "2025-08-26T07:31:02.460437"
+}

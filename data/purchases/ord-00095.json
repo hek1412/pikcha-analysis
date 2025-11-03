@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00095",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-13",
+    "store_name": "Большая Пикча — Магазин на пр. Азовский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "ш. Нагорное",
+      "house": "9/5",
+      "postal_code": "585642",
+      "coordinates": {
+        "latitude": 6.2892765,
+        "longitude": 102.311677
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1051",
+      "name": "Сливки 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 117.4,
+      "total_price": 234.8,
+      "kbju": {
+        "calories": 97.7,
+        "protein": 16.7,
+        "fat": 15.5,
+        "carbohydrates": 51.8
+      },
+      "manufacturer": {
+        "name": "АО «Константинов-Константинов»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "6453620962"
+      }
+    },
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 1137.45,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    }
+  ],
+  "total_amount": 1372.25,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-08-23T19:38:02.405995"
+}

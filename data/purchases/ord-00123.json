@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00123",
+  "customer": {
+    "customer_id": "cus-1014",
+    "first_name": "Татьяна",
+    "last_name": "Волков",
+    "email": "ruslan_1973@example.com",
+    "phone": "8 (677) 882-3570",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-707613BE28"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1084",
+      "name": "Огурцы свежие",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 166.92,
+      "total_price": 500.76,
+      "kbju": {
+        "calories": 387.4,
+        "protein": 1.9,
+        "fat": 13.1,
+        "carbohydrates": 47.4
+      },
+      "manufacturer": {
+        "name": "РАО «Фомин-Ефремов»",
+        "country": "Россия",
+        "website": "https://ignatova.net",
+        "inn": "6627924599"
+      }
+    },
+    {
+      "product_id": "prd-1094",
+      "name": "Чеснок",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 213.88,
+      "total_price": 427.76,
+      "kbju": {
+        "calories": 156.6,
+        "protein": 24.2,
+        "fat": 15.7,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Исакова Морозова»",
+        "country": "Россия",
+        "website": "https://knjazeva.edu",
+        "inn": "3026174315"
+      }
+    }
+  ],
+  "total_amount": 928.52,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Апатиты",
+    "street": "наб. Донская",
+    "house": "428",
+    "apartment": "120",
+    "postal_code": "777511"
+  },
+  "purchase_datetime": "2025-09-18T05:15:02.421212"
+}

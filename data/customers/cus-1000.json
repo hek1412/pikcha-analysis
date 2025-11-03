@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1000",
+  "first_name": "Андрей",
+  "last_name": "Тарасов",
+  "email": "ermil_80@example.org",
+  "phone": "8 884 293 28 73",
+  "birth_date": "1981-07-21",
+  "gender": "female",
+  "registration_date": "2025-05-27T21:50:02.333482",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-5626F8CA70",
+  "purchase_location": {
+    "store_id": "str-01",
+    "store_name": "Большая Пикча — Магазин на наб. Аэродромная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "к. Калачинск",
+    "street": "пер. Черняховского",
+    "house": "4",
+    "postal_code": "231224"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Калачинск",
+    "street": "пер. Средний",
+    "house": "2/8",
+    "apartment": "19",
+    "postal_code": "656555"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

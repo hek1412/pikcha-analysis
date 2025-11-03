@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00067",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-43",
+    "store_name": "Маленькая Пикча — Магазин на ш. Горное",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Тулун",
+      "street": "ул. Дружба",
+      "house": "9/2",
+      "postal_code": "011076",
+      "coordinates": {
+        "latitude": 88.1365595,
+        "longitude": 75.979124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 363.21,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    },
+    {
+      "product_id": "prd-1023",
+      "name": "Фарш говяжий",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 374.14,
+      "total_price": 374.14,
+      "kbju": {
+        "calories": 80.3,
+        "protein": 22.0,
+        "fat": 15.4,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "Никифорова Групп",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "4383103065"
+      }
+    }
+  ],
+  "total_amount": 737.35,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-08-07T16:33:02.392273"
+}

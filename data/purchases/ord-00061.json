@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00061",
+  "customer": {
+    "customer_id": "cus-1006",
+    "first_name": "Марк",
+    "last_name": "Дементьев",
+    "email": "molchanovnazar@example.org",
+    "phone": "+7 249 133 19 74",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-11AD2EC30E"
+  },
+  "store": {
+    "store_id": "str-23",
+    "store_name": "Большая Пикча — Магазин на пр. Шахтерский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Ейск",
+      "street": "ш. Северное",
+      "house": "3/1",
+      "postal_code": "368788",
+      "coordinates": {
+        "latitude": 12.5625435,
+        "longitude": -142.651931
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 199.15,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 144.06,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    },
+    {
+      "product_id": "prd-1087",
+      "name": "Баклажаны",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 166.95,
+      "total_price": 500.85,
+      "kbju": {
+        "calories": 279.0,
+        "protein": 10.8,
+        "fat": 15.1,
+        "carbohydrates": 55.3
+      },
+      "manufacturer": {
+        "name": "АО «Шилов Владимирова»",
+        "country": "Россия",
+        "website": "https://bankovski.info",
+        "inn": "1384983320"
+      }
+    }
+  ],
+  "total_amount": 844.06,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Змеиногорск",
+    "street": "наб. Малиновая",
+    "house": "953",
+    "apartment": "17",
+    "postal_code": "225991"
+  },
+  "purchase_datetime": "2025-10-12T12:28:02.388759"
+}

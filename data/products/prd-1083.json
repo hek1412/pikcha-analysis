@@ -1,0 +1,24 @@
+{
+  "id": "prd-1083",
+  "name": "Капуста белокочанная",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежая капуста",
+  "kbju": {
+    "calories": 155.6,
+    "protein": 24.5,
+    "fat": 12.6,
+    "carbohydrates": 6.7
+  },
+  "price": 37.46,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 21,
+  "is_organic": true,
+  "barcode": "9095557360395",
+  "manufacturer": {
+    "name": "НПО «Орехова Овчинников»",
+    "country": "Россия",
+    "website": "https://titova.biz",
+    "inn": "6705974413"
+  }
+}

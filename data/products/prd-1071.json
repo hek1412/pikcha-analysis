@@ -1,0 +1,24 @@
+{
+  "id": "prd-1071",
+  "name": "Хурма",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сладкая хурма Королек",
+  "kbju": {
+    "calories": 263.9,
+    "protein": 5.6,
+    "fat": 8.2,
+    "carbohydrates": 5.3
+  },
+  "price": 171.13,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 13,
+  "is_organic": true,
+  "barcode": "1451520999036",
+  "manufacturer": {
+    "name": "НПО «Жуков-Пестов»",
+    "country": "Россия",
+    "website": "https://panov.edu",
+    "inn": "4409437671"
+  }
+}

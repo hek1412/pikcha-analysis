@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00049",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-45",
+    "store_name": "Маленькая Пикча — Магазин на алл. Совхозная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Новый Уренгой",
+      "street": "алл. Октябрьская",
+      "house": "5",
+      "postal_code": "273061",
+      "coordinates": {
+        "latitude": -88.7495075,
+        "longitude": 158.74446
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 602.85,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    }
+  ],
+  "total_amount": 602.85,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-09-03T08:48:02.382693"
+}

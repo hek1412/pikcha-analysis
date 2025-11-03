@@ -1,0 +1,24 @@
+{
+  "id": "prd-1085",
+  "name": "Помидоры",
+  "group": "🥦 Овощи и зелень",
+  "description": "Красные томаты",
+  "kbju": {
+    "calories": 328.7,
+    "protein": 7.8,
+    "fat": 8.3,
+    "carbohydrates": 7.5
+  },
+  "price": 200.95,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 19,
+  "is_organic": false,
+  "barcode": "6413339783867",
+  "manufacturer": {
+    "name": "РАО «Копылова, Голубев и Кошелева»",
+    "country": "Россия",
+    "website": "https://angk.com",
+    "inn": "6823136556"
+  }
+}

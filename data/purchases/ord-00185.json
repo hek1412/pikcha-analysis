@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00185",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Фока",
+    "last_name": "Некрасов",
+    "email": "david_15@example.com",
+    "phone": "+72571730078",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-8D03700CFF"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1087",
+      "name": "Баклажаны",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 166.95,
+      "total_price": 333.9,
+      "kbju": {
+        "calories": 279.0,
+        "protein": 10.8,
+        "fat": 15.1,
+        "carbohydrates": 55.3
+      },
+      "manufacturer": {
+        "name": "АО «Шилов Владимирова»",
+        "country": "Россия",
+        "website": "https://bankovski.info",
+        "inn": "1384983320"
+      }
+    }
+  ],
+  "total_amount": 333.9,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Плесецк",
+    "street": "пр. Орловский",
+    "house": "3/7",
+    "apartment": "49",
+    "postal_code": "520604"
+  },
+  "purchase_datetime": "2025-08-31T20:20:02.454402"
+}

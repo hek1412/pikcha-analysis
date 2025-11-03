@@ -1,0 +1,24 @@
+{
+  "id": "prd-1080",
+  "name": "Картофель",
+  "group": "🥦 Овощи и зелень",
+  "description": "Молодой картофель мытый",
+  "kbju": {
+    "calories": 55.1,
+    "protein": 4.2,
+    "fat": 10.4,
+    "carbohydrates": 43.5
+  },
+  "price": 37.04,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 16,
+  "is_organic": true,
+  "barcode": "7940307283856",
+  "manufacturer": {
+    "name": "ИП «Семенова, Логинов и Красильникова»",
+    "country": "Россия",
+    "website": "https://zao.ru",
+    "inn": "7363145802"
+  }
+}

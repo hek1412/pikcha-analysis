@@ -1,0 +1,24 @@
+{
+  "id": "prd-1011",
+  "name": "Хлебцы ржаные",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Хрустящие хлебцы для диеты",
+  "kbju": {
+    "calories": 185.1,
+    "protein": 4.3,
+    "fat": 14.6,
+    "carbohydrates": 56.6
+  },
+  "price": 126.53,
+  "unit": "упаковка",
+  "origin_country": "Беларусь",
+  "expiry_days": 20,
+  "is_organic": true,
+  "barcode": "6354003297153",
+  "manufacturer": {
+    "name": "ООО «Шаров, Ефимова и Князев»",
+    "country": "Россия",
+    "website": "https://smirnova.edu",
+    "inn": "4709929010"
+  }
+}

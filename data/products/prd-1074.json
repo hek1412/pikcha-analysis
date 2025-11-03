@@ -1,0 +1,24 @@
+{
+  "id": "prd-1074",
+  "name": "Авокадо",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Спелое авокадо Хаас",
+  "kbju": {
+    "calories": 221.9,
+    "protein": 19.7,
+    "fat": 9.9,
+    "carbohydrates": 14.4
+  },
+  "price": 182.99,
+  "unit": "шт",
+  "origin_country": "Казахстан",
+  "expiry_days": 12,
+  "is_organic": true,
+  "barcode": "4618553984812",
+  "manufacturer": {
+    "name": "Орехова Лтд",
+    "country": "Россия",
+    "website": "https://ooo.edu",
+    "inn": "4123763480"
+  }
+}

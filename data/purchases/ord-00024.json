@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00024",
+  "customer": {
+    "customer_id": "cus-1029",
+    "first_name": "Виссарион",
+    "last_name": "Козлов",
+    "email": "evlampiantonov@example.org",
+    "phone": "+7 277 155 5867",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-6AC85B4C46"
+  },
+  "store": {
+    "store_id": "str-35",
+    "store_name": "Маленькая Пикча — Магазин на наб. Ермака",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Буйнакск",
+      "street": "пр. Хуторской",
+      "house": "8/6",
+      "postal_code": "115091",
+      "coordinates": {
+        "latitude": 80.5339905,
+        "longitude": -73.871973
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 136.83,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    }
+  ],
+  "total_amount": 136.83,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Соликамск",
+    "street": "бул. Горный",
+    "house": "1/6",
+    "apartment": "52",
+    "postal_code": "813887"
+  },
+  "purchase_datetime": "2025-10-25T03:32:02.368119"
+}

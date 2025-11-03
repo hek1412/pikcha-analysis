@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1014",
+  "first_name": "Татьяна",
+  "last_name": "Волков",
+  "email": "ruslan_1973@example.com",
+  "phone": "8 (677) 882-3570",
+  "birth_date": "1996-03-19",
+  "gender": "male",
+  "registration_date": "2024-11-08T21:50:02.340752",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-707613BE28",
+  "purchase_location": {
+    "store_id": "str-15",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "ст. Апатиты",
+    "street": "пер. Авиационный",
+    "house": "6",
+    "postal_code": "762465"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Апатиты",
+    "street": "наб. Донская",
+    "house": "428",
+    "apartment": "120",
+    "postal_code": "777511"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

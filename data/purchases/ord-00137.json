@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00137",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Макар",
+    "last_name": "Аксенова",
+    "email": "andronik_10@example.com",
+    "phone": "+7 324 619 36 08",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-A35C670E04"
+  },
+  "store": {
+    "store_id": "str-02",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Волгодонск",
+      "street": "бул. Черняховского",
+      "house": "9",
+      "postal_code": "743493",
+      "coordinates": {
+        "latitude": 58.5147205,
+        "longitude": 102.589748
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1082",
+      "name": "Лук репчатый",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 52.58,
+      "total_price": 52.58,
+      "kbju": {
+        "calories": 176.2,
+        "protein": 17.4,
+        "fat": 8.7,
+        "carbohydrates": 17.0
+      },
+      "manufacturer": {
+        "name": "АО «Прохоров»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1924039738"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 143.94,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    },
+    {
+      "product_id": "prd-1036",
+      "name": "Индейка филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 450.66,
+      "total_price": 901.32,
+      "kbju": {
+        "calories": 305.6,
+        "protein": 13.2,
+        "fat": 17.7,
+        "carbohydrates": 34.2
+      },
+      "manufacturer": {
+        "name": "РАО «Жданова, Прохорова и Дроздова»",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "0512905454"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 171.13,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    }
+  ],
+  "total_amount": 1268.97,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "purchase_datetime": "2025-09-10T16:27:02.429445"
+}

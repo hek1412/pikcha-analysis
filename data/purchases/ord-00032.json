@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00032",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Прохор",
+    "last_name": "Григорьева",
+    "email": "gurevanonna@example.com",
+    "phone": "+70007474709",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7452B5721A"
+  },
+  "store": {
+    "store_id": "str-29",
+    "store_name": "Большая Пикча — Магазин на бул. Владимирский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Кашира",
+      "street": "бул. О.Кошевого",
+      "house": "1/7",
+      "postal_code": "488429",
+      "coordinates": {
+        "latitude": -84.3595735,
+        "longitude": -175.317162
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Булка сдобная",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 51.87,
+      "total_price": 155.61,
+      "kbju": {
+        "calories": 308.0,
+        "protein": 24.6,
+        "fat": 4.1,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Авиакомпания Икар",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "7237481672"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 144.06,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    },
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 56.52,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    },
+    {
+      "product_id": "prd-1053",
+      "name": "Айран",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "бутылка",
+      "price_per_unit": 84.52,
+      "total_price": 169.04,
+      "kbju": {
+        "calories": 62.6,
+        "protein": 13.0,
+        "fat": 13.9,
+        "carbohydrates": 47.8
+      },
+      "manufacturer": {
+        "name": "Дмитриева Лимитед",
+        "country": "Россия",
+        "website": "https://eppl.biz",
+        "inn": "8863514463"
+      }
+    },
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 128.69,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    }
+  ],
+  "total_amount": 653.92,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "purchase_datetime": "2025-08-10T15:18:02.372048"
+}

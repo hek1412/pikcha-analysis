@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00170",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Корнил",
+    "last_name": "Костина",
+    "email": "mihe50@example.org",
+    "phone": "8 834 943 1148",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-3EC8758073"
+  },
+  "store": {
+    "store_id": "str-32",
+    "store_name": "Маленькая Пикча — Магазин на ул. Фадеева",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Рубцовск",
+      "street": "ул. Ореховая",
+      "house": "3",
+      "postal_code": "777489",
+      "coordinates": {
+        "latitude": 18.678726,
+        "longitude": 113.185566
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 78.19,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    },
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 454.18,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 549.12,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    }
+  ],
+  "total_amount": 1081.49,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "пр. Тельмана",
+    "house": "5/5",
+    "apartment": "65",
+    "postal_code": "463719"
+  },
+  "purchase_datetime": "2025-08-04T08:19:02.446355"
+}

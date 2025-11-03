@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00194",
+  "customer": {
+    "customer_id": "cus-1010",
+    "first_name": "Наина",
+    "last_name": "Бурова",
+    "email": "natalja_2022@example.com",
+    "phone": "8 (977) 325-8096",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-746BDFBF25"
+  },
+  "store": {
+    "store_id": "str-45",
+    "store_name": "Маленькая Пикча — Магазин на алл. Совхозная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Новый Уренгой",
+      "street": "алл. Октябрьская",
+      "house": "5",
+      "postal_code": "273061",
+      "coordinates": {
+        "latitude": -88.7495075,
+        "longitude": 158.74446
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1078",
+      "name": "Черешня",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 470.07,
+      "total_price": 1410.21,
+      "kbju": {
+        "calories": 236.9,
+        "protein": 24.9,
+        "fat": 2.0,
+        "carbohydrates": 59.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Федоров Сорокин»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6640406768"
+      }
+    },
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 225.72,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    },
+    {
+      "product_id": "prd-1047",
+      "name": "Сыр российский",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 515.03,
+      "total_price": 515.03,
+      "kbju": {
+        "calories": 163.1,
+        "protein": 24.4,
+        "fat": 14.4,
+        "carbohydrates": 22.7
+      },
+      "manufacturer": {
+        "name": "НПО «Селезнев Прохоров»",
+        "country": "Россия",
+        "website": "https://t2.ru",
+        "inn": "4660525476"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Бублики традиционные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 101.13,
+      "total_price": 202.26,
+      "kbju": {
+        "calories": 346.7,
+        "protein": 6.7,
+        "fat": 18.3,
+        "carbohydrates": 40.2
+      },
+      "manufacturer": {
+        "name": "ОТП Банк",
+        "country": "Россия",
+        "website": "https://zao.net",
+        "inn": "5262234073"
+      }
+    }
+  ],
+  "total_amount": 2353.22,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Куртамыш",
+    "street": "пр. Крупской",
+    "house": "396",
+    "apartment": "65",
+    "postal_code": "295152"
+  },
+  "purchase_datetime": "2025-08-06T22:30:02.458434"
+}

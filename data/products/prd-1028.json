@@ -1,0 +1,24 @@
+{
+  "id": "prd-1028",
+  "name": "Горох зеленый",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Консервированный зеленый горошек",
+  "kbju": {
+    "calories": 244.7,
+    "protein": 23.7,
+    "fat": 11.5,
+    "carbohydrates": 19.8
+  },
+  "price": 78.19,
+  "unit": "банка",
+  "origin_country": "Беларусь",
+  "expiry_days": 28,
+  "is_organic": true,
+  "barcode": "2090323528815",
+  "manufacturer": {
+    "name": "Протек",
+    "country": "Россия",
+    "website": "https://kabanova.net",
+    "inn": "3176974296"
+  }
+}

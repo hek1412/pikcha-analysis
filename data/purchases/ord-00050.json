@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00050",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Аполлинарий",
+    "last_name": "Елисеев",
+    "email": "sokrat19@example.net",
+    "phone": "8 837 673 0378",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-733A47FA3F"
+  },
+  "store": {
+    "store_id": "str-39",
+    "store_name": "Маленькая Пикча — Магазин на ш. Максима Горького",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Кунгур",
+      "street": "бул. Есенина",
+      "house": "9/4",
+      "postal_code": "647868",
+      "coordinates": {
+        "latitude": 18.3695865,
+        "longitude": 101.631344
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Булка сдобная",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 51.87,
+      "total_price": 155.61,
+      "kbju": {
+        "calories": 308.0,
+        "protein": 24.6,
+        "fat": 4.1,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Авиакомпания Икар",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "7237481672"
+      }
+    },
+    {
+      "product_id": "prd-1045",
+      "name": "Йогурт питьевой",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "бутылка",
+      "price_per_unit": 63.2,
+      "total_price": 126.4,
+      "kbju": {
+        "calories": 311.7,
+        "protein": 6.8,
+        "fat": 10.1,
+        "carbohydrates": 5.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Лаврентьев-Копылова»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6464616857"
+      }
+    },
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 241.03,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1098",
+      "name": "Укроп",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 43.27,
+      "total_price": 43.27,
+      "kbju": {
+        "calories": 354.7,
+        "protein": 16.8,
+        "fat": 13.6,
+        "carbohydrates": 45.2
+      },
+      "manufacturer": {
+        "name": "АО «Красильникова Власов»",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4072845012"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Круассан классический",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 107.87,
+      "total_price": 323.61,
+      "kbju": {
+        "calories": 227.0,
+        "protein": 6.3,
+        "fat": 0.9,
+        "carbohydrates": 16.9
+      },
+      "manufacturer": {
+        "name": "Дочки-Сыночки",
+        "country": "Россия",
+        "website": "https://oao.net",
+        "inn": "7109828064"
+      }
+    }
+  ],
+  "total_amount": 889.92,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Рубцовск",
+    "street": "ш. Гаражное",
+    "house": "661",
+    "apartment": "71",
+    "postal_code": "926801"
+  },
+  "purchase_datetime": "2025-08-10T05:36:02.382693"
+}

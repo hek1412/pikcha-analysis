@@ -1,0 +1,24 @@
+{
+  "id": "prd-1038",
+  "name": "Нут сухой",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Турецкий горох",
+  "kbju": {
+    "calories": 194.2,
+    "protein": 19.1,
+    "fat": 19.8,
+    "carbohydrates": 46.1
+  },
+  "price": 193.37,
+  "unit": "упаковка",
+  "origin_country": "Казахстан",
+  "expiry_days": 16,
+  "is_organic": true,
+  "barcode": "5978291822098",
+  "manufacturer": {
+    "name": "ИП «Третьякова, Игнатов и Фокина»",
+    "country": "Россия",
+    "website": "https://voronov.net",
+    "inn": "0370721819"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00195",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-10",
+    "store_name": "Большая Пикча — Магазин на ул. Вишневая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Енисейск",
+      "street": "наб. Колхозная",
+      "house": "83",
+      "postal_code": "859582",
+      "coordinates": {
+        "latitude": -28.407351,
+        "longitude": 103.479885
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1063",
+      "name": "Апельсины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 155.26,
+      "total_price": 465.78,
+      "kbju": {
+        "calories": 323.5,
+        "protein": 10.2,
+        "fat": 14.9,
+        "carbohydrates": 4.9
+      },
+      "manufacturer": {
+        "name": "ИП «Назаров Авдеева»",
+        "country": "Россия",
+        "website": "https://russki.info",
+        "inn": "6737490232"
+      }
+    },
+    {
+      "product_id": "prd-1095",
+      "name": "Свекла",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 69.56,
+      "total_price": 69.56,
+      "kbju": {
+        "calories": 240.7,
+        "protein": 7.7,
+        "fat": 5.2,
+        "carbohydrates": 18.5
+      },
+      "manufacturer": {
+        "name": "Маркова Групп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "5458530985"
+      }
+    }
+  ],
+  "total_amount": 535.34,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-10-19T12:06:02.459437"
+}

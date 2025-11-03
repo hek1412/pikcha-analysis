@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00142",
+  "customer": {
+    "customer_id": "cus-1024",
+    "first_name": "Федот",
+    "last_name": "Щукина",
+    "email": "ilarionmiheev@example.org",
+    "phone": "+70683309351",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-F618679025"
+  },
+  "store": {
+    "store_id": "str-22",
+    "store_name": "Большая Пикча — Магазин на пр. Маяковского",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тарко-Сале",
+      "street": "пр. Весенний",
+      "house": "701",
+      "postal_code": "620750",
+      "coordinates": {
+        "latitude": -73.504673,
+        "longitude": -18.784679
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 265.32,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1098",
+      "name": "Укроп",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 43.27,
+      "total_price": 43.27,
+      "kbju": {
+        "calories": 354.7,
+        "protein": 16.8,
+        "fat": 13.6,
+        "carbohydrates": 45.2
+      },
+      "manufacturer": {
+        "name": "АО «Красильникова Власов»",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4072845012"
+      }
+    }
+  ],
+  "total_amount": 308.59,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Туруханск",
+    "street": "пер. Дачный",
+    "house": "2",
+    "apartment": "24",
+    "postal_code": "943707"
+  },
+  "purchase_datetime": "2025-08-15T12:28:02.432652"
+}

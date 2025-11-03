@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00167",
+  "customer": {
+    "customer_id": "cus-1042",
+    "first_name": "Агафья",
+    "last_name": "Лаврентьева",
+    "email": "noskovklavdi@example.com",
+    "phone": "8 (192) 500-94-94",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B2E344F6D6"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 326.82,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 823.68,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    },
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 2184.72,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    }
+  ],
+  "total_amount": 3335.22,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Тулун",
+    "street": "пр. Тракторный",
+    "house": "9",
+    "apartment": "4",
+    "postal_code": "214068"
+  },
+  "purchase_datetime": "2025-10-09T18:25:02.444359"
+}

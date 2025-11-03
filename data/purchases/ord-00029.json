@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00029",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Корнил",
+    "last_name": "Костина",
+    "email": "mihe50@example.org",
+    "phone": "8 834 943 1148",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-3EC8758073"
+  },
+  "store": {
+    "store_id": "str-33",
+    "store_name": "Маленькая Пикча — Магазин на бул. Станционный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Усть-Кут",
+      "street": "наб. Лазурная",
+      "house": "669",
+      "postal_code": "223024",
+      "coordinates": {
+        "latitude": -80.6597625,
+        "longitude": -8.614027
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1037",
+      "name": "Утиная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 772.42,
+      "total_price": 2317.26,
+      "kbju": {
+        "calories": 285.3,
+        "protein": 10.3,
+        "fat": 9.9,
+        "carbohydrates": 44.6
+      },
+      "manufacturer": {
+        "name": "Туров Лтд",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "6357363041"
+      }
+    },
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 712.5,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    },
+    {
+      "product_id": "prd-1050",
+      "name": "Творожок глазированный",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 39.39,
+      "total_price": 39.39,
+      "kbju": {
+        "calories": 96.1,
+        "protein": 1.0,
+        "fat": 18.2,
+        "carbohydrates": 27.1
+      },
+      "manufacturer": {
+        "name": "ОАО «Котова-Александрова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "7448951131"
+      }
+    }
+  ],
+  "total_amount": 3069.15,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "пр. Тельмана",
+    "house": "5/5",
+    "apartment": "65",
+    "postal_code": "463719"
+  },
+  "purchase_datetime": "2025-11-02T01:14:02.370768"
+}

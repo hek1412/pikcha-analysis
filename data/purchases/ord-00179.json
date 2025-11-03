@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00179",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Дементий",
+    "last_name": "Самойлов",
+    "email": "kallistrat_1979@example.com",
+    "phone": "+72886686713",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-4931203225"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 37.46,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    }
+  ],
+  "total_amount": 37.46,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "ш. Воронежское",
+    "house": "4/6",
+    "apartment": "36",
+    "postal_code": "979208"
+  },
+  "purchase_datetime": "2025-10-11T08:45:02.450891"
+}

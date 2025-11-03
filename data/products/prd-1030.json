@@ -1,0 +1,24 @@
+{
+  "id": "prd-1030",
+  "name": "Минтай филе",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Замороженное филе минтая",
+  "kbju": {
+    "calories": 250.6,
+    "protein": 20.9,
+    "fat": 6.9,
+    "carbohydrates": 47.0
+  },
+  "price": 241.03,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 27,
+  "is_organic": true,
+  "barcode": "9519262103240",
+  "manufacturer": {
+    "name": "Азур Эйр",
+    "country": "Россия",
+    "website": "https://rao.net",
+    "inn": "1869835333"
+  }
+}

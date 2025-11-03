@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1015",
+  "first_name": "Аполлон",
+  "last_name": "Брагин",
+  "email": "ereme1987@example.net",
+  "phone": "8 (017) 215-7216",
+  "birth_date": "1989-07-20",
+  "gender": "male",
+  "registration_date": "2025-02-13T21:50:02.340752",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-13C993E4C6",
+  "purchase_location": {
+    "store_id": "str-16",
+    "store_name": "Большая Пикча — Магазин на ш. Гафури",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Микрорайон",
+    "house": "4/2",
+    "postal_code": "937871"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Коммунальная",
+    "house": "82",
+    "apartment": "122",
+    "postal_code": "207674"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

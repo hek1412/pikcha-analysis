@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00130",
+  "customer": {
+    "customer_id": "cus-1000",
+    "first_name": "Андрей",
+    "last_name": "Тарасов",
+    "email": "ermil_80@example.org",
+    "phone": "8 884 293 28 73",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-5626F8CA70"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1052",
+      "name": "Простокваша",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 71.59,
+      "total_price": 71.59,
+      "kbju": {
+        "calories": 392.9,
+        "protein": 18.8,
+        "fat": 9.8,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "НПО «Пономарева Громов»",
+        "country": "Россия",
+        "website": "https://nikolaeva.info",
+        "inn": "2657803717"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 234.57,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    },
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 297.81,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 169.56,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    }
+  ],
+  "total_amount": 773.53,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Калачинск",
+    "street": "пер. Средний",
+    "house": "2/8",
+    "apartment": "19",
+    "postal_code": "656555"
+  },
+  "purchase_datetime": "2025-10-02T10:27:02.425686"
+}

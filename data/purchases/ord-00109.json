@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00109",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Антип",
+    "last_name": "Воронцов",
+    "email": "azariborisov@example.net",
+    "phone": "83328138873",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-69C9BA218E"
+  },
+  "store": {
+    "store_id": "str-22",
+    "store_name": "Большая Пикча — Магазин на пр. Маяковского",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тарко-Сале",
+      "street": "пр. Весенний",
+      "house": "701",
+      "postal_code": "620750",
+      "coordinates": {
+        "latitude": -73.504673,
+        "longitude": -18.784679
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Торт бисквитный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 744.62,
+      "total_price": 1489.24,
+      "kbju": {
+        "calories": 135.6,
+        "protein": 18.5,
+        "fat": 19.0,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "ВО Машиноимпорт",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "8569019804"
+      }
+    },
+    {
+      "product_id": "prd-1090",
+      "name": "Цветная капуста",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 165.68,
+      "total_price": 331.36,
+      "kbju": {
+        "calories": 160.3,
+        "protein": 9.1,
+        "fat": 13.0,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "РАО «Некрасова, Казаков и Муравьев»",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "8629254037"
+      }
+    },
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 56.52,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    },
+    {
+      "product_id": "prd-1048",
+      "name": "Сыр моцарелла",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 212.83,
+      "total_price": 425.66,
+      "kbju": {
+        "calories": 113.6,
+        "protein": 20.2,
+        "fat": 12.0,
+        "carbohydrates": 37.9
+      },
+      "manufacturer": {
+        "name": "ПТК Уголь",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "3191367283"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 446.58,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    }
+  ],
+  "total_amount": 2749.36,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Москва, МГУ",
+    "street": "ул. Прохладная",
+    "house": "517",
+    "apartment": "25",
+    "postal_code": "514668"
+  },
+  "purchase_datetime": "2025-09-04T04:17:02.413576"
+}

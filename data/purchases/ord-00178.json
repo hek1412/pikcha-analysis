@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00178",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Глафира",
+    "last_name": "Туров",
+    "email": "fshilova@example.net",
+    "phone": "8 (314) 249-9017",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-63B0804C94"
+  },
+  "store": {
+    "store_id": "str-15",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Апатиты",
+      "street": "пер. Авиационный",
+      "house": "6",
+      "postal_code": "762465",
+      "coordinates": {
+        "latitude": -17.0851825,
+        "longitude": -177.501066
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 200.95,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    }
+  ],
+  "total_amount": 200.95,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "purchase_datetime": "2025-09-28T18:30:02.449890"
+}

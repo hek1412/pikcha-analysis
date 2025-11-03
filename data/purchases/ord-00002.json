@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00002",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Агап",
+    "last_name": "Крюкова",
+    "email": "milen_1980@example.org",
+    "phone": "88041041194",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-92CECA924B"
+  },
+  "store": {
+    "store_id": "str-08",
+    "store_name": "Большая Пикча — Магазин на пер. Геологов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Котельнич",
+      "street": "бул. Ворошилова",
+      "house": "242",
+      "postal_code": "604708",
+      "coordinates": {
+        "latitude": -17.9425715,
+        "longitude": 144.629673
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 423.81,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1042",
+      "name": "Творог 5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 106.37,
+      "total_price": 319.11,
+      "kbju": {
+        "calories": 99.5,
+        "protein": 1.3,
+        "fat": 12.8,
+        "carbohydrates": 21.3
+      },
+      "manufacturer": {
+        "name": "ООО «Родионова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "2629931989"
+      }
+    },
+    {
+      "product_id": "prd-1099",
+      "name": "Петрушка",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 55.92,
+      "total_price": 55.92,
+      "kbju": {
+        "calories": 385.4,
+        "protein": 1.8,
+        "fat": 14.0,
+        "carbohydrates": 13.5
+      },
+      "manufacturer": {
+        "name": "ИП «Комиссаров Горбунова»",
+        "country": "Россия",
+        "website": "https://sharapova.net",
+        "inn": "9822695453"
+      }
+    },
+    {
+      "product_id": "prd-1005",
+      "name": "Лаваш армянский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 60.52,
+      "total_price": 121.04,
+      "kbju": {
+        "calories": 101.6,
+        "protein": 22.7,
+        "fat": 12.1,
+        "carbohydrates": 46.9
+      },
+      "manufacturer": {
+        "name": "ООО «Степанов-Виноградова»",
+        "country": "Россия",
+        "website": "https://oao.biz",
+        "inn": "6294932461"
+      }
+    }
+  ],
+  "total_amount": 919.88,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Буйнакск",
+    "street": "ул. Абрикосовая",
+    "house": "8/4",
+    "apartment": "21",
+    "postal_code": "836191"
+  },
+  "purchase_datetime": "2025-10-01T20:06:02.356665"
+}

@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00121",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 192.52,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1077",
+      "name": "Слива",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 158.01,
+      "total_price": 316.02,
+      "kbju": {
+        "calories": 148.8,
+        "protein": 14.7,
+        "fat": 19.1,
+        "carbohydrates": 38.0
+      },
+      "manufacturer": {
+        "name": "АО «Носков-Орлова»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "9188837037"
+      }
+    },
+    {
+      "product_id": "prd-1017",
+      "name": "Торт бисквитный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 744.62,
+      "total_price": 1489.24,
+      "kbju": {
+        "calories": 135.6,
+        "protein": 18.5,
+        "fat": 19.0,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "ВО Машиноимпорт",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "8569019804"
+      }
+    },
+    {
+      "product_id": "prd-1027",
+      "name": "Фасоль красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "банка",
+      "price_per_unit": 96.75,
+      "total_price": 193.5,
+      "kbju": {
+        "calories": 186.9,
+        "protein": 19.7,
+        "fat": 18.7,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "Евроцемент груп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "3137048874"
+      }
+    }
+  ],
+  "total_amount": 2191.28,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-10-21T14:07:02.420208"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1032",
+  "first_name": "Мариан",
+  "last_name": "Уварова",
+  "email": "anzhelika_1974@example.net",
+  "phone": "+7 677 965 1553",
+  "birth_date": "1976-09-14",
+  "gender": "male",
+  "registration_date": "2025-02-20T21:50:02.349416",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-7A98EBFED1",
+  "purchase_location": {
+    "store_id": "str-33",
+    "store_name": "Маленькая Пикча — Магазин на бул. Станционный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "наб. Лазурная",
+    "house": "669",
+    "postal_code": "223024"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "алл. Главная",
+    "house": "4",
+    "apartment": "80",
+    "postal_code": "921868"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

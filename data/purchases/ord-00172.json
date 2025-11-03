@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00172",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Анна",
+    "last_name": "Корнилова",
+    "email": "tihonorlov@example.net",
+    "phone": "8 675 094 1996",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-26041D7E9A"
+  },
+  "store": {
+    "store_id": "str-27",
+    "store_name": "Большая Пикча — Магазин на пр. Дарвина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Красноселькуп",
+      "street": "алл. Металлистов",
+      "house": "9/2",
+      "postal_code": "379326",
+      "coordinates": {
+        "latitude": -64.7011985,
+        "longitude": -58.517585
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 96.26,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 889.02,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    },
+    {
+      "product_id": "prd-1048",
+      "name": "Сыр моцарелла",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 212.83,
+      "total_price": 425.66,
+      "kbju": {
+        "calories": 113.6,
+        "protein": 20.2,
+        "fat": 12.0,
+        "carbohydrates": 37.9
+      },
+      "manufacturer": {
+        "name": "ПТК Уголь",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "3191367283"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 144.06,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    },
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 37.04,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    }
+  ],
+  "total_amount": 1592.04,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "алл. Ломоносова",
+    "house": "7",
+    "apartment": "105",
+    "postal_code": "043133"
+  },
+  "purchase_datetime": "2025-10-09T16:16:02.447355"
+}

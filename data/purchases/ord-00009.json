@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00009",
+  "customer": {
+    "customer_id": "cus-1002",
+    "first_name": "Владимир",
+    "last_name": "Мельникова",
+    "email": "komarovairaida@example.net",
+    "phone": "8 428 277 1070",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-EE958EA417"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1081",
+      "name": "Морковь",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 56.98,
+      "total_price": 170.94,
+      "kbju": {
+        "calories": 181.8,
+        "protein": 15.0,
+        "fat": 7.8,
+        "carbohydrates": 52.6
+      },
+      "manufacturer": {
+        "name": "РАО «Мамонтова Никитина»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "3487128554"
+      }
+    }
+  ],
+  "total_amount": 170.94,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Новочеркасск",
+    "street": "пер. Снежный",
+    "house": "8",
+    "apartment": "34",
+    "postal_code": "254671"
+  },
+  "purchase_datetime": "2025-08-18T20:10:02.360384"
+}

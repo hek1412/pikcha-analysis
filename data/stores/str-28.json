@@ -1,0 +1,39 @@
+{
+  "store_id": "str-28",
+  "store_name": "Большая Пикча — Магазин на ул. Дружба",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Королев Агафон Герасимович",
+    "phone": "8 771 380 72 33",
+    "email": "emmanuil_2009@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Дербент",
+    "street": "наб. Прудовая",
+    "house": "840",
+    "postal_code": "387869",
+    "coordinates": {
+      "latitude": -64.6812435,
+      "longitude": 58.520246
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-11-02"
+}

@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00080",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Корнил",
+    "last_name": "Костина",
+    "email": "mihe50@example.org",
+    "phone": "8 834 943 1148",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-3EC8758073"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 417.27,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    },
+    {
+      "product_id": "prd-1042",
+      "name": "Творог 5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 106.37,
+      "total_price": 212.74,
+      "kbju": {
+        "calories": 99.5,
+        "protein": 1.3,
+        "fat": 12.8,
+        "carbohydrates": 21.3
+      },
+      "manufacturer": {
+        "name": "ООО «Родионова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "2629931989"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Багет французский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 142.13,
+      "total_price": 284.26,
+      "kbju": {
+        "calories": 369.8,
+        "protein": 9.8,
+        "fat": 10.7,
+        "carbohydrates": 28.5
+      },
+      "manufacturer": {
+        "name": "РАО «Суханов-Воробьев»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "9338257411"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Пирожное эклер",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 85.27,
+      "total_price": 255.81,
+      "kbju": {
+        "calories": 265.9,
+        "protein": 5.4,
+        "fat": 7.8,
+        "carbohydrates": 0.7
+      },
+      "manufacturer": {
+        "name": "ЗАО «Рогов»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1480230320"
+      }
+    },
+    {
+      "product_id": "prd-1093",
+      "name": "Руккола",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 101.42,
+      "total_price": 101.42,
+      "kbju": {
+        "calories": 162.9,
+        "protein": 19.1,
+        "fat": 16.3,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Носков Лимитед",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "9532665396"
+      }
+    }
+  ],
+  "total_amount": 1271.5,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "пр. Тельмана",
+    "house": "5/5",
+    "apartment": "65",
+    "postal_code": "463719"
+  },
+  "purchase_datetime": "2025-10-28T20:44:02.399331"
+}

@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00126",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Варлаам",
+    "last_name": "Симонов",
+    "email": "aleksandr_19@example.net",
+    "phone": "+7 (901) 970-5651",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-A67A8D2C0D"
+  },
+  "store": {
+    "store_id": "str-02",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Волгодонск",
+      "street": "бул. Черняховского",
+      "house": "9",
+      "postal_code": "743493",
+      "coordinates": {
+        "latitude": 58.5147205,
+        "longitude": 102.589748
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 530.64,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1084",
+      "name": "Огурцы свежие",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 166.92,
+      "total_price": 333.84,
+      "kbju": {
+        "calories": 387.4,
+        "protein": 1.9,
+        "fat": 13.1,
+        "carbohydrates": 47.4
+      },
+      "manufacturer": {
+        "name": "РАО «Фомин-Ефремов»",
+        "country": "Россия",
+        "website": "https://ignatova.net",
+        "inn": "6627924599"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 143.94,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    }
+  ],
+  "total_amount": 1008.42,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Усолье Сибирское",
+    "street": "наб. Макарова",
+    "house": "2",
+    "apartment": "47",
+    "postal_code": "386152"
+  },
+  "purchase_datetime": "2025-09-26T11:04:02.422963"
+}

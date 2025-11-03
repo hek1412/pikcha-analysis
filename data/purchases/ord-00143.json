@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00143",
+  "customer": {
+    "customer_id": "cus-1042",
+    "first_name": "Агафья",
+    "last_name": "Лаврентьева",
+    "email": "noskovklavdi@example.com",
+    "phone": "8 (192) 500-94-94",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B2E344F6D6"
+  },
+  "store": {
+    "store_id": "str-23",
+    "store_name": "Большая Пикча — Магазин на пр. Шахтерский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Ейск",
+      "street": "ш. Северное",
+      "house": "3/1",
+      "postal_code": "368788",
+      "coordinates": {
+        "latitude": 12.5625435,
+        "longitude": -142.651931
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 386.07,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    },
+    {
+      "product_id": "prd-1057",
+      "name": "Молоко топленое",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 83.82,
+      "total_price": 251.46,
+      "kbju": {
+        "calories": 82.2,
+        "protein": 20.8,
+        "fat": 12.4,
+        "carbohydrates": 41.6
+      },
+      "manufacturer": {
+        "name": "НПО «Иванов»",
+        "country": "Россия",
+        "website": "https://danilova.info",
+        "inn": "7194478426"
+      }
+    },
+    {
+      "product_id": "prd-1073",
+      "name": "Манго",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 201.57,
+      "total_price": 201.57,
+      "kbju": {
+        "calories": 271.9,
+        "protein": 18.6,
+        "fat": 10.4,
+        "carbohydrates": 14.1
+      },
+      "manufacturer": {
+        "name": "РАО «Абрамов, Рыбаков и Баранова»",
+        "country": "Россия",
+        "website": "https://suvorov.net",
+        "inn": "9078600761"
+      }
+    },
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 889.02,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 278.18,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    }
+  ],
+  "total_amount": 2006.3,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Тулун",
+    "street": "пр. Тракторный",
+    "house": "9",
+    "apartment": "4",
+    "postal_code": "214068"
+  },
+  "purchase_datetime": "2025-10-14T15:58:02.433194"
+}

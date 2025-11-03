@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00187",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Макар",
+    "last_name": "Аксенова",
+    "email": "andronik_10@example.com",
+    "phone": "+7 324 619 36 08",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-A35C670E04"
+  },
+  "store": {
+    "store_id": "str-08",
+    "store_name": "Большая Пикча — Магазин на пер. Геологов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Котельнич",
+      "street": "бул. Ворошилова",
+      "house": "242",
+      "postal_code": "604708",
+      "coordinates": {
+        "latitude": -17.9425715,
+        "longitude": 144.629673
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 112.38,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    },
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 241.03,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1044",
+      "name": "Масло сливочное 82.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 180.18,
+      "total_price": 360.36,
+      "kbju": {
+        "calories": 102.8,
+        "protein": 7.7,
+        "fat": 9.2,
+        "carbohydrates": 42.6
+      },
+      "manufacturer": {
+        "name": "Егоров Лимитед",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1604164041"
+      }
+    }
+  ],
+  "total_amount": 713.77,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "purchase_datetime": "2025-09-11T17:16:02.454402"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1067",
+  "name": "Клубника свежая",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сладкая клубника",
+  "kbju": {
+    "calories": 225.9,
+    "protein": 18.5,
+    "fat": 9.5,
+    "carbohydrates": 53.9
+  },
+  "price": 410.83,
+  "unit": "упаковка",
+  "origin_country": "Россия",
+  "expiry_days": 10,
+  "is_organic": true,
+  "barcode": "8100659957754",
+  "manufacturer": {
+    "name": "ОАО «Гаврилов Петров»",
+    "country": "Россия",
+    "website": "https://oao.info",
+    "inn": "6620405800"
+  }
+}

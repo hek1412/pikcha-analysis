@@ -1,0 +1,39 @@
+{
+  "store_id": "str-13",
+  "store_name": "Большая Пикча — Магазин на пр. Азовский",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Майя Максимовна Шашкова",
+    "phone": "+7 709 702 16 39",
+    "email": "afinogen85@example.org"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "ш. Нагорное",
+    "house": "9/5",
+    "postal_code": "585642",
+    "coordinates": {
+      "latitude": 6.2892765,
+      "longitude": 102.311677
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-11-02"
+}

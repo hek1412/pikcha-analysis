@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00057",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Егор",
+    "last_name": "Воронов",
+    "email": "anisim_14@example.com",
+    "phone": "8 (775) 713-9767",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2C107115B1"
+  },
+  "store": {
+    "store_id": "str-11",
+    "store_name": "Большая Пикча — Магазин на ул. Ореховая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Куртамыш",
+      "street": "ш. Крупской",
+      "house": "8/3",
+      "postal_code": "890257",
+      "coordinates": {
+        "latitude": -41.594246,
+        "longitude": 7.086584
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 48.02,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    }
+  ],
+  "total_amount": 48.02,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Волгодонск",
+    "street": "ул. Энергетиков",
+    "house": "6/4",
+    "apartment": "29",
+    "postal_code": "819234"
+  },
+  "purchase_datetime": "2025-09-27T21:08:02.386751"
+}

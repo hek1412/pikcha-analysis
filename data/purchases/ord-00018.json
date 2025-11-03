@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00018",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Дементий",
+    "last_name": "Самойлов",
+    "email": "kallistrat_1979@example.com",
+    "phone": "+72886686713",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-4931203225"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1076",
+      "name": "Нектарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 248.35,
+      "total_price": 745.05,
+      "kbju": {
+        "calories": 220.0,
+        "protein": 11.5,
+        "fat": 8.0,
+        "carbohydrates": 35.0
+      },
+      "manufacturer": {
+        "name": "Суханова Лимитед",
+        "country": "Россия",
+        "website": "https://nikolaeva.net",
+        "inn": "6869706768"
+      }
+    },
+    {
+      "product_id": "prd-1093",
+      "name": "Руккола",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 101.42,
+      "total_price": 304.26,
+      "kbju": {
+        "calories": 162.9,
+        "protein": 19.1,
+        "fat": 16.3,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Носков Лимитед",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "9532665396"
+      }
+    }
+  ],
+  "total_amount": 1049.31,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "ш. Воронежское",
+    "house": "4/6",
+    "apartment": "36",
+    "postal_code": "979208"
+  },
+  "purchase_datetime": "2025-08-06T19:25:02.365608"
+}

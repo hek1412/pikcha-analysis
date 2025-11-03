@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00188",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Мариан",
+    "last_name": "Уварова",
+    "email": "anzhelika_1974@example.net",
+    "phone": "+7 677 965 1553",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7A98EBFED1"
+  },
+  "store": {
+    "store_id": "str-02",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Волгодонск",
+      "street": "бул. Черняховского",
+      "house": "9",
+      "postal_code": "743493",
+      "coordinates": {
+        "latitude": 58.5147205,
+        "longitude": 102.589748
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 159.66,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    },
+    {
+      "product_id": "prd-1094",
+      "name": "Чеснок",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 213.88,
+      "total_price": 213.88,
+      "kbju": {
+        "calories": 156.6,
+        "protein": 24.2,
+        "fat": 15.7,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Исакова Морозова»",
+        "country": "Россия",
+        "website": "https://knjazeva.edu",
+        "inn": "3026174315"
+      }
+    }
+  ],
+  "total_amount": 373.54,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "алл. Главная",
+    "house": "4",
+    "apartment": "80",
+    "postal_code": "921868"
+  },
+  "purchase_datetime": "2025-09-28T12:43:02.455401"
+}

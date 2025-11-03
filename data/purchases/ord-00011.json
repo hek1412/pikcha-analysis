@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00011",
+  "customer": {
+    "customer_id": "cus-1037",
+    "first_name": "Сократ",
+    "last_name": "Моисеев",
+    "email": "matveevalidija@example.org",
+    "phone": "+7 921 602 94 48",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-61DFE7B66C"
+  },
+  "store": {
+    "store_id": "str-36",
+    "store_name": "Маленькая Пикча — Магазин на бул. Невского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Медногорск",
+      "street": "алл. Набережная",
+      "house": "5",
+      "postal_code": "568397",
+      "coordinates": {
+        "latitude": 27.3794465,
+        "longitude": 113.998732
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Багет французский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 142.13,
+      "total_price": 284.26,
+      "kbju": {
+        "calories": 369.8,
+        "protein": 9.8,
+        "fat": 10.7,
+        "carbohydrates": 28.5
+      },
+      "manufacturer": {
+        "name": "РАО «Суханов-Воробьев»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "9338257411"
+      }
+    },
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 808.95,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    },
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 908.36,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    }
+  ],
+  "total_amount": 2001.57,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "ул. Вишневая",
+    "house": "84",
+    "apartment": "30",
+    "postal_code": "972387"
+  },
+  "purchase_datetime": "2025-10-25T01:01:02.361448"
+}

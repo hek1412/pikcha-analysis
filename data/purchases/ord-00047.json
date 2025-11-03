@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00047",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Прохор",
+    "last_name": "Григорьева",
+    "email": "gurevanonna@example.com",
+    "phone": "+70007474709",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7452B5721A"
+  },
+  "store": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Макушино",
+      "street": "ул. Малая",
+      "house": "1",
+      "postal_code": "122409",
+      "coordinates": {
+        "latitude": -88.8095785,
+        "longitude": -179.806809
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1077",
+      "name": "Слива",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 158.01,
+      "total_price": 316.02,
+      "kbju": {
+        "calories": 148.8,
+        "protein": 14.7,
+        "fat": 19.1,
+        "carbohydrates": 38.0
+      },
+      "manufacturer": {
+        "name": "АО «Носков-Орлова»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "9188837037"
+      }
+    }
+  ],
+  "total_amount": 316.02,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "purchase_datetime": "2025-09-24T07:19:02.381115"
+}

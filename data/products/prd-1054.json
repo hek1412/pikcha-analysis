@@ -1,0 +1,24 @@
+{
+  "id": "prd-1054",
+  "name": "Сулугуни",
+  "group": "🥛 Молочные продукты",
+  "description": "Рассольный сыр",
+  "kbju": {
+    "calories": 271.7,
+    "protein": 16.5,
+    "fat": 10.9,
+    "carbohydrates": 46.8
+  },
+  "price": 650.23,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 28,
+  "is_organic": true,
+  "barcode": "8820748115567",
+  "manufacturer": {
+    "name": "Дорофеев Лимитед",
+    "country": "Россия",
+    "website": "https://rao.net",
+    "inn": "1926699750"
+  }
+}

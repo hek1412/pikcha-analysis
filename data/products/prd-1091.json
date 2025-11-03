@@ -1,0 +1,24 @@
+{
+  "id": "prd-1091",
+  "name": "Шпинат",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежий шпинат в упаковке",
+  "kbju": {
+    "calories": 358.0,
+    "protein": 20.5,
+    "fat": 2.8,
+    "carbohydrates": 17.0
+  },
+  "price": 132.14,
+  "unit": "упаковка",
+  "origin_country": "Россия",
+  "expiry_days": 20,
+  "is_organic": false,
+  "barcode": "2043144283333",
+  "manufacturer": {
+    "name": "Борисхоф 1 (Inchcape)",
+    "country": "Россия",
+    "website": "https://ip.info",
+    "inn": "5696450633"
+  }
+}

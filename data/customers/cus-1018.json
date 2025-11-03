@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1018",
+  "first_name": "Аггей",
+  "last_name": "Шестаков",
+  "email": "korolevnikon@example.com",
+  "phone": "8 (274) 879-8460",
+  "birth_date": "1955-04-08",
+  "gender": "female",
+  "registration_date": "2025-01-20T21:50:02.342755",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-4FB5F567E9",
+  "purchase_location": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "ул. Малая",
+    "house": "1",
+    "postal_code": "122409"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "пер. Крымский",
+    "house": "17",
+    "apartment": "48",
+    "postal_code": "672559"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

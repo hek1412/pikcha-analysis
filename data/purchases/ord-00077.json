@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00077",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-23",
+    "store_name": "Большая Пикча — Магазин на пр. Шахтерский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Ейск",
+      "street": "ш. Северное",
+      "house": "3/1",
+      "postal_code": "368788",
+      "coordinates": {
+        "latitude": 12.5625435,
+        "longitude": -142.651931
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 446.58,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    }
+  ],
+  "total_amount": 446.58,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-09-03T21:48:02.397322"
+}

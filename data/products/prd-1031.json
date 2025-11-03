@@ -1,0 +1,24 @@
+{
+  "id": "prd-1031",
+  "name": "Креветки королевские",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Замороженные очищенные креветки",
+  "kbju": {
+    "calories": 256.0,
+    "protein": 20.0,
+    "fat": 4.1,
+    "carbohydrates": 49.1
+  },
+  "price": 471.93,
+  "unit": "упаковка",
+  "origin_country": "Казахстан",
+  "expiry_days": 14,
+  "is_organic": false,
+  "barcode": "9277983387508",
+  "manufacturer": {
+    "name": "Юг Руси",
+    "country": "Россия",
+    "website": "https://bashkirskaja.net",
+    "inn": "8860292375"
+  }
+}

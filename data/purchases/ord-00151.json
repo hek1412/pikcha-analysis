@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00151",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Прохор",
+    "last_name": "Григорьева",
+    "email": "gurevanonna@example.com",
+    "phone": "+70007474709",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7452B5721A"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 475.0,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    },
+    {
+      "product_id": "prd-1016",
+      "name": "Вафли шоколадные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 165.36,
+      "total_price": 496.08,
+      "kbju": {
+        "calories": 265.4,
+        "protein": 8.7,
+        "fat": 4.8,
+        "carbohydrates": 17.4
+      },
+      "manufacturer": {
+        "name": "ООО «Ефимова-Чернова»",
+        "country": "Россия",
+        "website": "https://rao.info",
+        "inn": "1520050733"
+      }
+    },
+    {
+      "product_id": "prd-1005",
+      "name": "Лаваш армянский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 60.52,
+      "total_price": 181.56,
+      "kbju": {
+        "calories": 101.6,
+        "protein": 22.7,
+        "fat": 12.1,
+        "carbohydrates": 46.9
+      },
+      "manufacturer": {
+        "name": "ООО «Степанов-Виноградова»",
+        "country": "Россия",
+        "website": "https://oao.biz",
+        "inn": "6294932461"
+      }
+    },
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 1686.81,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    }
+  ],
+  "total_amount": 2839.45,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "purchase_datetime": "2025-10-24T00:24:02.436931"
+}

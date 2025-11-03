@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00013",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Варлаам",
+    "last_name": "Симонов",
+    "email": "aleksandr_19@example.net",
+    "phone": "+7 (901) 970-5651",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-A67A8D2C0D"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1045",
+      "name": "Йогурт питьевой",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "бутылка",
+      "price_per_unit": 63.2,
+      "total_price": 126.4,
+      "kbju": {
+        "calories": 311.7,
+        "protein": 6.8,
+        "fat": 10.1,
+        "carbohydrates": 5.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Лаврентьев-Копылова»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6464616857"
+      }
+    },
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 288.24,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    },
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 241.03,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 242.14,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    },
+    {
+      "product_id": "prd-1038",
+      "name": "Нут сухой",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 193.37,
+      "total_price": 580.11,
+      "kbju": {
+        "calories": 194.2,
+        "protein": 19.1,
+        "fat": 19.8,
+        "carbohydrates": 46.1
+      },
+      "manufacturer": {
+        "name": "ИП «Третьякова, Игнатов и Фокина»",
+        "country": "Россия",
+        "website": "https://voronov.net",
+        "inn": "0370721819"
+      }
+    }
+  ],
+  "total_amount": 1477.92,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Усолье Сибирское",
+    "street": "наб. Макарова",
+    "house": "2",
+    "apartment": "47",
+    "postal_code": "386152"
+  },
+  "purchase_datetime": "2025-10-08T16:42:02.363087"
+}

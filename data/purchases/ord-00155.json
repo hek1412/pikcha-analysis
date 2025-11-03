@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00155",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Аполлинарий",
+    "last_name": "Елисеев",
+    "email": "sokrat19@example.net",
+    "phone": "8 837 673 0378",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-733A47FA3F"
+  },
+  "store": {
+    "store_id": "str-43",
+    "store_name": "Маленькая Пикча — Магазин на ш. Горное",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Тулун",
+      "street": "ул. Дружба",
+      "house": "9/2",
+      "postal_code": "011076",
+      "coordinates": {
+        "latitude": 88.1365595,
+        "longitude": 75.979124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1072",
+      "name": "Ананас",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 200.2,
+      "total_price": 600.6,
+      "kbju": {
+        "calories": 344.9,
+        "protein": 17.0,
+        "fat": 4.3,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Тетерина Лобанова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "4102446352"
+      }
+    },
+    {
+      "product_id": "prd-1036",
+      "name": "Индейка филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 450.66,
+      "total_price": 1351.98,
+      "kbju": {
+        "calories": 305.6,
+        "protein": 13.2,
+        "fat": 17.7,
+        "carbohydrates": 34.2
+      },
+      "manufacturer": {
+        "name": "РАО «Жданова, Прохорова и Дроздова»",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "0512905454"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 417.27,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    }
+  ],
+  "total_amount": 2369.85,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Рубцовск",
+    "street": "ш. Гаражное",
+    "house": "661",
+    "apartment": "71",
+    "postal_code": "926801"
+  },
+  "purchase_datetime": "2025-10-03T07:30:02.439021"
+}

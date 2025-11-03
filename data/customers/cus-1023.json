@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1023",
+  "first_name": "Клавдий",
+  "last_name": "Мамонтов",
+  "email": "izmail_1997@example.net",
+  "phone": "+79163482756",
+  "birth_date": "2001-12-17",
+  "gender": "female",
+  "registration_date": "2025-08-09T21:50:02.344793",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-16715E16D5",
+  "purchase_location": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "к. Абинск",
+    "street": "ул. Подлесная",
+    "house": "2",
+    "postal_code": "747429"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Абинск",
+    "street": "ул. Озерная",
+    "house": "12",
+    "apartment": "24",
+    "postal_code": "174066"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

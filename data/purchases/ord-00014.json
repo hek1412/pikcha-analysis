@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00014",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Варлаам",
+    "last_name": "Симонов",
+    "email": "aleksandr_19@example.net",
+    "phone": "+7 (901) 970-5651",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-A67A8D2C0D"
+  },
+  "store": {
+    "store_id": "str-25",
+    "store_name": "Большая Пикча — Магазин на пр. Николаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Туруханск",
+      "street": "пер. Космический",
+      "house": "2",
+      "postal_code": "152069",
+      "coordinates": {
+        "latitude": 26.8916205,
+        "longitude": 33.078996
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 192.52,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 199.15,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    },
+    {
+      "product_id": "prd-1026",
+      "name": "Яйца куриные С1",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "10 шт",
+      "price_per_unit": 93.7,
+      "total_price": 93.7,
+      "kbju": {
+        "calories": 337.7,
+        "protein": 8.1,
+        "fat": 11.6,
+        "carbohydrates": 50.9
+      },
+      "manufacturer": {
+        "name": "Трансмашхолдинг",
+        "country": "Россия",
+        "website": "https://zhuravlev.org",
+        "inn": "6407070459"
+      }
+    },
+    {
+      "product_id": "prd-1005",
+      "name": "Лаваш армянский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 60.52,
+      "total_price": 60.52,
+      "kbju": {
+        "calories": 101.6,
+        "protein": 22.7,
+        "fat": 12.1,
+        "carbohydrates": 46.9
+      },
+      "manufacturer": {
+        "name": "ООО «Степанов-Виноградова»",
+        "country": "Россия",
+        "website": "https://oao.biz",
+        "inn": "6294932461"
+      }
+    },
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 943.86,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    }
+  ],
+  "total_amount": 1489.75,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Усолье Сибирское",
+    "street": "наб. Макарова",
+    "house": "2",
+    "apartment": "47",
+    "postal_code": "386152"
+  },
+  "purchase_datetime": "2025-09-30T01:16:02.363087"
+}

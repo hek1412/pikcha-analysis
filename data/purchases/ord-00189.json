@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00189",
+  "customer": {
+    "customer_id": "cus-1022",
+    "first_name": "Феликс",
+    "last_name": "Архипов",
+    "email": "kira2017@example.com",
+    "phone": "+7 997 203 59 17",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B228FD7340"
+  },
+  "store": {
+    "store_id": "str-30",
+    "store_name": "Большая Пикча — Магазин на алл. Лунная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Соликамск",
+      "street": "бул. Заовражный",
+      "house": "9",
+      "postal_code": "738753",
+      "coordinates": {
+        "latitude": 48.3990695,
+        "longitude": 86.483418
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 2184.72,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Хлеб белый",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "булка",
+      "price_per_unit": 68.23,
+      "total_price": 68.23,
+      "kbju": {
+        "calories": 77.0,
+        "protein": 15.1,
+        "fat": 9.7,
+        "carbohydrates": 19.2
+      },
+      "manufacturer": {
+        "name": "РАО «Королева»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "5209171258"
+      }
+    }
+  ],
+  "total_amount": 2252.95,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Ейск",
+    "street": "бул. Невского",
+    "house": "951",
+    "apartment": "3",
+    "postal_code": "000954"
+  },
+  "purchase_datetime": "2025-08-24T00:36:02.455401"
+}

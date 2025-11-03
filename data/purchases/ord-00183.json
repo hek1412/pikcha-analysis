@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00183",
+  "customer": {
+    "customer_id": "cus-1006",
+    "first_name": "Марк",
+    "last_name": "Дементьев",
+    "email": "molchanovnazar@example.org",
+    "phone": "+7 249 133 19 74",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-11AD2EC30E"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 1686.81,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 79.83,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 156.38,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    },
+    {
+      "product_id": "prd-1074",
+      "name": "Авокадо",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 182.99,
+      "total_price": 365.98,
+      "kbju": {
+        "calories": 221.9,
+        "protein": 19.7,
+        "fat": 9.9,
+        "carbohydrates": 14.4
+      },
+      "manufacturer": {
+        "name": "Орехова Лтд",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4123763480"
+      }
+    },
+    {
+      "product_id": "prd-1088",
+      "name": "Кабачки",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 92.3,
+      "total_price": 92.3,
+      "kbju": {
+        "calories": 175.2,
+        "protein": 12.3,
+        "fat": 19.7,
+        "carbohydrates": 59.8
+      },
+      "manufacturer": {
+        "name": "ИП «Гусев»",
+        "country": "Россия",
+        "website": "https://vorontsova.net",
+        "inn": "7787584106"
+      }
+    }
+  ],
+  "total_amount": 2381.3,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Змеиногорск",
+    "street": "наб. Малиновая",
+    "house": "953",
+    "apartment": "17",
+    "postal_code": "225991"
+  },
+  "purchase_datetime": "2025-08-31T02:03:02.452397"
+}

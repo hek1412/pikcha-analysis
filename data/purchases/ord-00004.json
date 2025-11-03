@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00004",
+  "customer": {
+    "customer_id": "cus-1004",
+    "first_name": "Ермил",
+    "last_name": "Зыкова",
+    "email": "arsenimiheev@example.org",
+    "phone": "8 (044) 136-7593",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-147C5698EC"
+  },
+  "store": {
+    "store_id": "str-10",
+    "store_name": "Большая Пикча — Магазин на ул. Вишневая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Енисейск",
+      "street": "наб. Колхозная",
+      "house": "83",
+      "postal_code": "859582",
+      "coordinates": {
+        "latitude": -28.407351,
+        "longitude": 103.479885
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1072",
+      "name": "Ананас",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 200.2,
+      "total_price": 400.4,
+      "kbju": {
+        "calories": 344.9,
+        "protein": 17.0,
+        "fat": 4.3,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Тетерина Лобанова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "4102446352"
+      }
+    },
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 490.23,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    }
+  ],
+  "total_amount": 890.63,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Надым",
+    "street": "алл. Энергетиков",
+    "house": "7/2",
+    "apartment": "5",
+    "postal_code": "460587"
+  },
+  "purchase_datetime": "2025-10-30T15:15:02.358268"
+}

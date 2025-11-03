@@ -1,0 +1,24 @@
+{
+  "id": "prd-1008",
+  "name": "Слойка с яблоком",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Слоеное пирожное с яблочной начинкой",
+  "kbju": {
+    "calories": 348.5,
+    "protein": 22.0,
+    "fat": 13.4,
+    "carbohydrates": 56.7
+  },
+  "price": 75.24,
+  "unit": "шт",
+  "origin_country": "Казахстан",
+  "expiry_days": 9,
+  "is_organic": false,
+  "barcode": "4332805293476",
+  "manufacturer": {
+    "name": "ОАО «Власова»",
+    "country": "Россия",
+    "website": "https://krjukova.net",
+    "inn": "6076612834"
+  }
+}

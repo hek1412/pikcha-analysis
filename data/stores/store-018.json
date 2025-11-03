@@ -1,0 +1,39 @@
+{
+  "store_id": "store-018",
+  "store_name": "Большая Пикча — Магазин на пер. Геологов",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Потапова Екатерина Захаровна",
+    "phone": "+7 839 510 77 87",
+    "email": "radim_2021@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "с. Пушкин",
+    "street": "ш. Луговое",
+    "house": "2",
+    "postal_code": "157767",
+    "coordinates": {
+      "latitude": -89.025032,
+      "longitude": -160.847974
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-11-01"
+}

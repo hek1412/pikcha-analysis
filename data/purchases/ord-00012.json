@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00012",
+  "customer": {
+    "customer_id": "cus-1018",
+    "first_name": "Аггей",
+    "last_name": "Шестаков",
+    "email": "korolevnikon@example.com",
+    "phone": "8 (274) 879-8460",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4FB5F567E9"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 112.38,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Хлебцы ржаные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 126.53,
+      "total_price": 253.06,
+      "kbju": {
+        "calories": 185.1,
+        "protein": 4.3,
+        "fat": 14.6,
+        "carbohydrates": 56.6
+      },
+      "manufacturer": {
+        "name": "ООО «Шаров, Ефимова и Князев»",
+        "country": "Россия",
+        "website": "https://smirnova.edu",
+        "inn": "4709929010"
+      }
+    },
+    {
+      "product_id": "prd-1095",
+      "name": "Свекла",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 69.56,
+      "total_price": 139.12,
+      "kbju": {
+        "calories": 240.7,
+        "protein": 7.7,
+        "fat": 5.2,
+        "carbohydrates": 18.5
+      },
+      "manufacturer": {
+        "name": "Маркова Групп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "5458530985"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Круассан классический",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 107.87,
+      "total_price": 323.61,
+      "kbju": {
+        "calories": 227.0,
+        "protein": 6.3,
+        "fat": 0.9,
+        "carbohydrates": 16.9
+      },
+      "manufacturer": {
+        "name": "Дочки-Сыночки",
+        "country": "Россия",
+        "website": "https://oao.net",
+        "inn": "7109828064"
+      }
+    },
+    {
+      "product_id": "prd-1007",
+      "name": "Булка сдобная",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 51.87,
+      "total_price": 103.74,
+      "kbju": {
+        "calories": 308.0,
+        "protein": 24.6,
+        "fat": 4.1,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Авиакомпания Икар",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "7237481672"
+      }
+    }
+  ],
+  "total_amount": 931.91,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "пер. Крымский",
+    "house": "17",
+    "apartment": "48",
+    "postal_code": "672559"
+  },
+  "purchase_datetime": "2025-08-16T01:19:02.362544"
+}

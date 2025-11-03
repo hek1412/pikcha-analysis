@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00030",
+  "customer": {
+    "customer_id": "cus-1026",
+    "first_name": "Кирилл",
+    "last_name": "Мухин",
+    "email": "nikon66@example.org",
+    "phone": "8 (182) 159-0186",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B8EDB35EDD"
+  },
+  "store": {
+    "store_id": "str-43",
+    "store_name": "Маленькая Пикча — Магазин на ш. Горное",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Тулун",
+      "street": "ул. Дружба",
+      "house": "9/2",
+      "postal_code": "011076",
+      "coordinates": {
+        "latitude": 88.1365595,
+        "longitude": 75.979124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1011",
+      "name": "Хлебцы ржаные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 126.53,
+      "total_price": 379.59,
+      "kbju": {
+        "calories": 185.1,
+        "protein": 4.3,
+        "fat": 14.6,
+        "carbohydrates": 56.6
+      },
+      "manufacturer": {
+        "name": "ООО «Шаров, Ефимова и Князев»",
+        "country": "Россия",
+        "website": "https://smirnova.edu",
+        "inn": "4709929010"
+      }
+    }
+  ],
+  "total_amount": 379.59,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Красноселькуп",
+    "street": "наб. Высокая",
+    "house": "1",
+    "apartment": "103",
+    "postal_code": "203182"
+  },
+  "purchase_datetime": "2025-08-20T10:19:02.371042"
+}

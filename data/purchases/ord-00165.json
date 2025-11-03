@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00165",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Глафира",
+    "last_name": "Туров",
+    "email": "fshilova@example.net",
+    "phone": "8 (314) 249-9017",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-63B0804C94"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 459.26,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    }
+  ],
+  "total_amount": 459.26,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "purchase_datetime": "2025-11-01T09:54:02.444359"
+}

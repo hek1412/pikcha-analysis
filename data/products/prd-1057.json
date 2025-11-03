@@ -1,0 +1,24 @@
+{
+  "id": "prd-1057",
+  "name": "Молоко топленое",
+  "group": "🥛 Молочные продукты",
+  "description": "Топленое молоко в бутылке",
+  "kbju": {
+    "calories": 82.2,
+    "protein": 20.8,
+    "fat": 12.4,
+    "carbohydrates": 41.6
+  },
+  "price": 83.82,
+  "unit": "л",
+  "origin_country": "Казахстан",
+  "expiry_days": 12,
+  "is_organic": true,
+  "barcode": "3212706050082",
+  "manufacturer": {
+    "name": "НПО «Иванов»",
+    "country": "Россия",
+    "website": "https://danilova.info",
+    "inn": "7194478426"
+  }
+}

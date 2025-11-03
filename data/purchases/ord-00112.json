@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00112",
+  "customer": {
+    "customer_id": "cus-1028",
+    "first_name": "Святослав",
+    "last_name": "Никифорова",
+    "email": "ninel89@example.net",
+    "phone": "8 015 565 28 81",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-E36241FEDB"
+  },
+  "store": {
+    "store_id": "str-01",
+    "store_name": "Большая Пикча — Магазин на наб. Аэродромная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Калачинск",
+      "street": "пер. Черняховского",
+      "house": "4",
+      "postal_code": "231224",
+      "coordinates": {
+        "latitude": -34.046527,
+        "longitude": -173.353438
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 282.54,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1095",
+      "name": "Свекла",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 69.56,
+      "total_price": 208.68,
+      "kbju": {
+        "calories": 240.7,
+        "protein": 7.7,
+        "fat": 5.2,
+        "carbohydrates": 18.5
+      },
+      "manufacturer": {
+        "name": "Маркова Групп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "5458530985"
+      }
+    },
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 386.07,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    },
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 121.07,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    },
+    {
+      "product_id": "prd-1081",
+      "name": "Морковь",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 56.98,
+      "total_price": 56.98,
+      "kbju": {
+        "calories": 181.8,
+        "protein": 15.0,
+        "fat": 7.8,
+        "carbohydrates": 52.6
+      },
+      "manufacturer": {
+        "name": "РАО «Мамонтова Никитина»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "3487128554"
+      }
+    }
+  ],
+  "total_amount": 1055.34,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Кашира",
+    "street": "наб. Зои Космодемьянской",
+    "house": "96",
+    "apartment": "12",
+    "postal_code": "796899"
+  },
+  "purchase_datetime": "2025-10-28T03:53:02.415575"
+}

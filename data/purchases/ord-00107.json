@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00107",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Аполлинарий",
+    "last_name": "Елисеев",
+    "email": "sokrat19@example.net",
+    "phone": "8 837 673 0378",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-733A47FA3F"
+  },
+  "store": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Макушино",
+      "street": "ул. Малая",
+      "house": "1",
+      "postal_code": "122409",
+      "coordinates": {
+        "latitude": -88.8095785,
+        "longitude": -179.806809
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Булка сдобная",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 51.87,
+      "total_price": 103.74,
+      "kbju": {
+        "calories": 308.0,
+        "protein": 24.6,
+        "fat": 4.1,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Авиакомпания Икар",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "7237481672"
+      }
+    },
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 423.81,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 143.94,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Булочка с маком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 32.33,
+      "total_price": 96.99,
+      "kbju": {
+        "calories": 217.9,
+        "protein": 20.1,
+        "fat": 17.2,
+        "carbohydrates": 11.3
+      },
+      "manufacturer": {
+        "name": "ЗАО «Лобанов Панова»",
+        "country": "Россия",
+        "website": "https://gk.org",
+        "inn": "2064946087"
+      }
+    }
+  ],
+  "total_amount": 768.48,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Рубцовск",
+    "street": "ш. Гаражное",
+    "house": "661",
+    "apartment": "71",
+    "postal_code": "926801"
+  },
+  "purchase_datetime": "2025-09-10T19:58:02.412576"
+}

@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00068",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-04",
+    "store_name": "Большая Пикча — Магазин на алл. Нефтяников",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Станиславского",
+      "house": "3",
+      "postal_code": "651290",
+      "coordinates": {
+        "latitude": 22.659354,
+        "longitude": -94.697124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 47.98,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Пирожное эклер",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 85.27,
+      "total_price": 85.27,
+      "kbju": {
+        "calories": 265.9,
+        "protein": 5.4,
+        "fat": 7.8,
+        "carbohydrates": 0.7
+      },
+      "manufacturer": {
+        "name": "ЗАО «Рогов»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1480230320"
+      }
+    },
+    {
+      "product_id": "prd-1054",
+      "name": "Сулугуни",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 650.23,
+      "total_price": 1950.69,
+      "kbju": {
+        "calories": 271.7,
+        "protein": 16.5,
+        "fat": 10.9,
+        "carbohydrates": 46.8
+      },
+      "manufacturer": {
+        "name": "Дорофеев Лимитед",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1926699750"
+      }
+    },
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 398.3,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    },
+    {
+      "product_id": "prd-1016",
+      "name": "Вафли шоколадные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 165.36,
+      "total_price": 496.08,
+      "kbju": {
+        "calories": 265.4,
+        "protein": 8.7,
+        "fat": 4.8,
+        "carbohydrates": 17.4
+      },
+      "manufacturer": {
+        "name": "ООО «Ефимова-Чернова»",
+        "country": "Россия",
+        "website": "https://rao.info",
+        "inn": "1520050733"
+      }
+    }
+  ],
+  "total_amount": 2978.32,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-09-11T11:11:02.392273"
+}

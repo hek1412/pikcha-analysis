@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00063",
+  "customer": {
+    "customer_id": "cus-1018",
+    "first_name": "Аггей",
+    "last_name": "Шестаков",
+    "email": "korolevnikon@example.com",
+    "phone": "8 (274) 879-8460",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4FB5F567E9"
+  },
+  "store": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Абинск",
+      "street": "ул. Подлесная",
+      "house": "2",
+      "postal_code": "747429",
+      "coordinates": {
+        "latitude": -61.394884,
+        "longitude": -97.912775
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1063",
+      "name": "Апельсины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 155.26,
+      "total_price": 465.78,
+      "kbju": {
+        "calories": 323.5,
+        "protein": 10.2,
+        "fat": 14.9,
+        "carbohydrates": 4.9
+      },
+      "manufacturer": {
+        "name": "ИП «Назаров Авдеева»",
+        "country": "Россия",
+        "website": "https://russki.info",
+        "inn": "6737490232"
+      }
+    },
+    {
+      "product_id": "prd-1054",
+      "name": "Сулугуни",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 650.23,
+      "total_price": 1300.46,
+      "kbju": {
+        "calories": 271.7,
+        "protein": 16.5,
+        "fat": 10.9,
+        "carbohydrates": 46.8
+      },
+      "manufacturer": {
+        "name": "Дорофеев Лимитед",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1926699750"
+      }
+    },
+    {
+      "product_id": "prd-1057",
+      "name": "Молоко топленое",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 83.82,
+      "total_price": 83.82,
+      "kbju": {
+        "calories": 82.2,
+        "protein": 20.8,
+        "fat": 12.4,
+        "carbohydrates": 41.6
+      },
+      "manufacturer": {
+        "name": "НПО «Иванов»",
+        "country": "Россия",
+        "website": "https://danilova.info",
+        "inn": "7194478426"
+      }
+    },
+    {
+      "product_id": "prd-1036",
+      "name": "Индейка филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 450.66,
+      "total_price": 901.32,
+      "kbju": {
+        "calories": 305.6,
+        "protein": 13.2,
+        "fat": 17.7,
+        "carbohydrates": 34.2
+      },
+      "manufacturer": {
+        "name": "РАО «Жданова, Прохорова и Дроздова»",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "0512905454"
+      }
+    },
+    {
+      "product_id": "prd-1037",
+      "name": "Утиная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 772.42,
+      "total_price": 2317.26,
+      "kbju": {
+        "calories": 285.3,
+        "protein": 10.3,
+        "fat": 9.9,
+        "carbohydrates": 44.6
+      },
+      "manufacturer": {
+        "name": "Туров Лтд",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "6357363041"
+      }
+    }
+  ],
+  "total_amount": 5068.64,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "пер. Крымский",
+    "house": "17",
+    "apartment": "48",
+    "postal_code": "672559"
+  },
+  "purchase_datetime": "2025-10-15T01:44:02.389758"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1069",
+  "name": "Черника свежая",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Лесная черника",
+  "kbju": {
+    "calories": 178.3,
+    "protein": 9.2,
+    "fat": 16.4,
+    "carbohydrates": 44.4
+  },
+  "price": 562.27,
+  "unit": "упаковка",
+  "origin_country": "Россия",
+  "expiry_days": 30,
+  "is_organic": false,
+  "barcode": "3779429149849",
+  "manufacturer": {
+    "name": "ОМПК",
+    "country": "Россия",
+    "website": "https://vad.ru",
+    "inn": "6336320795"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00082",
+  "customer": {
+    "customer_id": "cus-1003",
+    "first_name": "Олимпиада",
+    "last_name": "Константинова",
+    "email": "rodionovapolina@example.org",
+    "phone": "8 (255) 030-34-17",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-5F3B544DD4"
+  },
+  "store": {
+    "store_id": "str-17",
+    "store_name": "Большая Пикча — Магазин на пр. Розы Люксембург",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Верхний Уфалей",
+      "street": "наб. Водопроводная",
+      "house": "39",
+      "postal_code": "921814",
+      "coordinates": {
+        "latitude": 20.214807,
+        "longitude": -125.091426
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 576.48,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    },
+    {
+      "product_id": "prd-1090",
+      "name": "Цветная капуста",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 165.68,
+      "total_price": 497.04,
+      "kbju": {
+        "calories": 160.3,
+        "protein": 9.1,
+        "fat": 13.0,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "РАО «Некрасова, Казаков и Муравьев»",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "8629254037"
+      }
+    },
+    {
+      "product_id": "prd-1034",
+      "name": "Колбаса докторская",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 511.56,
+      "total_price": 1534.68,
+      "kbju": {
+        "calories": 150.8,
+        "protein": 21.1,
+        "fat": 12.3,
+        "carbohydrates": 30.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Кудряшов, Алексеев и Савельев»",
+        "country": "Россия",
+        "website": "https://oao.edu",
+        "inn": "4400278178"
+      }
+    }
+  ],
+  "total_amount": 2608.2,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Пышма",
+    "street": "пр. Первомайский",
+    "house": "96",
+    "apartment": "48",
+    "postal_code": "384777"
+  },
+  "purchase_datetime": "2025-08-31T06:35:02.399331"
+}

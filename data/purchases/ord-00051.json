@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00051",
+  "customer": {
+    "customer_id": "cus-1011",
+    "first_name": "Гостомысл",
+    "last_name": "Кириллова",
+    "email": "stanimir1990@example.net",
+    "phone": "+7 705 674 32 13",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-E212149334"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Хлеб ржаной",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "булка",
+      "price_per_unit": 180.38,
+      "total_price": 180.38,
+      "kbju": {
+        "calories": 139.7,
+        "protein": 7.3,
+        "fat": 11.0,
+        "carbohydrates": 53.0
+      },
+      "manufacturer": {
+        "name": "Журавлева Инк",
+        "country": "Россия",
+        "website": "https://ao.net",
+        "inn": "8803224874"
+      }
+    }
+  ],
+  "total_amount": 180.38,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Гаврилов-Ям",
+    "street": "наб. Ясная",
+    "house": "5",
+    "apartment": "41",
+    "postal_code": "466176"
+  },
+  "purchase_datetime": "2025-09-12T13:58:02.383698"
+}

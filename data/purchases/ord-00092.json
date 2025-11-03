@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00092",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Святополк",
+    "last_name": "Потапова",
+    "email": "feliksilin@example.org",
+    "phone": "+7 (605) 769-17-45",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-ACECAE50F8"
+  },
+  "store": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Абинск",
+      "street": "ул. Подлесная",
+      "house": "2",
+      "postal_code": "747429",
+      "coordinates": {
+        "latitude": -61.394884,
+        "longitude": -97.912775
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 78.19,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    },
+    {
+      "product_id": "prd-1048",
+      "name": "Сыр моцарелла",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 212.83,
+      "total_price": 212.83,
+      "kbju": {
+        "calories": 113.6,
+        "protein": 20.2,
+        "fat": 12.0,
+        "carbohydrates": 37.9
+      },
+      "manufacturer": {
+        "name": "ПТК Уголь",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "3191367283"
+      }
+    }
+  ],
+  "total_amount": 291.02,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Рыбинск",
+    "street": "наб. Геологов",
+    "house": "50",
+    "apartment": "5",
+    "postal_code": "431841"
+  },
+  "purchase_datetime": "2025-10-13T13:26:02.404368"
+}

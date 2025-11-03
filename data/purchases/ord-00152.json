@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00152",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Магнитогорск",
+      "street": "пер. Горный",
+      "house": "83",
+      "postal_code": "314017",
+      "coordinates": {
+        "latitude": -54.3100905,
+        "longitude": -3.014495
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 297.81,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1023",
+      "name": "Фарш говяжий",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 374.14,
+      "total_price": 374.14,
+      "kbju": {
+        "calories": 80.3,
+        "protein": 22.0,
+        "fat": 15.4,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "Никифорова Групп",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "4383103065"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 234.57,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    },
+    {
+      "product_id": "prd-1074",
+      "name": "Авокадо",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 182.99,
+      "total_price": 182.99,
+      "kbju": {
+        "calories": 221.9,
+        "protein": 19.7,
+        "fat": 9.9,
+        "carbohydrates": 14.4
+      },
+      "manufacturer": {
+        "name": "Орехова Лтд",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4123763480"
+      }
+    },
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 649.16,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    }
+  ],
+  "total_amount": 1738.67,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-10-24T15:16:02.437493"
+}

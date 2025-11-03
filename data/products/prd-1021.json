@@ -1,0 +1,24 @@
+{
+  "id": "prd-1021",
+  "name": "Говядина вырезка",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Мраморная говядина премиум",
+  "kbju": {
+    "calories": 256.2,
+    "protein": 1.3,
+    "fat": 10.4,
+    "carbohydrates": 46.9
+  },
+  "price": 661.74,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 6,
+  "is_organic": false,
+  "barcode": "4089512558120",
+  "manufacturer": {
+    "name": "НПО «Рыбакова Ершова»",
+    "country": "Россия",
+    "website": "https://zao.edu",
+    "inn": "7475046202"
+  }
+}

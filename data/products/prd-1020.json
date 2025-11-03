@@ -1,0 +1,24 @@
+{
+  "id": "prd-1020",
+  "name": "Куриная грудка",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Филе куриной грудки охлажденное",
+  "kbju": {
+    "calories": 322.8,
+    "protein": 1.8,
+    "fat": 18.5,
+    "carbohydrates": 9.2
+  },
+  "price": 313.9,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 20,
+  "is_organic": true,
+  "barcode": "4333405590415",
+  "manufacturer": {
+    "name": "НПО «Емельянов Калашников»",
+    "country": "Россия",
+    "website": "https://ao.com",
+    "inn": "2155040976"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1065",
+  "name": "Киви",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Зеленый киви",
+  "kbju": {
+    "calories": 386.8,
+    "protein": 2.7,
+    "fat": 5.8,
+    "carbohydrates": 44.1
+  },
+  "price": 199.15,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 12,
+  "is_organic": false,
+  "barcode": "3823774372619",
+  "manufacturer": {
+    "name": "ГК Невада (Самбери)",
+    "country": "Россия",
+    "website": "https://zao.org",
+    "inn": "1050656047"
+  }
+}

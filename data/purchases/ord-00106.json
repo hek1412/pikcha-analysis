@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00106",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Антип",
+    "last_name": "Воронцов",
+    "email": "azariborisov@example.net",
+    "phone": "83328138873",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-69C9BA218E"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 723.09,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    }
+  ],
+  "total_amount": 723.09,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Москва, МГУ",
+    "street": "ул. Прохладная",
+    "house": "517",
+    "apartment": "25",
+    "postal_code": "514668"
+  },
+  "purchase_datetime": "2025-09-30T00:20:02.411572"
+}

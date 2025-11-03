@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00017",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Макар",
+    "last_name": "Аксенова",
+    "email": "andronik_10@example.com",
+    "phone": "+7 324 619 36 08",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-A35C670E04"
+  },
+  "store": {
+    "store_id": "str-41",
+    "store_name": "Маленькая Пикча — Магазин на наб. Главная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Чайковский",
+      "street": "пр. Родниковый",
+      "house": "388",
+      "postal_code": "472515",
+      "coordinates": {
+        "latitude": -4.423512,
+        "longitude": 41.850504
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1063",
+      "name": "Апельсины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 155.26,
+      "total_price": 310.52,
+      "kbju": {
+        "calories": 323.5,
+        "protein": 10.2,
+        "fat": 14.9,
+        "carbohydrates": 4.9
+      },
+      "manufacturer": {
+        "name": "ИП «Назаров Авдеева»",
+        "country": "Россия",
+        "website": "https://russki.info",
+        "inn": "6737490232"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 342.26,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 159.66,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    },
+    {
+      "product_id": "prd-1073",
+      "name": "Манго",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 201.57,
+      "total_price": 403.14,
+      "kbju": {
+        "calories": 271.9,
+        "protein": 18.6,
+        "fat": 10.4,
+        "carbohydrates": 14.1
+      },
+      "manufacturer": {
+        "name": "РАО «Абрамов, Рыбаков и Баранова»",
+        "country": "Россия",
+        "website": "https://suvorov.net",
+        "inn": "9078600761"
+      }
+    },
+    {
+      "product_id": "prd-1048",
+      "name": "Сыр моцарелла",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 212.83,
+      "total_price": 212.83,
+      "kbju": {
+        "calories": 113.6,
+        "protein": 20.2,
+        "fat": 12.0,
+        "carbohydrates": 37.9
+      },
+      "manufacturer": {
+        "name": "ПТК Уголь",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "3191367283"
+      }
+    }
+  ],
+  "total_amount": 1428.41,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "purchase_datetime": "2025-10-20T17:17:02.364602"
+}

@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00058",
+  "customer": {
+    "customer_id": "cus-1042",
+    "first_name": "Агафья",
+    "last_name": "Лаврентьева",
+    "email": "noskovklavdi@example.com",
+    "phone": "8 (192) 500-94-94",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B2E344F6D6"
+  },
+  "store": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Макушино",
+      "street": "ул. Малая",
+      "house": "1",
+      "postal_code": "122409",
+      "coordinates": {
+        "latitude": -88.8095785,
+        "longitude": -179.806809
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1038",
+      "name": "Нут сухой",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 193.37,
+      "total_price": 193.37,
+      "kbju": {
+        "calories": 194.2,
+        "protein": 19.1,
+        "fat": 19.8,
+        "carbohydrates": 46.1
+      },
+      "manufacturer": {
+        "name": "ИП «Третьякова, Игнатов и Фокина»",
+        "country": "Россия",
+        "website": "https://voronov.net",
+        "inn": "0370721819"
+      }
+    },
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 265.32,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 99.27,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 74.08,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    },
+    {
+      "product_id": "prd-1081",
+      "name": "Морковь",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 56.98,
+      "total_price": 56.98,
+      "kbju": {
+        "calories": 181.8,
+        "protein": 15.0,
+        "fat": 7.8,
+        "carbohydrates": 52.6
+      },
+      "manufacturer": {
+        "name": "РАО «Мамонтова Никитина»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "3487128554"
+      }
+    }
+  ],
+  "total_amount": 689.02,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Тулун",
+    "street": "пр. Тракторный",
+    "house": "9",
+    "apartment": "4",
+    "postal_code": "214068"
+  },
+  "purchase_datetime": "2025-09-26T17:44:02.387759"
+}

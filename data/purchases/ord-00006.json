@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00006",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Макар",
+    "last_name": "Аксенова",
+    "email": "andronik_10@example.com",
+    "phone": "+7 324 619 36 08",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-A35C670E04"
+  },
+  "store": {
+    "store_id": "str-15",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Апатиты",
+      "street": "пер. Авиационный",
+      "house": "6",
+      "postal_code": "762465",
+      "coordinates": {
+        "latitude": -17.0851825,
+        "longitude": -177.501066
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1003",
+      "name": "Круассан классический",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 107.87,
+      "total_price": 323.61,
+      "kbju": {
+        "calories": 227.0,
+        "protein": 6.3,
+        "fat": 0.9,
+        "carbohydrates": 16.9
+      },
+      "manufacturer": {
+        "name": "Дочки-Сыночки",
+        "country": "Россия",
+        "website": "https://oao.net",
+        "inn": "7109828064"
+      }
+    },
+    {
+      "product_id": "prd-1068",
+      "name": "Малина свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 358.17,
+      "total_price": 358.17,
+      "kbju": {
+        "calories": 56.4,
+        "protein": 4.6,
+        "fat": 6.4,
+        "carbohydrates": 21.2
+      },
+      "manufacturer": {
+        "name": "АО «Сысоева, Емельянов и Дьячков»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "0706144359"
+      }
+    }
+  ],
+  "total_amount": 681.78,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "purchase_datetime": "2025-08-28T16:13:02.359335"
+}

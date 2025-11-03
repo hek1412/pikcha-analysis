@@ -1,0 +1,24 @@
+{
+  "id": "prd-1026",
+  "name": "Яйца куриные С1",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Свежие куриные яйца категории С1",
+  "kbju": {
+    "calories": 337.7,
+    "protein": 8.1,
+    "fat": 11.6,
+    "carbohydrates": 50.9
+  },
+  "price": 93.7,
+  "unit": "10 шт",
+  "origin_country": "Казахстан",
+  "expiry_days": 26,
+  "is_organic": false,
+  "barcode": "5944336171148",
+  "manufacturer": {
+    "name": "Трансмашхолдинг",
+    "country": "Россия",
+    "website": "https://zhuravlev.org",
+    "inn": "6407070459"
+  }
+}

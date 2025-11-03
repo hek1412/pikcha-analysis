@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00180",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Корнил",
+    "last_name": "Костина",
+    "email": "mihe50@example.org",
+    "phone": "8 834 943 1148",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-3EC8758073"
+  },
+  "store": {
+    "store_id": "str-45",
+    "store_name": "Маленькая Пикча — Магазин на алл. Совхозная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Новый Уренгой",
+      "street": "алл. Октябрьская",
+      "house": "5",
+      "postal_code": "273061",
+      "coordinates": {
+        "latitude": -88.7495075,
+        "longitude": 158.74446
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1072",
+      "name": "Ананас",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 200.2,
+      "total_price": 400.4,
+      "kbju": {
+        "calories": 344.9,
+        "protein": 17.0,
+        "fat": 4.3,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Тетерина Лобанова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "4102446352"
+      }
+    },
+    {
+      "product_id": "prd-1053",
+      "name": "Айран",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "бутылка",
+      "price_per_unit": 84.52,
+      "total_price": 84.52,
+      "kbju": {
+        "calories": 62.6,
+        "protein": 13.0,
+        "fat": 13.9,
+        "carbohydrates": 47.8
+      },
+      "manufacturer": {
+        "name": "Дмитриева Лимитед",
+        "country": "Россия",
+        "website": "https://eppl.biz",
+        "inn": "8863514463"
+      }
+    }
+  ],
+  "total_amount": 484.92,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "пр. Тельмана",
+    "house": "5/5",
+    "apartment": "65",
+    "postal_code": "463719"
+  },
+  "purchase_datetime": "2025-10-05T05:41:02.451891"
+}

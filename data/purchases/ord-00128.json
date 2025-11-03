@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00128",
+  "customer": {
+    "customer_id": "cus-1042",
+    "first_name": "Агафья",
+    "last_name": "Лаврентьева",
+    "email": "noskovklavdi@example.com",
+    "phone": "8 (192) 500-94-94",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B2E344F6D6"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1047",
+      "name": "Сыр российский",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 515.03,
+      "total_price": 1030.06,
+      "kbju": {
+        "calories": 163.1,
+        "protein": 24.4,
+        "fat": 14.4,
+        "carbohydrates": 22.7
+      },
+      "manufacturer": {
+        "name": "НПО «Селезнев Прохоров»",
+        "country": "Россия",
+        "website": "https://t2.ru",
+        "inn": "4660525476"
+      }
+    },
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 943.86,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    },
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 808.95,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    }
+  ],
+  "total_amount": 2782.87,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Тулун",
+    "street": "пр. Тракторный",
+    "house": "9",
+    "apartment": "4",
+    "postal_code": "214068"
+  },
+  "purchase_datetime": "2025-10-20T09:24:02.424077"
+}

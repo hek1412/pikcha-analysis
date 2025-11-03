@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1038",
+  "first_name": "Фотий",
+  "last_name": "Фролов",
+  "email": "zahar26@example.com",
+  "phone": "8 039 849 93 43",
+  "birth_date": "1972-12-29",
+  "gender": "female",
+  "registration_date": "2025-10-11T21:50:02.352539",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-DB5AF5AC07",
+  "purchase_location": {
+    "store_id": "str-39",
+    "store_name": "Маленькая Пикча — Магазин на ш. Максима Горького",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "бул. Есенина",
+    "house": "9/4",
+    "postal_code": "647868"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

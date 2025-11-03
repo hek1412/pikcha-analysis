@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00089",
+  "customer": {
+    "customer_id": "cus-1009",
+    "first_name": "Антип",
+    "last_name": "Дмитриев",
+    "email": "pankrat_2019@example.com",
+    "phone": "8 316 462 2028",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-174A6A118F"
+  },
+  "store": {
+    "store_id": "str-10",
+    "store_name": "Большая Пикча — Магазин на ул. Вишневая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Енисейск",
+      "street": "наб. Колхозная",
+      "house": "83",
+      "postal_code": "859582",
+      "coordinates": {
+        "latitude": -28.407351,
+        "longitude": 103.479885
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1078",
+      "name": "Черешня",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 470.07,
+      "total_price": 470.07,
+      "kbju": {
+        "calories": 236.9,
+        "protein": 24.9,
+        "fat": 2.0,
+        "carbohydrates": 59.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Федоров Сорокин»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6640406768"
+      }
+    },
+    {
+      "product_id": "prd-1042",
+      "name": "Творог 5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 106.37,
+      "total_price": 212.74,
+      "kbju": {
+        "calories": 99.5,
+        "protein": 1.3,
+        "fat": 12.8,
+        "carbohydrates": 21.3
+      },
+      "manufacturer": {
+        "name": "ООО «Родионова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "2629931989"
+      }
+    }
+  ],
+  "total_amount": 682.81,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Енисейск",
+    "street": "наб. Привокзальная",
+    "house": "75",
+    "apartment": "88",
+    "postal_code": "422585"
+  },
+  "purchase_datetime": "2025-08-29T03:57:02.403368"
+}

@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00005",
+  "customer": {
+    "customer_id": "cus-1022",
+    "first_name": "Феликс",
+    "last_name": "Архипов",
+    "email": "kira2017@example.com",
+    "phone": "+7 997 203 59 17",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B228FD7340"
+  },
+  "store": {
+    "store_id": "str-06",
+    "store_name": "Большая Пикча — Магазин на пр. Сельский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Рыбинск",
+      "street": "алл. Поперечная",
+      "house": "6/6",
+      "postal_code": "645782",
+      "coordinates": {
+        "latitude": 17.01501,
+        "longitude": -122.429601
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1018",
+      "name": "Пирожное эклер",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 85.27,
+      "total_price": 255.81,
+      "kbju": {
+        "calories": 265.9,
+        "protein": 5.4,
+        "fat": 7.8,
+        "carbohydrates": 0.7
+      },
+      "manufacturer": {
+        "name": "ЗАО «Рогов»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1480230320"
+      }
+    },
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 454.18,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    }
+  ],
+  "total_amount": 709.99,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Ейск",
+    "street": "бул. Невского",
+    "house": "951",
+    "apartment": "3",
+    "postal_code": "000954"
+  },
+  "purchase_datetime": "2025-09-26T16:35:02.358800"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1043",
+  "name": "Сметана 20%",
+  "group": "🥛 Молочные продукты",
+  "description": "Натуральная сметана",
+  "kbju": {
+    "calories": 230.3,
+    "protein": 3.9,
+    "fat": 13.0,
+    "carbohydrates": 44.8
+  },
+  "price": 96.34,
+  "unit": "упаковка",
+  "origin_country": "Беларусь",
+  "expiry_days": 12,
+  "is_organic": false,
+  "barcode": "4610131341697",
+  "manufacturer": {
+    "name": "АО «Медведева, Суханов и Лукин»",
+    "country": "Россия",
+    "website": "https://ao.ru",
+    "inn": "8646794662"
+  }
+}

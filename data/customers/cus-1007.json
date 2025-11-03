@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1007",
+  "first_name": "Парамон",
+  "last_name": "Большаков",
+  "email": "rjabovdorofe@example.com",
+  "phone": "+7 (556) 870-0511",
+  "birth_date": "1999-01-28",
+  "gender": "female",
+  "registration_date": "2025-06-27T21:50:02.337177",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-2139A14D90",
+  "purchase_location": {
+    "store_id": "str-08",
+    "store_name": "Большая Пикча — Магазин на пер. Геологов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "бул. Ворошилова",
+    "house": "242",
+    "postal_code": "604708"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

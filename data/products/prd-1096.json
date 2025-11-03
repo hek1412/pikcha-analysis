@@ -1,0 +1,24 @@
+{
+  "id": "prd-1096",
+  "name": "Редис",
+  "group": "🥦 Овощи и зелень",
+  "description": "Красный редис",
+  "kbju": {
+    "calories": 125.8,
+    "protein": 17.5,
+    "fat": 7.1,
+    "carbohydrates": 31.4
+  },
+  "price": 48.02,
+  "unit": "пучок",
+  "origin_country": "Беларусь",
+  "expiry_days": 7,
+  "is_organic": true,
+  "barcode": "4819784767698",
+  "manufacturer": {
+    "name": "ИП «Павлов, Сергеев и Хохлова»",
+    "country": "Россия",
+    "website": "https://ip.ru",
+    "inn": "8512349087"
+  }
+}

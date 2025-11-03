@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00186",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Агап",
+    "last_name": "Крюкова",
+    "email": "milen_1980@example.org",
+    "phone": "88041041194",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-92CECA924B"
+  },
+  "store": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Магнитогорск",
+      "street": "пер. Горный",
+      "house": "83",
+      "postal_code": "314017",
+      "coordinates": {
+        "latitude": -54.3100905,
+        "longitude": -3.014495
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 37.04,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    },
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 198.54,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    }
+  ],
+  "total_amount": 235.58,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Буйнакск",
+    "street": "ул. Абрикосовая",
+    "house": "8/4",
+    "apartment": "21",
+    "postal_code": "836191"
+  },
+  "purchase_datetime": "2025-10-09T15:32:02.454402"
+}

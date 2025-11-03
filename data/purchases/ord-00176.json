@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00176",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Глафира",
+    "last_name": "Туров",
+    "email": "fshilova@example.net",
+    "phone": "8 (314) 249-9017",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-63B0804C94"
+  },
+  "store": {
+    "store_id": "str-23",
+    "store_name": "Большая Пикча — Магазин на пр. Шахтерский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Ейск",
+      "street": "ш. Северное",
+      "house": "3/1",
+      "postal_code": "368788",
+      "coordinates": {
+        "latitude": 12.5625435,
+        "longitude": -142.651931
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1039",
+      "name": "Соя текстурированная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 177.94,
+      "total_price": 355.88,
+      "kbju": {
+        "calories": 301.4,
+        "protein": 20.0,
+        "fat": 0.6,
+        "carbohydrates": 44.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Хохлова Кудрявцева»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "5933419005"
+      }
+    }
+  ],
+  "total_amount": 355.88,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "purchase_datetime": "2025-08-30T18:22:02.449890"
+}

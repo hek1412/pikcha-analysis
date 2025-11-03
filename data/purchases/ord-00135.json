@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00135",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-39",
+    "store_name": "Маленькая Пикча — Магазин на ш. Максима Горького",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Кунгур",
+      "street": "бул. Есенина",
+      "house": "9/4",
+      "postal_code": "647868",
+      "coordinates": {
+        "latitude": 18.3695865,
+        "longitude": 101.631344
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 143.94,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    },
+    {
+      "product_id": "prd-1020",
+      "name": "Куриная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 313.9,
+      "total_price": 313.9,
+      "kbju": {
+        "calories": 322.8,
+        "protein": 1.8,
+        "fat": 18.5,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "НПО «Емельянов Калашников»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "2155040976"
+      }
+    },
+    {
+      "product_id": "prd-1043",
+      "name": "Сметана 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 96.34,
+      "total_price": 96.34,
+      "kbju": {
+        "calories": 230.3,
+        "protein": 3.9,
+        "fat": 13.0,
+        "carbohydrates": 44.8
+      },
+      "manufacturer": {
+        "name": "АО «Медведева, Суханов и Лукин»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "8646794662"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 78.19,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    }
+  ],
+  "total_amount": 632.37,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-10-28T21:32:02.428380"
+}

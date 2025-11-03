@@ -1,0 +1,24 @@
+{
+  "id": "prd-1040",
+  "name": "Молоко 3.2%",
+  "group": "🥛 Молочные продукты",
+  "description": "Пастеризованное молоко",
+  "kbju": {
+    "calories": 53.6,
+    "protein": 10.1,
+    "fat": 10.3,
+    "carbohydrates": 35.6
+  },
+  "price": 99.27,
+  "unit": "л",
+  "origin_country": "Беларусь",
+  "expiry_days": 5,
+  "is_organic": true,
+  "barcode": "4689025594402",
+  "manufacturer": {
+    "name": "Гришин и партнеры",
+    "country": "Россия",
+    "website": "https://setevaja.org",
+    "inn": "9269814089"
+  }
+}

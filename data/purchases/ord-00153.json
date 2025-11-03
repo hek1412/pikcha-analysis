@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00153",
+  "customer": {
+    "customer_id": "cus-1023",
+    "first_name": "Клавдий",
+    "last_name": "Мамонтов",
+    "email": "izmail_1997@example.net",
+    "phone": "+79163482756",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-16715E16D5"
+  },
+  "store": {
+    "store_id": "str-43",
+    "store_name": "Маленькая Пикча — Магазин на ш. Горное",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Тулун",
+      "street": "ул. Дружба",
+      "house": "9/2",
+      "postal_code": "011076",
+      "coordinates": {
+        "latitude": 88.1365595,
+        "longitude": 75.979124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 821.66,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    }
+  ],
+  "total_amount": 821.66,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Абинск",
+    "street": "ул. Озерная",
+    "house": "12",
+    "apartment": "24",
+    "postal_code": "174066"
+  },
+  "purchase_datetime": "2025-08-30T08:40:02.438016"
+}

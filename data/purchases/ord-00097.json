@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00097",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Мариан",
+    "last_name": "Уварова",
+    "email": "anzhelika_1974@example.net",
+    "phone": "+7 677 965 1553",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7A98EBFED1"
+  },
+  "store": {
+    "store_id": "str-33",
+    "store_name": "Маленькая Пикча — Магазин на бул. Станционный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Усть-Кут",
+      "street": "наб. Лазурная",
+      "house": "669",
+      "postal_code": "223024",
+      "coordinates": {
+        "latitude": -80.6597625,
+        "longitude": -8.614027
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1058",
+      "name": "Бифидок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 101.47,
+      "total_price": 101.47,
+      "kbju": {
+        "calories": 53.7,
+        "protein": 17.3,
+        "fat": 1.4,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Цветкова»",
+        "country": "Россия",
+        "website": "https://bragina.ru",
+        "inn": "7707885088"
+      }
+    },
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 688.89,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    },
+    {
+      "product_id": "prd-1007",
+      "name": "Булка сдобная",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 51.87,
+      "total_price": 103.74,
+      "kbju": {
+        "calories": 308.0,
+        "protein": 24.6,
+        "fat": 4.1,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Авиакомпания Икар",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "7237481672"
+      }
+    }
+  ],
+  "total_amount": 894.1,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "алл. Главная",
+    "house": "4",
+    "apartment": "80",
+    "postal_code": "921868"
+  },
+  "purchase_datetime": "2025-08-17T12:06:02.407527"
+}

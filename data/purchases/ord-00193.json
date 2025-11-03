@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00193",
+  "customer": {
+    "customer_id": "cus-1004",
+    "first_name": "Ермил",
+    "last_name": "Зыкова",
+    "email": "arsenimiheev@example.org",
+    "phone": "8 (044) 136-7593",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-147C5698EC"
+  },
+  "store": {
+    "store_id": "str-08",
+    "store_name": "Большая Пикча — Магазин на пер. Геологов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Котельнич",
+      "street": "бул. Ворошилова",
+      "house": "242",
+      "postal_code": "604708",
+      "coordinates": {
+        "latitude": -17.9425715,
+        "longitude": 144.629673
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1046",
+      "name": "Ряженка 4%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 92.39,
+      "total_price": 92.39,
+      "kbju": {
+        "calories": 374.3,
+        "protein": 18.2,
+        "fat": 12.9,
+        "carbohydrates": 43.7
+      },
+      "manufacturer": {
+        "name": "Сафонов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://yarche.net",
+        "inn": "6001304148"
+      }
+    },
+    {
+      "product_id": "prd-1057",
+      "name": "Молоко топленое",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 83.82,
+      "total_price": 83.82,
+      "kbju": {
+        "calories": 82.2,
+        "protein": 20.8,
+        "fat": 12.4,
+        "carbohydrates": 41.6
+      },
+      "manufacturer": {
+        "name": "НПО «Иванов»",
+        "country": "Россия",
+        "website": "https://danilova.info",
+        "inn": "7194478426"
+      }
+    },
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 198.54,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    }
+  ],
+  "total_amount": 374.75,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Надым",
+    "street": "алл. Энергетиков",
+    "house": "7/2",
+    "apartment": "5",
+    "postal_code": "460587"
+  },
+  "purchase_datetime": "2025-08-04T16:15:02.458434"
+}

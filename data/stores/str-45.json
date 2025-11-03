@@ -1,0 +1,39 @@
+{
+  "store_id": "str-45",
+  "store_name": "Маленькая Пикча — Магазин на алл. Совхозная",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Ефимов Поликарп Харламович",
+    "phone": "+76048208107",
+    "email": "davidovleon@example.org"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "клх Новый Уренгой",
+    "street": "алл. Октябрьская",
+    "house": "5",
+    "postal_code": "273061",
+    "coordinates": {
+      "latitude": -88.7495075,
+      "longitude": 158.74446
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-11-02"
+}

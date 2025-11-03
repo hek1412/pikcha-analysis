@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00041",
+  "customer": {
+    "customer_id": "cus-1024",
+    "first_name": "Федот",
+    "last_name": "Щукина",
+    "email": "ilarionmiheev@example.org",
+    "phone": "+70683309351",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-F618679025"
+  },
+  "store": {
+    "store_id": "str-05",
+    "store_name": "Большая Пикча — Магазин на бул. Садовый",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Надым",
+      "street": "пер. Береговой",
+      "house": "512",
+      "postal_code": "665788",
+      "coordinates": {
+        "latitude": 31.201544,
+        "longitude": -97.116064
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 513.39,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1081",
+      "name": "Морковь",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 56.98,
+      "total_price": 113.96,
+      "kbju": {
+        "calories": 181.8,
+        "protein": 15.0,
+        "fat": 7.8,
+        "carbohydrates": 52.6
+      },
+      "manufacturer": {
+        "name": "РАО «Мамонтова Никитина»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "3487128554"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Багет французский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 142.13,
+      "total_price": 426.39,
+      "kbju": {
+        "calories": 369.8,
+        "protein": 9.8,
+        "fat": 10.7,
+        "carbohydrates": 28.5
+      },
+      "manufacturer": {
+        "name": "РАО «Суханов-Воробьев»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "9338257411"
+      }
+    }
+  ],
+  "total_amount": 1053.74,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Туруханск",
+    "street": "пер. Дачный",
+    "house": "2",
+    "apartment": "24",
+    "postal_code": "943707"
+  },
+  "purchase_datetime": "2025-10-26T03:30:02.376047"
+}

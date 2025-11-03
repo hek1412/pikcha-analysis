@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00163",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Дементий",
+    "last_name": "Самойлов",
+    "email": "kallistrat_1979@example.com",
+    "phone": "+72886686713",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-4931203225"
+  },
+  "store": {
+    "store_id": "str-45",
+    "store_name": "Маленькая Пикча — Магазин на алл. Совхозная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Новый Уренгой",
+      "street": "алл. Октябрьская",
+      "house": "5",
+      "postal_code": "273061",
+      "coordinates": {
+        "latitude": -88.7495075,
+        "longitude": 158.74446
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1002",
+      "name": "Булочка с маком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 32.33,
+      "total_price": 96.99,
+      "kbju": {
+        "calories": 217.9,
+        "protein": 20.1,
+        "fat": 17.2,
+        "carbohydrates": 11.3
+      },
+      "manufacturer": {
+        "name": "ЗАО «Лобанов Панова»",
+        "country": "Россия",
+        "website": "https://gk.org",
+        "inn": "2064946087"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 144.06,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    },
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 475.0,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    }
+  ],
+  "total_amount": 716.05,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "ш. Воронежское",
+    "house": "4/6",
+    "apartment": "36",
+    "postal_code": "979208"
+  },
+  "purchase_datetime": "2025-09-21T12:34:02.443351"
+}

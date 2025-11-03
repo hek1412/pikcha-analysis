@@ -1,0 +1,24 @@
+{
+  "id": "prd-1013",
+  "name": "Бублики традиционные",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Русские баранки",
+  "kbju": {
+    "calories": 346.7,
+    "protein": 6.7,
+    "fat": 18.3,
+    "carbohydrates": 40.2
+  },
+  "price": 101.13,
+  "unit": "упаковка",
+  "origin_country": "Россия",
+  "expiry_days": 10,
+  "is_organic": false,
+  "barcode": "1894590948830",
+  "manufacturer": {
+    "name": "ОТП Банк",
+    "country": "Россия",
+    "website": "https://zao.net",
+    "inn": "5262234073"
+  }
+}

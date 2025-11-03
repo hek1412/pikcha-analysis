@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00046",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Хлеб ржаной",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "булка",
+      "price_per_unit": 180.38,
+      "total_price": 541.14,
+      "kbju": {
+        "calories": 139.7,
+        "protein": 7.3,
+        "fat": 11.0,
+        "carbohydrates": 53.0
+      },
+      "manufacturer": {
+        "name": "Журавлева Инк",
+        "country": "Россия",
+        "website": "https://ao.net",
+        "inn": "8803224874"
+      }
+    },
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 363.21,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    }
+  ],
+  "total_amount": 904.35,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-10-01T04:01:02.381115"
+}

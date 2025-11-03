@@ -1,0 +1,24 @@
+{
+  "id": "prd-1094",
+  "name": "Чеснок",
+  "group": "🥦 Овощи и зелень",
+  "description": "Озимый чеснок",
+  "kbju": {
+    "calories": 156.6,
+    "protein": 24.2,
+    "fat": 15.7,
+    "carbohydrates": 16.5
+  },
+  "price": 213.88,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 26,
+  "is_organic": true,
+  "barcode": "9155998769086",
+  "manufacturer": {
+    "name": "ОАО «Исакова Морозова»",
+    "country": "Россия",
+    "website": "https://knjazeva.edu",
+    "inn": "3026174315"
+  }
+}

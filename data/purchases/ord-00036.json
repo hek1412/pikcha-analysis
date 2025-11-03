@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00036",
+  "customer": {
+    "customer_id": "cus-1003",
+    "first_name": "Олимпиада",
+    "last_name": "Константинова",
+    "email": "rodionovapolina@example.org",
+    "phone": "8 (255) 030-34-17",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-5F3B544DD4"
+  },
+  "store": {
+    "store_id": "str-27",
+    "store_name": "Большая Пикча — Магазин на пр. Дарвина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Красноселькуп",
+      "street": "алл. Металлистов",
+      "house": "9/2",
+      "postal_code": "379326",
+      "coordinates": {
+        "latitude": -64.7011985,
+        "longitude": -58.517585
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1020",
+      "name": "Куриная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 313.9,
+      "total_price": 627.8,
+      "kbju": {
+        "calories": 322.8,
+        "protein": 1.8,
+        "fat": 18.5,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "НПО «Емельянов Калашников»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "2155040976"
+      }
+    },
+    {
+      "product_id": "prd-1070",
+      "name": "Гранат",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 197.64,
+      "total_price": 197.64,
+      "kbju": {
+        "calories": 268.6,
+        "protein": 13.6,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "РАО «Гаврилов Быков»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "1063575140"
+      }
+    },
+    {
+      "product_id": "prd-1054",
+      "name": "Сулугуни",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 650.23,
+      "total_price": 650.23,
+      "kbju": {
+        "calories": 271.7,
+        "protein": 16.5,
+        "fat": 10.9,
+        "carbohydrates": 46.8
+      },
+      "manufacturer": {
+        "name": "Дорофеев Лимитед",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1926699750"
+      }
+    },
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 199.15,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    }
+  ],
+  "total_amount": 1674.82,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Пышма",
+    "street": "пр. Первомайский",
+    "house": "96",
+    "apartment": "48",
+    "postal_code": "384777"
+  },
+  "purchase_datetime": "2025-09-24T07:22:02.374048"
+}

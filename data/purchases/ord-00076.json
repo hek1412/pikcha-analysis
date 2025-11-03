@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00076",
+  "customer": {
+    "customer_id": "cus-1040",
+    "first_name": "Яков",
+    "last_name": "Королева",
+    "email": "baranovdobroslav@example.org",
+    "phone": "8 (931) 578-9387",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-6A3FD3C15A"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 297.81,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 417.27,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    },
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 74.08,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    }
+  ],
+  "total_amount": 789.16,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Чайковский",
+    "street": "алл. Нефтяников",
+    "house": "32",
+    "apartment": "112",
+    "postal_code": "001017"
+  },
+  "purchase_datetime": "2025-08-07T13:18:02.397322"
+}

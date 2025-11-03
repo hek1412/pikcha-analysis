@@ -1,0 +1,24 @@
+{
+  "id": "prd-1033",
+  "name": "Бедро куриное",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Куриное бедро без кости",
+  "kbju": {
+    "calories": 164.6,
+    "protein": 6.8,
+    "fat": 2.4,
+    "carbohydrates": 6.3
+  },
+  "price": 269.65,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 10,
+  "is_organic": true,
+  "barcode": "2264959526204",
+  "manufacturer": {
+    "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+    "country": "Россия",
+    "website": "https://mts-bank.net",
+    "inn": "4766488645"
+  }
+}

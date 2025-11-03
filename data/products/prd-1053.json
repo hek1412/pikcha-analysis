@@ -1,0 +1,24 @@
+{
+  "id": "prd-1053",
+  "name": "Айран",
+  "group": "🥛 Молочные продукты",
+  "description": "Кисломолочный напиток с солью",
+  "kbju": {
+    "calories": 62.6,
+    "protein": 13.0,
+    "fat": 13.9,
+    "carbohydrates": 47.8
+  },
+  "price": 84.52,
+  "unit": "бутылка",
+  "origin_country": "Россия",
+  "expiry_days": 26,
+  "is_organic": true,
+  "barcode": "2957044398649",
+  "manufacturer": {
+    "name": "Дмитриева Лимитед",
+    "country": "Россия",
+    "website": "https://eppl.biz",
+    "inn": "8863514463"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1088",
+  "name": "Кабачки",
+  "group": "🥦 Овощи и зелень",
+  "description": "Молодые кабачки",
+  "kbju": {
+    "calories": 175.2,
+    "protein": 12.3,
+    "fat": 19.7,
+    "carbohydrates": 59.8
+  },
+  "price": 92.3,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 11,
+  "is_organic": false,
+  "barcode": "1339631777609",
+  "manufacturer": {
+    "name": "ИП «Гусев»",
+    "country": "Россия",
+    "website": "https://vorontsova.net",
+    "inn": "7787584106"
+  }
+}

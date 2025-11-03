@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00133",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Прохор",
+    "last_name": "Григорьева",
+    "email": "gurevanonna@example.com",
+    "phone": "+70007474709",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7452B5721A"
+  },
+  "store": {
+    "store_id": "str-05",
+    "store_name": "Большая Пикча — Магазин на бул. Садовый",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Надым",
+      "street": "пер. Береговой",
+      "house": "512",
+      "postal_code": "665788",
+      "coordinates": {
+        "latitude": 31.201544,
+        "longitude": -97.116064
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 513.39,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1084",
+      "name": "Огурцы свежие",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 166.92,
+      "total_price": 500.76,
+      "kbju": {
+        "calories": 387.4,
+        "protein": 1.9,
+        "fat": 13.1,
+        "carbohydrates": 47.4
+      },
+      "manufacturer": {
+        "name": "РАО «Фомин-Ефремов»",
+        "country": "Россия",
+        "website": "https://ignatova.net",
+        "inn": "6627924599"
+      }
+    },
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 1298.32,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    },
+    {
+      "product_id": "prd-1072",
+      "name": "Ананас",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 200.2,
+      "total_price": 400.4,
+      "kbju": {
+        "calories": 344.9,
+        "protein": 17.0,
+        "fat": 4.3,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Тетерина Лобанова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "4102446352"
+      }
+    }
+  ],
+  "total_amount": 2712.87,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "purchase_datetime": "2025-10-09T23:30:02.427290"
+}

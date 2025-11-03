@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00101",
+  "customer": {
+    "customer_id": "cus-1026",
+    "first_name": "Кирилл",
+    "last_name": "Мухин",
+    "email": "nikon66@example.org",
+    "phone": "8 (182) 159-0186",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B8EDB35EDD"
+  },
+  "store": {
+    "store_id": "str-42",
+    "store_name": "Маленькая Пикча — Магазин на алл. Студенческая",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Великие Луки",
+      "street": "бул. Октябрьский",
+      "house": "415",
+      "postal_code": "874981",
+      "coordinates": {
+        "latitude": 15.322621,
+        "longitude": -61.503886
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 237.5,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    },
+    {
+      "product_id": "prd-1062",
+      "name": "Бананы",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 117.45,
+      "total_price": 117.45,
+      "kbju": {
+        "calories": 178.9,
+        "protein": 9.4,
+        "fat": 7.7,
+        "carbohydrates": 59.4
+      },
+      "manufacturer": {
+        "name": "РАО «Никитина»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "0839856714"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Булочка с маком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 32.33,
+      "total_price": 64.66,
+      "kbju": {
+        "calories": 217.9,
+        "protein": 20.1,
+        "fat": 17.2,
+        "carbohydrates": 11.3
+      },
+      "manufacturer": {
+        "name": "ЗАО «Лобанов Панова»",
+        "country": "Россия",
+        "website": "https://gk.org",
+        "inn": "2064946087"
+      }
+    }
+  ],
+  "total_amount": 419.61,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Красноселькуп",
+    "street": "наб. Высокая",
+    "house": "1",
+    "apartment": "103",
+    "postal_code": "203182"
+  },
+  "purchase_datetime": "2025-09-27T18:08:02.409533"
+}

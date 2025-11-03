@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00103",
+  "customer": {
+    "customer_id": "cus-1015",
+    "first_name": "Аполлон",
+    "last_name": "Брагин",
+    "email": "ereme1987@example.net",
+    "phone": "8 (017) 215-7216",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-13C993E4C6"
+  },
+  "store": {
+    "store_id": "str-11",
+    "store_name": "Большая Пикча — Магазин на ул. Ореховая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Куртамыш",
+      "street": "ш. Крупской",
+      "house": "8/3",
+      "postal_code": "890257",
+      "coordinates": {
+        "latitude": -41.594246,
+        "longitude": 7.086584
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1091",
+      "name": "Шпинат",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 132.14,
+      "total_price": 264.28,
+      "kbju": {
+        "calories": 358.0,
+        "protein": 20.5,
+        "fat": 2.8,
+        "carbohydrates": 17.0
+      },
+      "manufacturer": {
+        "name": "Борисхоф 1 (Inchcape)",
+        "country": "Россия",
+        "website": "https://ip.info",
+        "inn": "5696450633"
+      }
+    }
+  ],
+  "total_amount": 264.28,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Коммунальная",
+    "house": "82",
+    "apartment": "122",
+    "postal_code": "207674"
+  },
+  "purchase_datetime": "2025-08-16T02:49:02.409533"
+}

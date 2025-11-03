@@ -1,0 +1,24 @@
+{
+  "id": "prd-1015",
+  "name": "Пряники медовые",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Мягкие медовые пряники",
+  "kbju": {
+    "calories": 277.0,
+    "protein": 8.6,
+    "fat": 9.6,
+    "carbohydrates": 6.0
+  },
+  "price": 148.86,
+  "unit": "упаковка",
+  "origin_country": "Беларусь",
+  "expiry_days": 29,
+  "is_organic": false,
+  "barcode": "1037907506587",
+  "manufacturer": {
+    "name": "Абрамова и партнеры",
+    "country": "Россия",
+    "website": "https://zao.biz",
+    "inn": "1442836882"
+  }
+}

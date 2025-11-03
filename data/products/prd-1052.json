@@ -1,0 +1,24 @@
+{
+  "id": "prd-1052",
+  "name": "Простокваша",
+  "group": "🥛 Молочные продукты",
+  "description": "Кисломолочный продукт",
+  "kbju": {
+    "calories": 392.9,
+    "protein": 18.8,
+    "fat": 9.8,
+    "carbohydrates": 16.5
+  },
+  "price": 71.59,
+  "unit": "л",
+  "origin_country": "Казахстан",
+  "expiry_days": 5,
+  "is_organic": false,
+  "barcode": "1750515216418",
+  "manufacturer": {
+    "name": "НПО «Пономарева Громов»",
+    "country": "Россия",
+    "website": "https://nikolaeva.info",
+    "inn": "2657803717"
+  }
+}

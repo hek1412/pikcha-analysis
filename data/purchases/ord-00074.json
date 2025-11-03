@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00074",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Егор",
+    "last_name": "Воронов",
+    "email": "anisim_14@example.com",
+    "phone": "8 (775) 713-9767",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2C107115B1"
+  },
+  "store": {
+    "store_id": "str-14",
+    "store_name": "Большая Пикча — Магазин на бул. Мелиоративный",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Тольятти",
+      "street": "ул. Донская",
+      "house": "1/3",
+      "postal_code": "827734",
+      "coordinates": {
+        "latitude": 23.020955,
+        "longitude": -104.739956
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1039",
+      "name": "Соя текстурированная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 177.94,
+      "total_price": 177.94,
+      "kbju": {
+        "calories": 301.4,
+        "protein": 20.0,
+        "fat": 0.6,
+        "carbohydrates": 44.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Хохлова Кудрявцева»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "5933419005"
+      }
+    },
+    {
+      "product_id": "prd-1084",
+      "name": "Огурцы свежие",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 166.92,
+      "total_price": 333.84,
+      "kbju": {
+        "calories": 387.4,
+        "protein": 1.9,
+        "fat": 13.1,
+        "carbohydrates": 47.4
+      },
+      "manufacturer": {
+        "name": "РАО «Фомин-Ефремов»",
+        "country": "Россия",
+        "website": "https://ignatova.net",
+        "inn": "6627924599"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Рогалик с повидлом",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 47.98,
+      "total_price": 95.96,
+      "kbju": {
+        "calories": 306.3,
+        "protein": 13.9,
+        "fat": 19.5,
+        "carbohydrates": 33.6
+      },
+      "manufacturer": {
+        "name": "ФК Пульс",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "0545122334"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 79.83,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    },
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 562.27,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    }
+  ],
+  "total_amount": 1249.84,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Волгодонск",
+    "street": "ул. Энергетиков",
+    "house": "6/4",
+    "apartment": "29",
+    "postal_code": "819234"
+  },
+  "purchase_datetime": "2025-08-26T19:03:02.395273"
+}

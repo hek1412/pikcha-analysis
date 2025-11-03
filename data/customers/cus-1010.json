@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1010",
+  "first_name": "Наина",
+  "last_name": "Бурова",
+  "email": "natalja_2022@example.com",
+  "phone": "8 (977) 325-8096",
+  "birth_date": "1982-05-04",
+  "gender": "male",
+  "registration_date": "2025-05-12T21:50:02.338234",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-746BDFBF25",
+  "purchase_location": {
+    "store_id": "str-11",
+    "store_name": "Большая Пикча — Магазин на ул. Ореховая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "ст. Куртамыш",
+    "street": "ш. Крупской",
+    "house": "8/3",
+    "postal_code": "890257"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Куртамыш",
+    "street": "пр. Крупской",
+    "house": "396",
+    "apartment": "65",
+    "postal_code": "295152"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

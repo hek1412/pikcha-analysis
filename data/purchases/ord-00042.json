@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00042",
+  "customer": {
+    "customer_id": "cus-1002",
+    "first_name": "Владимир",
+    "last_name": "Мельникова",
+    "email": "komarovairaida@example.net",
+    "phone": "8 428 277 1070",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-EE958EA417"
+  },
+  "store": {
+    "store_id": "str-04",
+    "store_name": "Большая Пикча — Магазин на алл. Нефтяников",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Станиславского",
+      "house": "3",
+      "postal_code": "651290",
+      "coordinates": {
+        "latitude": 22.659354,
+        "longitude": -94.697124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 192.52,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 342.26,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1052",
+      "name": "Простокваша",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 71.59,
+      "total_price": 143.18,
+      "kbju": {
+        "calories": 392.9,
+        "protein": 18.8,
+        "fat": 9.8,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "НПО «Пономарева Громов»",
+        "country": "Россия",
+        "website": "https://nikolaeva.info",
+        "inn": "2657803717"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 234.57,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    }
+  ],
+  "total_amount": 912.53,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Новочеркасск",
+    "street": "пер. Снежный",
+    "house": "8",
+    "apartment": "34",
+    "postal_code": "254671"
+  },
+  "purchase_datetime": "2025-08-21T07:49:02.376047"
+}

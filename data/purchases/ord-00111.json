@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00111",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Антип",
+    "last_name": "Воронцов",
+    "email": "azariborisov@example.net",
+    "phone": "83328138873",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-69C9BA218E"
+  },
+  "store": {
+    "store_id": "str-04",
+    "store_name": "Большая Пикча — Магазин на алл. Нефтяников",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Станиславского",
+      "house": "3",
+      "postal_code": "651290",
+      "coordinates": {
+        "latitude": 22.659354,
+        "longitude": -94.697124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 386.07,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    },
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 821.66,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    }
+  ],
+  "total_amount": 1207.73,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Москва, МГУ",
+    "street": "ул. Прохладная",
+    "house": "517",
+    "apartment": "25",
+    "postal_code": "514668"
+  },
+  "purchase_datetime": "2025-09-10T15:26:02.415575"
+}

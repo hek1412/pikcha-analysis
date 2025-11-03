@@ -1,0 +1,24 @@
+{
+  "id": "prd-1034",
+  "name": "Колбаса докторская",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Вареная колбаса ГОСТ",
+  "kbju": {
+    "calories": 150.8,
+    "protein": 21.1,
+    "fat": 12.3,
+    "carbohydrates": 30.6
+  },
+  "price": 511.56,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 16,
+  "is_organic": false,
+  "barcode": "1798857850617",
+  "manufacturer": {
+    "name": "ЗАО «Кудряшов, Алексеев и Савельев»",
+    "country": "Россия",
+    "website": "https://oao.edu",
+    "inn": "4400278178"
+  }
+}

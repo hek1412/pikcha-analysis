@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00071",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 576.48,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 136.83,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    }
+  ],
+  "total_amount": 713.31,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-09-25T20:37:02.394276"
+}

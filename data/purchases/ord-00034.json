@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00034",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Фока",
+    "last_name": "Некрасов",
+    "email": "david_15@example.com",
+    "phone": "+72571730078",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-8D03700CFF"
+  },
+  "store": {
+    "store_id": "str-13",
+    "store_name": "Большая Пикча — Магазин на пр. Азовский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "ш. Нагорное",
+      "house": "9/5",
+      "postal_code": "585642",
+      "coordinates": {
+        "latitude": 6.2892765,
+        "longitude": 102.311677
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Хлеб ржаной",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "булка",
+      "price_per_unit": 180.38,
+      "total_price": 541.14,
+      "kbju": {
+        "calories": 139.7,
+        "protein": 7.3,
+        "fat": 11.0,
+        "carbohydrates": 53.0
+      },
+      "manufacturer": {
+        "name": "Журавлева Инк",
+        "country": "Россия",
+        "website": "https://ao.net",
+        "inn": "8803224874"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 274.56,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    }
+  ],
+  "total_amount": 815.7,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Плесецк",
+    "street": "пр. Орловский",
+    "house": "3/7",
+    "apartment": "49",
+    "postal_code": "520604"
+  },
+  "purchase_datetime": "2025-10-15T20:22:02.373047"
+}

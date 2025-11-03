@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00118",
+  "customer": {
+    "customer_id": "cus-1022",
+    "first_name": "Феликс",
+    "last_name": "Архипов",
+    "email": "kira2017@example.com",
+    "phone": "+7 997 203 59 17",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-B228FD7340"
+  },
+  "store": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Магнитогорск",
+      "street": "пер. Горный",
+      "house": "83",
+      "postal_code": "314017",
+      "coordinates": {
+        "latitude": -54.3100905,
+        "longitude": -3.014495
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 200.95,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    },
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 96.26,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    }
+  ],
+  "total_amount": 297.21,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Ейск",
+    "street": "бул. Невского",
+    "house": "951",
+    "apartment": "3",
+    "postal_code": "000954"
+  },
+  "purchase_datetime": "2025-09-29T20:37:02.419205"
+}

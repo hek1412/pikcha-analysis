@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00045",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-05",
+    "store_name": "Большая Пикча — Магазин на бул. Садовый",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Надым",
+      "street": "пер. Береговой",
+      "house": "512",
+      "postal_code": "665788",
+      "coordinates": {
+        "latitude": 31.201544,
+        "longitude": -97.116064
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 1124.54,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    },
+    {
+      "product_id": "prd-1088",
+      "name": "Кабачки",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 92.3,
+      "total_price": 184.6,
+      "kbju": {
+        "calories": 175.2,
+        "protein": 12.3,
+        "fat": 19.7,
+        "carbohydrates": 59.8
+      },
+      "manufacturer": {
+        "name": "ИП «Гусев»",
+        "country": "Россия",
+        "website": "https://vorontsova.net",
+        "inn": "7787584106"
+      }
+    },
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 265.32,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1050",
+      "name": "Творожок глазированный",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 39.39,
+      "total_price": 39.39,
+      "kbju": {
+        "calories": 96.1,
+        "protein": 1.0,
+        "fat": 18.2,
+        "carbohydrates": 27.1
+      },
+      "manufacturer": {
+        "name": "ОАО «Котова-Александрова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "7448951131"
+      }
+    },
+    {
+      "product_id": "prd-1074",
+      "name": "Авокадо",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 182.99,
+      "total_price": 182.99,
+      "kbju": {
+        "calories": 221.9,
+        "protein": 19.7,
+        "fat": 9.9,
+        "carbohydrates": 14.4
+      },
+      "manufacturer": {
+        "name": "Орехова Лтд",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4123763480"
+      }
+    }
+  ],
+  "total_amount": 1796.84,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-10-01T19:58:02.379613"
+}

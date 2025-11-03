@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00124",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Мариан",
+    "last_name": "Уварова",
+    "email": "anzhelika_1974@example.net",
+    "phone": "+7 677 965 1553",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7A98EBFED1"
+  },
+  "store": {
+    "store_id": "str-31",
+    "store_name": "Маленькая Пикча — Магазин на пр. Правды",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Плесецк",
+      "street": "ш. Киевское",
+      "house": "6",
+      "postal_code": "352491",
+      "coordinates": {
+        "latitude": -43.175736,
+        "longitude": 79.155368
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 482.06,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1099",
+      "name": "Петрушка",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 55.92,
+      "total_price": 167.76,
+      "kbju": {
+        "calories": 385.4,
+        "protein": 1.8,
+        "fat": 14.0,
+        "carbohydrates": 13.5
+      },
+      "manufacturer": {
+        "name": "ИП «Комиссаров Горбунова»",
+        "country": "Россия",
+        "website": "https://sharapova.net",
+        "inn": "9822695453"
+      }
+    },
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 649.16,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    },
+    {
+      "product_id": "prd-1038",
+      "name": "Нут сухой",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 193.37,
+      "total_price": 386.74,
+      "kbju": {
+        "calories": 194.2,
+        "protein": 19.1,
+        "fat": 19.8,
+        "carbohydrates": 46.1
+      },
+      "manufacturer": {
+        "name": "ИП «Третьякова, Игнатов и Фокина»",
+        "country": "Россия",
+        "website": "https://voronov.net",
+        "inn": "0370721819"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 274.56,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    }
+  ],
+  "total_amount": 1960.28,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "алл. Главная",
+    "house": "4",
+    "apartment": "80",
+    "postal_code": "921868"
+  },
+  "purchase_datetime": "2025-08-17T06:08:02.421718"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1039",
+  "first_name": "Марина",
+  "last_name": "Красильникова",
+  "email": "pbragin@example.net",
+  "phone": "+7 (065) 006-4451",
+  "birth_date": "1960-01-30",
+  "gender": "female",
+  "registration_date": "2025-01-24T21:50:02.353068",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-4DDEF8822E",
+  "purchase_location": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "пер. Горный",
+    "house": "83",
+    "postal_code": "314017"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

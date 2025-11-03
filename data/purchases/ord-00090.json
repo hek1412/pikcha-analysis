@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00090",
+  "customer": {
+    "customer_id": "cus-1024",
+    "first_name": "Федот",
+    "last_name": "Щукина",
+    "email": "ilarionmiheev@example.org",
+    "phone": "+70683309351",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-F618679025"
+  },
+  "store": {
+    "store_id": "str-35",
+    "store_name": "Маленькая Пикча — Магазин на наб. Ермака",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Буйнакск",
+      "street": "пр. Хуторской",
+      "house": "8/6",
+      "postal_code": "115091",
+      "coordinates": {
+        "latitude": 80.5339905,
+        "longitude": -73.871973
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 192.52,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 112.38,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 273.66,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    }
+  ],
+  "total_amount": 578.56,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Туруханск",
+    "street": "пер. Дачный",
+    "house": "2",
+    "apartment": "24",
+    "postal_code": "943707"
+  },
+  "purchase_datetime": "2025-10-12T10:51:02.404368"
+}

@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00066",
+  "customer": {
+    "customer_id": "cus-1014",
+    "first_name": "Татьяна",
+    "last_name": "Волков",
+    "email": "ruslan_1973@example.com",
+    "phone": "8 (677) 882-3570",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-707613BE28"
+  },
+  "store": {
+    "store_id": "str-10",
+    "store_name": "Большая Пикча — Магазин на ул. Вишневая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Енисейск",
+      "street": "наб. Колхозная",
+      "house": "83",
+      "postal_code": "859582",
+      "coordinates": {
+        "latitude": -28.407351,
+        "longitude": 103.479885
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 282.54,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 1232.49,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 171.13,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1099",
+      "name": "Петрушка",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 55.92,
+      "total_price": 55.92,
+      "kbju": {
+        "calories": 385.4,
+        "protein": 1.8,
+        "fat": 14.0,
+        "carbohydrates": 13.5
+      },
+      "manufacturer": {
+        "name": "ИП «Комиссаров Горбунова»",
+        "country": "Россия",
+        "website": "https://sharapova.net",
+        "inn": "9822695453"
+      }
+    }
+  ],
+  "total_amount": 1742.08,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Апатиты",
+    "street": "наб. Донская",
+    "house": "428",
+    "apartment": "120",
+    "postal_code": "777511"
+  },
+  "purchase_datetime": "2025-09-04T20:54:02.391268"
+}

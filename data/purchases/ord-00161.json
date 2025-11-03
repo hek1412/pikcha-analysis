@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00161",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Глафира",
+    "last_name": "Туров",
+    "email": "fshilova@example.net",
+    "phone": "8 (314) 249-9017",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-63B0804C94"
+  },
+  "store": {
+    "store_id": "str-25",
+    "store_name": "Большая Пикча — Магазин на пр. Николаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Туруханск",
+      "street": "пер. Космический",
+      "house": "2",
+      "postal_code": "152069",
+      "coordinates": {
+        "latitude": 26.8916205,
+        "longitude": 33.078996
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 241.03,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1038",
+      "name": "Нут сухой",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 193.37,
+      "total_price": 193.37,
+      "kbju": {
+        "calories": 194.2,
+        "protein": 19.1,
+        "fat": 19.8,
+        "carbohydrates": 46.1
+      },
+      "manufacturer": {
+        "name": "ИП «Третьякова, Игнатов и Фокина»",
+        "country": "Россия",
+        "website": "https://voronov.net",
+        "inn": "0370721819"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Печенье овсяное",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 149.54,
+      "total_price": 448.62,
+      "kbju": {
+        "calories": 196.4,
+        "protein": 21.5,
+        "fat": 12.7,
+        "carbohydrates": 3.7
+      },
+      "manufacturer": {
+        "name": "АО «Лазарева Горбачева»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "5333106456"
+      }
+    }
+  ],
+  "total_amount": 883.02,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "purchase_datetime": "2025-10-15T05:28:02.441824"
+}

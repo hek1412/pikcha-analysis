@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00069",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1020",
+      "name": "Куриная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 313.9,
+      "total_price": 941.7,
+      "kbju": {
+        "calories": 322.8,
+        "protein": 1.8,
+        "fat": 18.5,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "НПО «Емельянов Калашников»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "2155040976"
+      }
+    },
+    {
+      "product_id": "prd-1047",
+      "name": "Сыр российский",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 515.03,
+      "total_price": 1545.09,
+      "kbju": {
+        "calories": 163.1,
+        "protein": 24.4,
+        "fat": 14.4,
+        "carbohydrates": 22.7
+      },
+      "manufacturer": {
+        "name": "НПО «Селезнев Прохоров»",
+        "country": "Россия",
+        "website": "https://t2.ru",
+        "inn": "4660525476"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Бублики традиционные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 101.13,
+      "total_price": 202.26,
+      "kbju": {
+        "calories": 346.7,
+        "protein": 6.7,
+        "fat": 18.3,
+        "carbohydrates": 40.2
+      },
+      "manufacturer": {
+        "name": "ОТП Банк",
+        "country": "Россия",
+        "website": "https://zao.net",
+        "inn": "5262234073"
+      }
+    },
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 169.56,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    }
+  ],
+  "total_amount": 2858.61,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-08-07T00:59:02.393273"
+}

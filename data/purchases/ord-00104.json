@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00104",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Анна",
+    "last_name": "Корнилова",
+    "email": "tihonorlov@example.net",
+    "phone": "8 675 094 1996",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-26041D7E9A"
+  },
+  "store": {
+    "store_id": "str-07",
+    "store_name": "Большая Пикча — Магазин на алл. Новгородская",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Змеиногорск",
+      "street": "ш. 1 Мая",
+      "house": "567",
+      "postal_code": "234466",
+      "coordinates": {
+        "latitude": 17.5469485,
+        "longitude": 100.986353
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 163.41,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    }
+  ],
+  "total_amount": 163.41,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "алл. Ломоносова",
+    "house": "7",
+    "apartment": "105",
+    "postal_code": "043133"
+  },
+  "purchase_datetime": "2025-08-10T13:47:02.411037"
+}

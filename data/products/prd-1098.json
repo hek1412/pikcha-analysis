@@ -1,0 +1,24 @@
+{
+  "id": "prd-1098",
+  "name": "Укроп",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежая зелень укропа",
+  "kbju": {
+    "calories": 354.7,
+    "protein": 16.8,
+    "fat": 13.6,
+    "carbohydrates": 45.2
+  },
+  "price": 43.27,
+  "unit": "пучок",
+  "origin_country": "Россия",
+  "expiry_days": 28,
+  "is_organic": false,
+  "barcode": "3214055888491",
+  "manufacturer": {
+    "name": "АО «Красильникова Власов»",
+    "country": "Россия",
+    "website": "https://ooo.edu",
+    "inn": "4072845012"
+  }
+}

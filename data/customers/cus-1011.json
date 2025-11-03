@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1011",
+  "first_name": "Гостомысл",
+  "last_name": "Кириллова",
+  "email": "stanimir1990@example.net",
+  "phone": "+7 705 674 32 13",
+  "birth_date": "1966-02-27",
+  "gender": "male",
+  "registration_date": "2025-06-18T21:50:02.339240",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-E212149334",
+  "purchase_location": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Гаврилов-Ям",
+    "street": "пр. Строительный",
+    "house": "64",
+    "postal_code": "641397"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Гаврилов-Ям",
+    "street": "наб. Ясная",
+    "house": "5",
+    "apartment": "41",
+    "postal_code": "466176"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

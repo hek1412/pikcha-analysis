@@ -1,0 +1,31 @@
+# Dockerfile для PySpark контейнера
+# Используется для выполнения ETL с вычислением признаков покупательского поведения
+
+FROM quay.io/jupyter/pyspark-notebook:2025-04-26
+
+USER root
+
+# Установка дополнительных зависимостей
+RUN pip install --no-cache-dir \
+    clickhouse-connect==0.7.16
+
+# Скачивание ClickHouse JDBC драйвера
+RUN wget -P /usr/local/spark/jars/ \
+    https://github.com/ClickHouse/clickhouse-java/releases/download/v0.6.0/clickhouse-jdbc-0.6.0-shaded.jar
+
+# Создание рабочей директории
+RUN mkdir -p /opt/spark/work-dir /opt/airflow/output
+# Создание директории для результатов
+RUN mkdir -p /opt/airflow/output
+
+# Установка рабочей директории
+WORKDIR /opt/spark/work-dir
+
+# Копирование скриптов
+COPY scripts/8_pyspark_features.py /opt/spark/work-dir/
+
+# Переключаемся обратно на jovyan пользователя
+USER jovyan
+
+# Команда по умолчанию
+CMD ["tail", "-f", "/dev/null"]

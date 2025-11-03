@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00184",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Феофан",
+    "last_name": "Евдокимов",
+    "email": "hristoforgusev@example.com",
+    "phone": "8 995 126 90 61",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-547A5B2C9D"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 379.15,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    },
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 2184.72,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 79.83,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    }
+  ],
+  "total_amount": 2643.7,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курган",
+    "street": "ш. Кольцевое",
+    "house": "897",
+    "apartment": "46",
+    "postal_code": "318182"
+  },
+  "purchase_datetime": "2025-08-04T09:01:02.453401"
+}

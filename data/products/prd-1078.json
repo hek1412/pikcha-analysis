@@ -1,0 +1,24 @@
+{
+  "id": "prd-1078",
+  "name": "Черешня",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сладкая черешня",
+  "kbju": {
+    "calories": 236.9,
+    "protein": 24.9,
+    "fat": 2.0,
+    "carbohydrates": 59.5
+  },
+  "price": 470.07,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 18,
+  "is_organic": false,
+  "barcode": "3947345295388",
+  "manufacturer": {
+    "name": "ЗАО «Федоров Сорокин»",
+    "country": "Россия",
+    "website": "https://rao.org",
+    "inn": "6640406768"
+  }
+}

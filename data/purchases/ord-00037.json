@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00037",
+  "customer": {
+    "customer_id": "cus-1023",
+    "first_name": "Клавдий",
+    "last_name": "Мамонтов",
+    "email": "izmail_1997@example.net",
+    "phone": "+79163482756",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-16715E16D5"
+  },
+  "store": {
+    "store_id": "str-19",
+    "store_name": "Большая Пикча — Магазин на бул. Гражданский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Макушино",
+      "street": "ул. Малая",
+      "house": "1",
+      "postal_code": "122409",
+      "coordinates": {
+        "latitude": -88.8095785,
+        "longitude": -179.806809
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 1415.79,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    },
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 758.3,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 549.12,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    },
+    {
+      "product_id": "prd-1037",
+      "name": "Утиная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 772.42,
+      "total_price": 772.42,
+      "kbju": {
+        "calories": 285.3,
+        "protein": 10.3,
+        "fat": 9.9,
+        "carbohydrates": 44.6
+      },
+      "manufacturer": {
+        "name": "Туров Лтд",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "6357363041"
+      }
+    },
+    {
+      "product_id": "prd-1028",
+      "name": "Горох зеленый",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "банка",
+      "price_per_unit": 78.19,
+      "total_price": 156.38,
+      "kbju": {
+        "calories": 244.7,
+        "protein": 23.7,
+        "fat": 11.5,
+        "carbohydrates": 19.8
+      },
+      "manufacturer": {
+        "name": "Протек",
+        "country": "Россия",
+        "website": "https://kabanova.net",
+        "inn": "3176974296"
+      }
+    }
+  ],
+  "total_amount": 3652.01,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Абинск",
+    "street": "ул. Озерная",
+    "house": "12",
+    "apartment": "24",
+    "postal_code": "174066"
+  },
+  "purchase_datetime": "2025-10-09T02:18:02.374048"
+}

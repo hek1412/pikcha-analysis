@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00145",
+  "customer": {
+    "customer_id": "cus-1027",
+    "first_name": "Людмила",
+    "last_name": "Артемьева",
+    "email": "savva_1997@example.org",
+    "phone": "+7 214 491 2725",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4B044A7788"
+  },
+  "store": {
+    "store_id": "str-20",
+    "store_name": "Большая Пикча — Магазин на ш. Ветеранов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Усолье Сибирское",
+      "street": "ш. Санаторное",
+      "house": "89",
+      "postal_code": "285735",
+      "coordinates": {
+        "latitude": -8.4297285,
+        "longitude": -134.314165
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1063",
+      "name": "Апельсины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 155.26,
+      "total_price": 465.78,
+      "kbju": {
+        "calories": 323.5,
+        "protein": 10.2,
+        "fat": 14.9,
+        "carbohydrates": 4.9
+      },
+      "manufacturer": {
+        "name": "ИП «Назаров Авдеева»",
+        "country": "Россия",
+        "website": "https://russki.info",
+        "inn": "6737490232"
+      }
+    }
+  ],
+  "total_amount": 465.78,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Дербент",
+    "street": "бул. Специалистов",
+    "house": "3/8",
+    "apartment": "19",
+    "postal_code": "249240"
+  },
+  "purchase_datetime": "2025-09-29T01:24:02.434261"
+}

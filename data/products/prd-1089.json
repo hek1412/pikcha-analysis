@@ -1,0 +1,24 @@
+{
+  "id": "prd-1089",
+  "name": "Брокколи",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежая брокколи",
+  "kbju": {
+    "calories": 89.6,
+    "protein": 23.8,
+    "fat": 14.8,
+    "carbohydrates": 9.6
+  },
+  "price": 265.32,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 21,
+  "is_organic": false,
+  "barcode": "0469130288007",
+  "manufacturer": {
+    "name": "ООО «Дорофеев Савина»",
+    "country": "Россия",
+    "website": "https://ip.biz",
+    "inn": "0206269857"
+  }
+}

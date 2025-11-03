@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00081",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-09",
+    "store_name": "Большая Пикча — Магазин на бул. Чапаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Курск",
+      "street": "бул. Сурикова",
+      "house": "9/4",
+      "postal_code": "302990",
+      "coordinates": {
+        "latitude": 50.8243585,
+        "longitude": 161.153237
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 821.66,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    },
+    {
+      "product_id": "prd-1023",
+      "name": "Фарш говяжий",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 374.14,
+      "total_price": 374.14,
+      "kbju": {
+        "calories": 80.3,
+        "protein": 22.0,
+        "fat": 15.4,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "Никифорова Групп",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "4383103065"
+      }
+    },
+    {
+      "product_id": "prd-1070",
+      "name": "Гранат",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 197.64,
+      "total_price": 592.92,
+      "kbju": {
+        "calories": 268.6,
+        "protein": 13.6,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "РАО «Гаврилов Быков»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "1063575140"
+      }
+    },
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 758.3,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    }
+  ],
+  "total_amount": 2547.02,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-09-18T15:35:02.399331"
+}

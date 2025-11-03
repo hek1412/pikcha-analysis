@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00084",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-16",
+    "store_name": "Большая Пикча — Магазин на ш. Гафури",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Касимов",
+      "street": "ул. Микрорайон",
+      "house": "4/2",
+      "postal_code": "937871",
+      "coordinates": {
+        "latitude": 68.629775,
+        "longitude": 61.305904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 2184.72,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    },
+    {
+      "product_id": "prd-1027",
+      "name": "Фасоль красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "банка",
+      "price_per_unit": 96.75,
+      "total_price": 193.5,
+      "kbju": {
+        "calories": 186.9,
+        "protein": 19.7,
+        "fat": 18.7,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "Евроцемент груп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "3137048874"
+      }
+    },
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 200.95,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    }
+  ],
+  "total_amount": 2579.17,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-10-10T20:52:02.401364"
+}

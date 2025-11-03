@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00010",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Святополк",
+    "last_name": "Потапова",
+    "email": "feliksilin@example.org",
+    "phone": "+7 (605) 769-17-45",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-ACECAE50F8"
+  },
+  "store": {
+    "store_id": "str-11",
+    "store_name": "Большая Пикча — Магазин на ул. Ореховая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Куртамыш",
+      "street": "ш. Крупской",
+      "house": "8/3",
+      "postal_code": "890257",
+      "coordinates": {
+        "latitude": -41.594246,
+        "longitude": 7.086584
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1036",
+      "name": "Индейка филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 450.66,
+      "total_price": 450.66,
+      "kbju": {
+        "calories": 305.6,
+        "protein": 13.2,
+        "fat": 17.7,
+        "carbohydrates": 34.2
+      },
+      "manufacturer": {
+        "name": "РАО «Жданова, Прохорова и Дроздова»",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "0512905454"
+      }
+    },
+    {
+      "product_id": "prd-1043",
+      "name": "Сметана 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 96.34,
+      "total_price": 96.34,
+      "kbju": {
+        "calories": 230.3,
+        "protein": 3.9,
+        "fat": 13.0,
+        "carbohydrates": 44.8
+      },
+      "manufacturer": {
+        "name": "АО «Медведева, Суханов и Лукин»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "8646794662"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 342.26,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    }
+  ],
+  "total_amount": 889.26,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Рыбинск",
+    "street": "наб. Геологов",
+    "house": "50",
+    "apartment": "5",
+    "postal_code": "431841"
+  },
+  "purchase_datetime": "2025-08-31T03:58:02.360917"
+}

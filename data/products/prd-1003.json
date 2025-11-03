@@ -1,0 +1,24 @@
+{
+  "id": "prd-1003",
+  "name": "Круассан классический",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Французская выпечка из слоеного теста",
+  "kbju": {
+    "calories": 227.0,
+    "protein": 6.3,
+    "fat": 0.9,
+    "carbohydrates": 16.9
+  },
+  "price": 107.87,
+  "unit": "шт",
+  "origin_country": "Казахстан",
+  "expiry_days": 9,
+  "is_organic": false,
+  "barcode": "3541564121055",
+  "manufacturer": {
+    "name": "Дочки-Сыночки",
+    "country": "Россия",
+    "website": "https://oao.net",
+    "inn": "7109828064"
+  }
+}

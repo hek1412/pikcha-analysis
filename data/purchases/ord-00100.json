@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00100",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Анна",
+    "last_name": "Корнилова",
+    "email": "tihonorlov@example.net",
+    "phone": "8 675 094 1996",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-26041D7E9A"
+  },
+  "store": {
+    "store_id": "str-01",
+    "store_name": "Большая Пикча — Магазин на наб. Аэродромная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Калачинск",
+      "street": "пер. Черняховского",
+      "house": "4",
+      "postal_code": "231224",
+      "coordinates": {
+        "latitude": -34.046527,
+        "longitude": -173.353438
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1053",
+      "name": "Айран",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "бутылка",
+      "price_per_unit": 84.52,
+      "total_price": 84.52,
+      "kbju": {
+        "calories": 62.6,
+        "protein": 13.0,
+        "fat": 13.9,
+        "carbohydrates": 47.8
+      },
+      "manufacturer": {
+        "name": "Дмитриева Лимитед",
+        "country": "Россия",
+        "website": "https://eppl.biz",
+        "inn": "8863514463"
+      }
+    },
+    {
+      "product_id": "prd-1056",
+      "name": "Плавленый сырок",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 96.26,
+      "total_price": 192.52,
+      "kbju": {
+        "calories": 135.2,
+        "protein": 12.5,
+        "fat": 7.4,
+        "carbohydrates": 36.2
+      },
+      "manufacturer": {
+        "name": "Горбачева Лимитед",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "2394234517"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 278.18,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    },
+    {
+      "product_id": "prd-1065",
+      "name": "Киви",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 199.15,
+      "total_price": 199.15,
+      "kbju": {
+        "calories": 386.8,
+        "protein": 2.7,
+        "fat": 5.8,
+        "carbohydrates": 44.1
+      },
+      "manufacturer": {
+        "name": "ГК Невада (Самбери)",
+        "country": "Россия",
+        "website": "https://zao.org",
+        "inn": "1050656047"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Булочка с маком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 32.33,
+      "total_price": 64.66,
+      "kbju": {
+        "calories": 217.9,
+        "protein": 20.1,
+        "fat": 17.2,
+        "carbohydrates": 11.3
+      },
+      "manufacturer": {
+        "name": "ЗАО «Лобанов Панова»",
+        "country": "Россия",
+        "website": "https://gk.org",
+        "inn": "2064946087"
+      }
+    }
+  ],
+  "total_amount": 819.03,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Анива",
+    "street": "алл. Ломоносова",
+    "house": "7",
+    "apartment": "105",
+    "postal_code": "043133"
+  },
+  "purchase_datetime": "2025-08-06T16:05:02.408534"
+}

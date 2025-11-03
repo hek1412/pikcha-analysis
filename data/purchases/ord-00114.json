@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00114",
+  "customer": {
+    "customer_id": "cus-1004",
+    "first_name": "Ермил",
+    "last_name": "Зыкова",
+    "email": "arsenimiheev@example.org",
+    "phone": "8 (044) 136-7593",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-147C5698EC"
+  },
+  "store": {
+    "store_id": "str-26",
+    "store_name": "Большая Пикча — Магазин на ш. Геологическое",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Москва, МГУ",
+      "street": "алл. Лазо",
+      "house": "27",
+      "postal_code": "047223",
+      "coordinates": {
+        "latitude": 47.323567,
+        "longitude": -10.798785
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1023",
+      "name": "Фарш говяжий",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 374.14,
+      "total_price": 374.14,
+      "kbju": {
+        "calories": 80.3,
+        "protein": 22.0,
+        "fat": 15.4,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "Никифорова Групп",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "4383103065"
+      }
+    },
+    {
+      "product_id": "prd-1088",
+      "name": "Кабачки",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 92.3,
+      "total_price": 92.3,
+      "kbju": {
+        "calories": 175.2,
+        "protein": 12.3,
+        "fat": 19.7,
+        "carbohydrates": 59.8
+      },
+      "manufacturer": {
+        "name": "ИП «Гусев»",
+        "country": "Россия",
+        "website": "https://vorontsova.net",
+        "inn": "7787584106"
+      }
+    }
+  ],
+  "total_amount": 466.44,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Надым",
+    "street": "алл. Энергетиков",
+    "house": "7/2",
+    "apartment": "5",
+    "postal_code": "460587"
+  },
+  "purchase_datetime": "2025-10-01T15:05:02.416575"
+}

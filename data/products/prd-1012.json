@@ -1,0 +1,24 @@
+{
+  "id": "prd-1012",
+  "name": "Кекс ванильный",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Сладкий кекс с ванилью",
+  "kbju": {
+    "calories": 261.3,
+    "protein": 15.0,
+    "fat": 7.6,
+    "carbohydrates": 44.4
+  },
+  "price": 136.83,
+  "unit": "шт",
+  "origin_country": "Беларусь",
+  "expiry_days": 28,
+  "is_organic": true,
+  "barcode": "8961643094387",
+  "manufacturer": {
+    "name": "ООО «Емельянова-Кузьмин»",
+    "country": "Россия",
+    "website": "https://ooo.ru",
+    "inn": "6384971389"
+  }
+}

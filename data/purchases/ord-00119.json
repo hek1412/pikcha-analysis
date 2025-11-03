@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00119",
+  "customer": {
+    "customer_id": "cus-1011",
+    "first_name": "Гостомысл",
+    "last_name": "Кириллова",
+    "email": "stanimir1990@example.net",
+    "phone": "+7 705 674 32 13",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-E212149334"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 48.02,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 79.83,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    }
+  ],
+  "total_amount": 127.85,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Гаврилов-Ям",
+    "street": "наб. Ясная",
+    "house": "5",
+    "apartment": "41",
+    "postal_code": "466176"
+  },
+  "purchase_datetime": "2025-08-23T06:12:02.419205"
+}

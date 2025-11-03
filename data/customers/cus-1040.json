@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1040",
+  "first_name": "Яков",
+  "last_name": "Королева",
+  "email": "baranovdobroslav@example.org",
+  "phone": "8 (931) 578-9387",
+  "birth_date": "1973-09-15",
+  "gender": "male",
+  "registration_date": "2025-08-19T21:50:02.353603",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-6A3FD3C15A",
+  "purchase_location": {
+    "store_id": "str-41",
+    "store_name": "Маленькая Пикча — Магазин на наб. Главная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "с. Чайковский",
+    "street": "пр. Родниковый",
+    "house": "388",
+    "postal_code": "472515"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Чайковский",
+    "street": "алл. Нефтяников",
+    "house": "32",
+    "apartment": "112",
+    "postal_code": "001017"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

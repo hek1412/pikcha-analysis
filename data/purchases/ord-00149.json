@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00149",
+  "customer": {
+    "customer_id": "cus-1033",
+    "first_name": "Самсон",
+    "last_name": "Фролов",
+    "email": "pimen1984@example.org",
+    "phone": "8 (970) 888-1422",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-E6E15B25D6"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 74.08,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    },
+    {
+      "product_id": "prd-1093",
+      "name": "Руккола",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 101.42,
+      "total_price": 101.42,
+      "kbju": {
+        "calories": 162.9,
+        "protein": 19.1,
+        "fat": 16.3,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Носков Лимитед",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "9532665396"
+      }
+    },
+    {
+      "product_id": "prd-1090",
+      "name": "Цветная капуста",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 165.68,
+      "total_price": 497.04,
+      "kbju": {
+        "calories": 160.3,
+        "protein": 9.1,
+        "fat": 13.0,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "РАО «Некрасова, Казаков и Муравьев»",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "8629254037"
+      }
+    }
+  ],
+  "total_amount": 672.54,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Пушкинские Горы",
+    "street": "алл. Кошевого",
+    "house": "927",
+    "apartment": "121",
+    "postal_code": "505905"
+  },
+  "purchase_datetime": "2025-08-17T05:16:02.436385"
+}

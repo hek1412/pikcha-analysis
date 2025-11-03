@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00001",
+  "customer": {
+    "customer_id": "cus-1000",
+    "first_name": "Андрей",
+    "last_name": "Тарасов",
+    "email": "ermil_80@example.org",
+    "phone": "8 884 293 28 73",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-5626F8CA70"
+  },
+  "store": {
+    "store_id": "str-34",
+    "store_name": "Маленькая Пикча — Магазин на бул. Гаражный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Пушкинские Горы",
+      "street": "алл. Сплавная",
+      "house": "8",
+      "postal_code": "707714",
+      "coordinates": {
+        "latitude": 74.07021,
+        "longitude": -59.891897
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 269.65,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    }
+  ],
+  "total_amount": 269.65,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Калачинск",
+    "street": "пер. Средний",
+    "house": "2/8",
+    "apartment": "19",
+    "postal_code": "656555"
+  },
+  "purchase_datetime": "2025-08-12T14:04:02.356128"
+}

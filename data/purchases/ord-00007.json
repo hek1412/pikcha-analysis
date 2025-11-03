@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00007",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Прохор",
+    "last_name": "Григорьева",
+    "email": "gurevanonna@example.com",
+    "phone": "+70007474709",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7452B5721A"
+  },
+  "store": {
+    "store_id": "str-29",
+    "store_name": "Большая Пикча — Магазин на бул. Владимирский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Кашира",
+      "street": "бул. О.Кошевого",
+      "house": "1/7",
+      "postal_code": "488429",
+      "coordinates": {
+        "latitude": -84.3595735,
+        "longitude": -175.317162
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 1362.54,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Круассан классический",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 107.87,
+      "total_price": 107.87,
+      "kbju": {
+        "calories": 227.0,
+        "protein": 6.3,
+        "fat": 0.9,
+        "carbohydrates": 16.9
+      },
+      "manufacturer": {
+        "name": "Дочки-Сыночки",
+        "country": "Россия",
+        "website": "https://oao.net",
+        "inn": "7109828064"
+      }
+    },
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 1232.49,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    },
+    {
+      "product_id": "prd-1034",
+      "name": "Колбаса докторская",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 511.56,
+      "total_price": 1023.12,
+      "kbju": {
+        "calories": 150.8,
+        "protein": 21.1,
+        "fat": 12.3,
+        "carbohydrates": 30.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Кудряшов, Алексеев и Савельев»",
+        "country": "Россия",
+        "website": "https://oao.edu",
+        "inn": "4400278178"
+      }
+    },
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 269.65,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    }
+  ],
+  "total_amount": 3995.67,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "purchase_datetime": "2025-10-17T10:21:02.359335"
+}

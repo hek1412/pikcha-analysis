@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00169",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Антип",
+    "last_name": "Воронцов",
+    "email": "azariborisov@example.net",
+    "phone": "83328138873",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-69C9BA218E"
+  },
+  "store": {
+    "store_id": "str-27",
+    "store_name": "Большая Пикча — Магазин на пр. Дарвина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Красноселькуп",
+      "street": "алл. Металлистов",
+      "house": "9/2",
+      "postal_code": "379326",
+      "coordinates": {
+        "latitude": -64.7011985,
+        "longitude": -58.517585
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 75.24,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    },
+    {
+      "product_id": "prd-1089",
+      "name": "Брокколи",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 265.32,
+      "total_price": 795.96,
+      "kbju": {
+        "calories": 89.6,
+        "protein": 23.8,
+        "fat": 14.8,
+        "carbohydrates": 9.6
+      },
+      "manufacturer": {
+        "name": "ООО «Дорофеев Савина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "0206269857"
+      }
+    },
+    {
+      "product_id": "prd-1086",
+      "name": "Перец болгарский",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 274.56,
+      "total_price": 549.12,
+      "kbju": {
+        "calories": 398.4,
+        "protein": 2.3,
+        "fat": 12.1,
+        "carbohydrates": 40.1
+      },
+      "manufacturer": {
+        "name": "АО «Крюков, Колесников и Белов»",
+        "country": "Россия",
+        "website": "https://zao.com",
+        "inn": "7093915636"
+      }
+    }
+  ],
+  "total_amount": 1420.32,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Москва, МГУ",
+    "street": "ул. Прохладная",
+    "house": "517",
+    "apartment": "25",
+    "postal_code": "514668"
+  },
+  "purchase_datetime": "2025-09-17T22:27:02.445355"
+}

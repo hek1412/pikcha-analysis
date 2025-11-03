@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00105",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Дементий",
+    "last_name": "Самойлов",
+    "email": "kallistrat_1979@example.com",
+    "phone": "+72886686713",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-4931203225"
+  },
+  "store": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Абинск",
+      "street": "ул. Подлесная",
+      "house": "2",
+      "postal_code": "747429",
+      "coordinates": {
+        "latitude": -61.394884,
+        "longitude": -97.912775
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 454.18,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Хлеб белый",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "булка",
+      "price_per_unit": 68.23,
+      "total_price": 136.46,
+      "kbju": {
+        "calories": 77.0,
+        "protein": 15.1,
+        "fat": 9.7,
+        "carbohydrates": 19.2
+      },
+      "manufacturer": {
+        "name": "РАО «Королева»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "5209171258"
+      }
+    }
+  ],
+  "total_amount": 590.64,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "ш. Воронежское",
+    "house": "4/6",
+    "apartment": "36",
+    "postal_code": "979208"
+  },
+  "purchase_datetime": "2025-08-09T19:59:02.411572"
+}

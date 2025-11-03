@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00146",
+  "customer": {
+    "customer_id": "cus-1018",
+    "first_name": "Аггей",
+    "last_name": "Шестаков",
+    "email": "korolevnikon@example.com",
+    "phone": "8 (274) 879-8460",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4FB5F567E9"
+  },
+  "store": {
+    "store_id": "str-39",
+    "store_name": "Маленькая Пикча — Магазин на ш. Максима Горького",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Кунгур",
+      "street": "бул. Есенина",
+      "house": "9/4",
+      "postal_code": "647868",
+      "coordinates": {
+        "latitude": 18.3695865,
+        "longitude": 101.631344
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1060",
+      "name": "Яблоки Голден",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 118.97,
+      "total_price": 237.94,
+      "kbju": {
+        "calories": 368.9,
+        "protein": 1.3,
+        "fat": 5.1,
+        "carbohydrates": 0.5
+      },
+      "manufacturer": {
+        "name": "Александров Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://psk.edu",
+        "inn": "2900975287"
+      }
+    },
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 688.89,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    },
+    {
+      "product_id": "prd-1044",
+      "name": "Масло сливочное 82.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 180.18,
+      "total_price": 180.18,
+      "kbju": {
+        "calories": 102.8,
+        "protein": 7.7,
+        "fat": 9.2,
+        "carbohydrates": 42.6
+      },
+      "manufacturer": {
+        "name": "Егоров Лимитед",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1604164041"
+      }
+    },
+    {
+      "product_id": "prd-1027",
+      "name": "Фасоль красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 96.75,
+      "total_price": 290.25,
+      "kbju": {
+        "calories": 186.9,
+        "protein": 19.7,
+        "fat": 18.7,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "Евроцемент груп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "3137048874"
+      }
+    }
+  ],
+  "total_amount": 1397.26,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "пер. Крымский",
+    "house": "17",
+    "apartment": "48",
+    "postal_code": "672559"
+  },
+  "purchase_datetime": "2025-09-24T04:54:02.434788"
+}

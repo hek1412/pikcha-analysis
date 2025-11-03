@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00199",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Глафира",
+    "last_name": "Туров",
+    "email": "fshilova@example.net",
+    "phone": "8 (314) 249-9017",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-63B0804C94"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 943.86,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    },
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 576.48,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    }
+  ],
+  "total_amount": 1520.34,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "purchase_datetime": "2025-09-14T00:35:02.460437"
+}

@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00021",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-20",
+    "store_name": "Большая Пикча — Магазин на ш. Ветеранов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Усолье Сибирское",
+      "street": "ш. Санаторное",
+      "house": "89",
+      "postal_code": "285735",
+      "coordinates": {
+        "latitude": -8.4297285,
+        "longitude": -134.314165
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1011",
+      "name": "Хлебцы ржаные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 126.53,
+      "total_price": 126.53,
+      "kbju": {
+        "calories": 185.1,
+        "protein": 4.3,
+        "fat": 14.6,
+        "carbohydrates": 56.6
+      },
+      "manufacturer": {
+        "name": "ООО «Шаров, Ефимова и Князев»",
+        "country": "Россия",
+        "website": "https://smirnova.edu",
+        "inn": "4709929010"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Печенье овсяное",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 149.54,
+      "total_price": 299.08,
+      "kbju": {
+        "calories": 196.4,
+        "protein": 21.5,
+        "fat": 12.7,
+        "carbohydrates": 3.7
+      },
+      "manufacturer": {
+        "name": "АО «Лазарева Горбачева»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "5333106456"
+      }
+    },
+    {
+      "product_id": "prd-1034",
+      "name": "Колбаса докторская",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 511.56,
+      "total_price": 511.56,
+      "kbju": {
+        "calories": 150.8,
+        "protein": 21.1,
+        "fat": 12.3,
+        "carbohydrates": 30.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Кудряшов, Алексеев и Савельев»",
+        "country": "Россия",
+        "website": "https://oao.edu",
+        "inn": "4400278178"
+      }
+    }
+  ],
+  "total_amount": 937.17,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-09-12T05:27:02.366112"
+}

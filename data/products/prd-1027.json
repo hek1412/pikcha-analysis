@@ -1,0 +1,24 @@
+{
+  "id": "prd-1027",
+  "name": "Фасоль красная",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Консервированная красная фасоль",
+  "kbju": {
+    "calories": 186.9,
+    "protein": 19.7,
+    "fat": 18.7,
+    "carbohydrates": 30.0
+  },
+  "price": 96.75,
+  "unit": "банка",
+  "origin_country": "Казахстан",
+  "expiry_days": 29,
+  "is_organic": false,
+  "barcode": "7495748898119",
+  "manufacturer": {
+    "name": "Евроцемент груп",
+    "country": "Россия",
+    "website": "https://zao.ru",
+    "inn": "3137048874"
+  }
+}

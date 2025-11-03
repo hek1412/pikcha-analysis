@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00035",
+  "customer": {
+    "customer_id": "cus-1014",
+    "first_name": "Татьяна",
+    "last_name": "Волков",
+    "email": "ruslan_1973@example.com",
+    "phone": "8 (677) 882-3570",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-707613BE28"
+  },
+  "store": {
+    "store_id": "str-30",
+    "store_name": "Большая Пикча — Магазин на алл. Лунная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Соликамск",
+      "street": "бул. Заовражный",
+      "house": "9",
+      "postal_code": "738753",
+      "coordinates": {
+        "latitude": 48.3990695,
+        "longitude": 86.483418
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 1947.48,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    },
+    {
+      "product_id": "prd-1088",
+      "name": "Кабачки",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 92.3,
+      "total_price": 92.3,
+      "kbju": {
+        "calories": 175.2,
+        "protein": 12.3,
+        "fat": 19.7,
+        "carbohydrates": 59.8
+      },
+      "manufacturer": {
+        "name": "ИП «Гусев»",
+        "country": "Россия",
+        "website": "https://vorontsova.net",
+        "inn": "7787584106"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 410.49,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    },
+    {
+      "product_id": "prd-1073",
+      "name": "Манго",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 201.57,
+      "total_price": 403.14,
+      "kbju": {
+        "calories": 271.9,
+        "protein": 18.6,
+        "fat": 10.4,
+        "carbohydrates": 14.1
+      },
+      "manufacturer": {
+        "name": "РАО «Абрамов, Рыбаков и Баранова»",
+        "country": "Россия",
+        "website": "https://suvorov.net",
+        "inn": "9078600761"
+      }
+    },
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 688.89,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    }
+  ],
+  "total_amount": 3542.3,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Апатиты",
+    "street": "наб. Донская",
+    "house": "428",
+    "apartment": "120",
+    "postal_code": "777511"
+  },
+  "purchase_datetime": "2025-09-07T14:40:02.373047"
+}

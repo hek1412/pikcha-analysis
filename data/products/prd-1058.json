@@ -1,0 +1,24 @@
+{
+  "id": "prd-1058",
+  "name": "Бифидок",
+  "group": "🥛 Молочные продукты",
+  "description": "Бифидокефир обогащенный",
+  "kbju": {
+    "calories": 53.7,
+    "protein": 17.3,
+    "fat": 1.4,
+    "carbohydrates": 45.5
+  },
+  "price": 101.47,
+  "unit": "л",
+  "origin_country": "Россия",
+  "expiry_days": 26,
+  "is_organic": false,
+  "barcode": "4640406959838",
+  "manufacturer": {
+    "name": "ОАО «Цветкова»",
+    "country": "Россия",
+    "website": "https://bragina.ru",
+    "inn": "7707885088"
+  }
+}

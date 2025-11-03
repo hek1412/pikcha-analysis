@@ -1,0 +1,24 @@
+{
+  "id": "prd-1037",
+  "name": "Утиная грудка",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Магре утиное",
+  "kbju": {
+    "calories": 285.3,
+    "protein": 10.3,
+    "fat": 9.9,
+    "carbohydrates": 44.6
+  },
+  "price": 772.42,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 30,
+  "is_organic": true,
+  "barcode": "6647038262808",
+  "manufacturer": {
+    "name": "Туров Лтд",
+    "country": "Россия",
+    "website": "https://ooo.info",
+    "inn": "6357363041"
+  }
+}

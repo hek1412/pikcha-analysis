@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00008",
+  "customer": {
+    "customer_id": "cus-1013",
+    "first_name": "Чеслав",
+    "last_name": "Гурьева",
+    "email": "lebedevviktorin@example.net",
+    "phone": "+7 (336) 832-01-44",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-9FDC85AE0E"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 288.24,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    },
+    {
+      "product_id": "prd-1078",
+      "name": "Черешня",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 470.07,
+      "total_price": 940.14,
+      "kbju": {
+        "calories": 236.9,
+        "protein": 24.9,
+        "fat": 2.0,
+        "carbohydrates": 59.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Федоров Сорокин»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6640406768"
+      }
+    },
+    {
+      "product_id": "prd-1041",
+      "name": "Кефир 2.5%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 79.83,
+      "total_price": 239.49,
+      "kbju": {
+        "calories": 267.5,
+        "protein": 1.8,
+        "fat": 16.3,
+        "carbohydrates": 10.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Яковлев Ларионов»",
+        "country": "Россия",
+        "website": "https://karpova.info",
+        "inn": "4124282219"
+      }
+    },
+    {
+      "product_id": "prd-1074",
+      "name": "Авокадо",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 182.99,
+      "total_price": 548.97,
+      "kbju": {
+        "calories": 221.9,
+        "protein": 19.7,
+        "fat": 9.9,
+        "carbohydrates": 14.4
+      },
+      "manufacturer": {
+        "name": "Орехова Лтд",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4123763480"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 171.13,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    }
+  ],
+  "total_amount": 2187.97,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Тольятти",
+    "street": "алл. Логовая",
+    "house": "296",
+    "apartment": "97",
+    "postal_code": "809778"
+  },
+  "purchase_datetime": "2025-09-23T18:14:02.360384"
+}

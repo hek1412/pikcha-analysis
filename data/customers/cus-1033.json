@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1033",
+  "first_name": "Самсон",
+  "last_name": "Фролов",
+  "email": "pimen1984@example.org",
+  "phone": "8 (970) 888-1422",
+  "birth_date": "1966-04-06",
+  "gender": "female",
+  "registration_date": "2025-04-11T21:50:02.349416",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-E6E15B25D6",
+  "purchase_location": {
+    "store_id": "str-34",
+    "store_name": "Маленькая Пикча — Магазин на бул. Гаражный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "п. Пушкинские Горы",
+    "street": "алл. Сплавная",
+    "house": "8",
+    "postal_code": "707714"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Пушкинские Горы",
+    "street": "алл. Кошевого",
+    "house": "927",
+    "apartment": "121",
+    "postal_code": "505905"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

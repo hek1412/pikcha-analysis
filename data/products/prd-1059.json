@@ -1,0 +1,24 @@
+{
+  "id": "prd-1059",
+  "name": "Творожная масса с изюмом",
+  "group": "🥛 Молочные продукты",
+  "description": "Сладкая творожная масса",
+  "kbju": {
+    "calories": 81.5,
+    "protein": 23.7,
+    "fat": 3.0,
+    "carbohydrates": 10.6
+  },
+  "price": 128.69,
+  "unit": "упаковка",
+  "origin_country": "Казахстан",
+  "expiry_days": 29,
+  "is_organic": true,
+  "barcode": "3535965628312",
+  "manufacturer": {
+    "name": "Самсонов Инк",
+    "country": "Россия",
+    "website": "https://gruppa.biz",
+    "inn": "0928825190"
+  }
+}

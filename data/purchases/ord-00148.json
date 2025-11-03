@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00148",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-12",
+    "store_name": "Большая Пикча — Магазин на ул. Гагарина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Гаврилов-Ям",
+      "street": "пр. Строительный",
+      "house": "64",
+      "postal_code": "641397",
+      "coordinates": {
+        "latitude": 31.3991905,
+        "longitude": -145.504854
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 471.93,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    },
+    {
+      "product_id": "prd-1082",
+      "name": "Лук репчатый",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 52.58,
+      "total_price": 157.74,
+      "kbju": {
+        "calories": 176.2,
+        "protein": 17.4,
+        "fat": 8.7,
+        "carbohydrates": 17.0
+      },
+      "manufacturer": {
+        "name": "АО «Прохоров»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1924039738"
+      }
+    },
+    {
+      "product_id": "prd-1049",
+      "name": "Сыр пармезан",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 1002.63,
+      "total_price": 3007.89,
+      "kbju": {
+        "calories": 311.5,
+        "protein": 12.7,
+        "fat": 14.8,
+        "carbohydrates": 13.4
+      },
+      "manufacturer": {
+        "name": "ЗАО «Карпова Лазарева»",
+        "country": "Россия",
+        "website": "https://velesstro.net",
+        "inn": "6677429032"
+      }
+    },
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 688.89,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    },
+    {
+      "product_id": "prd-1090",
+      "name": "Цветная капуста",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 165.68,
+      "total_price": 165.68,
+      "kbju": {
+        "calories": 160.3,
+        "protein": 9.1,
+        "fat": 13.0,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "РАО «Некрасова, Казаков и Муравьев»",
+        "country": "Россия",
+        "website": "https://ooo.info",
+        "inn": "8629254037"
+      }
+    }
+  ],
+  "total_amount": 4492.13,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-10-16T15:03:02.435850"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1095",
+  "name": "Свекла",
+  "group": "🥦 Овощи и зелень",
+  "description": "Столовая свекла",
+  "kbju": {
+    "calories": 240.7,
+    "protein": 7.7,
+    "fat": 5.2,
+    "carbohydrates": 18.5
+  },
+  "price": 69.56,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 12,
+  "is_organic": false,
+  "barcode": "5523292164595",
+  "manufacturer": {
+    "name": "Маркова Групп",
+    "country": "Россия",
+    "website": "https://zao.ru",
+    "inn": "5458530985"
+  }
+}

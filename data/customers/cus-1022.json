@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1022",
+  "first_name": "Феликс",
+  "last_name": "Архипов",
+  "email": "kira2017@example.com",
+  "phone": "+7 997 203 59 17",
+  "birth_date": "1973-03-28",
+  "gender": "male",
+  "registration_date": "2025-02-13T21:50:02.344793",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-B228FD7340",
+  "purchase_location": {
+    "store_id": "str-23",
+    "store_name": "Большая Пикча — Магазин на пр. Шахтерский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Ейск",
+    "street": "ш. Северное",
+    "house": "3/1",
+    "postal_code": "368788"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Ейск",
+    "street": "бул. Невского",
+    "house": "951",
+    "apartment": "3",
+    "postal_code": "000954"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1002",
+  "first_name": "Владимир",
+  "last_name": "Мельникова",
+  "email": "komarovairaida@example.net",
+  "phone": "8 428 277 1070",
+  "birth_date": "1957-12-10",
+  "gender": "male",
+  "registration_date": "2025-02-10T21:50:02.335058",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-EE958EA417",
+  "purchase_location": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "с. Новочеркасск",
+    "street": "бул. Ленинградский",
+    "house": "80",
+    "postal_code": "531317"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Новочеркасск",
+    "street": "пер. Снежный",
+    "house": "8",
+    "apartment": "34",
+    "postal_code": "254671"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

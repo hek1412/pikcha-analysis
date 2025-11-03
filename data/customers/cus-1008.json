@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1008",
+  "first_name": "Казимир",
+  "last_name": "Андреев",
+  "email": "ermakovaviktorija@example.com",
+  "phone": "+75381044834",
+  "birth_date": "1971-03-27",
+  "gender": "male",
+  "registration_date": "2024-11-03T21:50:02.338234",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-4F972F65CD",
+  "purchase_location": {
+    "store_id": "str-09",
+    "store_name": "Большая Пикча — Магазин на бул. Чапаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "д. Курск",
+    "street": "бул. Сурикова",
+    "house": "9/4",
+    "postal_code": "302990"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курск",
+    "street": "пер. Кузнецкий",
+    "house": "7/6",
+    "apartment": "16",
+    "postal_code": "028846"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

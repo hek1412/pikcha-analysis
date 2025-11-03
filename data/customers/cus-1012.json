@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1012",
+  "first_name": "Корнил",
+  "last_name": "Костина",
+  "email": "mihe50@example.org",
+  "phone": "8 834 943 1148",
+  "birth_date": "1958-12-07",
+  "gender": "male",
+  "registration_date": "2025-06-24T21:50:02.339746",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-3EC8758073",
+  "purchase_location": {
+    "store_id": "str-13",
+    "store_name": "Большая Пикча — Магазин на пр. Азовский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "ш. Нагорное",
+    "house": "9/5",
+    "postal_code": "585642"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "пр. Тельмана",
+    "house": "5/5",
+    "apartment": "65",
+    "postal_code": "463719"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

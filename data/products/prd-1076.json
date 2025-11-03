@@ -1,0 +1,24 @@
+{
+  "id": "prd-1076",
+  "name": "Нектарины",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Гладкие персики",
+  "kbju": {
+    "calories": 220.0,
+    "protein": 11.5,
+    "fat": 8.0,
+    "carbohydrates": 35.0
+  },
+  "price": 248.35,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 17,
+  "is_organic": true,
+  "barcode": "1246949982666",
+  "manufacturer": {
+    "name": "Суханова Лимитед",
+    "country": "Россия",
+    "website": "https://nikolaeva.net",
+    "inn": "6869706768"
+  }
+}

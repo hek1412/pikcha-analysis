@@ -1,0 +1,24 @@
+{
+  "id": "prd-1079",
+  "name": "Голубика замороженная",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Замороженная лесная голубика",
+  "kbju": {
+    "calories": 120.7,
+    "protein": 11.3,
+    "fat": 13.0,
+    "carbohydrates": 14.7
+  },
+  "price": 288.24,
+  "unit": "упаковка",
+  "origin_country": "Казахстан",
+  "expiry_days": 12,
+  "is_organic": true,
+  "barcode": "0742507785942",
+  "manufacturer": {
+    "name": "Брок-Инвест-Сервис и К",
+    "country": "Россия",
+    "website": "https://ao.biz",
+    "inn": "0002862958"
+  }
+}

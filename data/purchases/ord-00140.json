@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00140",
+  "customer": {
+    "customer_id": "cus-1033",
+    "first_name": "Самсон",
+    "last_name": "Фролов",
+    "email": "pimen1984@example.org",
+    "phone": "8 (970) 888-1422",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-E6E15B25D6"
+  },
+  "store": {
+    "store_id": "str-31",
+    "store_name": "Маленькая Пикча — Магазин на пр. Правды",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Плесецк",
+      "street": "ш. Киевское",
+      "house": "6",
+      "postal_code": "352491",
+      "coordinates": {
+        "latitude": -43.175736,
+        "longitude": 79.155368
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 282.54,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1047",
+      "name": "Сыр российский",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 515.03,
+      "total_price": 1030.06,
+      "kbju": {
+        "calories": 163.1,
+        "protein": 24.4,
+        "fat": 14.4,
+        "carbohydrates": 22.7
+      },
+      "manufacturer": {
+        "name": "НПО «Селезнев Прохоров»",
+        "country": "Россия",
+        "website": "https://t2.ru",
+        "inn": "4660525476"
+      }
+    },
+    {
+      "product_id": "prd-1045",
+      "name": "Йогурт питьевой",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "бутылка",
+      "price_per_unit": 63.2,
+      "total_price": 126.4,
+      "kbju": {
+        "calories": 311.7,
+        "protein": 6.8,
+        "fat": 10.1,
+        "carbohydrates": 5.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Лаврентьев-Копылова»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6464616857"
+      }
+    },
+    {
+      "product_id": "prd-1079",
+      "name": "Голубика замороженная",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 288.24,
+      "total_price": 864.72,
+      "kbju": {
+        "calories": 120.7,
+        "protein": 11.3,
+        "fat": 13.0,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Брок-Инвест-Сервис и К",
+        "country": "Россия",
+        "website": "https://ao.biz",
+        "inn": "0002862958"
+      }
+    },
+    {
+      "product_id": "prd-1098",
+      "name": "Укроп",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "пучок",
+      "price_per_unit": 43.27,
+      "total_price": 129.81,
+      "kbju": {
+        "calories": 354.7,
+        "protein": 16.8,
+        "fat": 13.6,
+        "carbohydrates": 45.2
+      },
+      "manufacturer": {
+        "name": "АО «Красильникова Власов»",
+        "country": "Россия",
+        "website": "https://ooo.edu",
+        "inn": "4072845012"
+      }
+    }
+  ],
+  "total_amount": 2433.53,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Пушкинские Горы",
+    "street": "алл. Кошевого",
+    "house": "927",
+    "apartment": "121",
+    "postal_code": "505905"
+  },
+  "purchase_datetime": "2025-08-31T15:47:02.431553"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1017",
+  "first_name": "Дементий",
+  "last_name": "Самойлов",
+  "email": "kallistrat_1979@example.com",
+  "phone": "+72886686713",
+  "birth_date": "1994-03-19",
+  "gender": "male",
+  "registration_date": "2024-12-27T21:50:02.341752",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-4931203225",
+  "purchase_location": {
+    "store_id": "str-18",
+    "store_name": "Большая Пикча — Магазин на пр. Специалистов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "бул. Энергетический",
+    "house": "7/9",
+    "postal_code": "621097"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Краснокамск",
+    "street": "ш. Воронежское",
+    "house": "4/6",
+    "apartment": "36",
+    "postal_code": "979208"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

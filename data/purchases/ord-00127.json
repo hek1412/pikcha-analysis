@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00127",
+  "customer": {
+    "customer_id": "cus-1013",
+    "first_name": "Чеслав",
+    "last_name": "Гурьева",
+    "email": "lebedevviktorin@example.net",
+    "phone": "+7 (336) 832-01-44",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-9FDC85AE0E"
+  },
+  "store": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Магнитогорск",
+      "street": "пер. Горный",
+      "house": "83",
+      "postal_code": "314017",
+      "coordinates": {
+        "latitude": -54.3100905,
+        "longitude": -3.014495
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1030",
+      "name": "Минтай филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 241.03,
+      "total_price": 482.06,
+      "kbju": {
+        "calories": 250.6,
+        "protein": 20.9,
+        "fat": 6.9,
+        "carbohydrates": 47.0
+      },
+      "manufacturer": {
+        "name": "Азур Эйр",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1869835333"
+      }
+    },
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 908.36,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1067",
+      "name": "Клубника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 410.83,
+      "total_price": 410.83,
+      "kbju": {
+        "calories": 225.9,
+        "protein": 18.5,
+        "fat": 9.5,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "ОАО «Гаврилов Петров»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "6620405800"
+      }
+    },
+    {
+      "product_id": "prd-1084",
+      "name": "Огурцы свежие",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 166.92,
+      "total_price": 166.92,
+      "kbju": {
+        "calories": 387.4,
+        "protein": 1.9,
+        "fat": 13.1,
+        "carbohydrates": 47.4
+      },
+      "manufacturer": {
+        "name": "РАО «Фомин-Ефремов»",
+        "country": "Россия",
+        "website": "https://ignatova.net",
+        "inn": "6627924599"
+      }
+    },
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 490.23,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    }
+  ],
+  "total_amount": 2458.4,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Тольятти",
+    "street": "алл. Логовая",
+    "house": "296",
+    "apartment": "97",
+    "postal_code": "809778"
+  },
+  "purchase_datetime": "2025-08-09T16:49:02.423536"
+}

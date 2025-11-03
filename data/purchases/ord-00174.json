@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00174",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Святополк",
+    "last_name": "Потапова",
+    "email": "feliksilin@example.org",
+    "phone": "+7 (605) 769-17-45",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-ACECAE50F8"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 113.04,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    },
+    {
+      "product_id": "prd-1020",
+      "name": "Куриная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 313.9,
+      "total_price": 627.8,
+      "kbju": {
+        "calories": 322.8,
+        "protein": 1.8,
+        "fat": 18.5,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "НПО «Емельянов Калашников»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "2155040976"
+      }
+    },
+    {
+      "product_id": "prd-1096",
+      "name": "Редис",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "пучок",
+      "price_per_unit": 48.02,
+      "total_price": 96.04,
+      "kbju": {
+        "calories": 125.8,
+        "protein": 17.5,
+        "fat": 7.1,
+        "carbohydrates": 31.4
+      },
+      "manufacturer": {
+        "name": "ИП «Павлов, Сергеев и Хохлова»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "8512349087"
+      }
+    }
+  ],
+  "total_amount": 836.88,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Рыбинск",
+    "street": "наб. Геологов",
+    "house": "50",
+    "apartment": "5",
+    "postal_code": "431841"
+  },
+  "purchase_datetime": "2025-08-15T19:15:02.448357"
+}

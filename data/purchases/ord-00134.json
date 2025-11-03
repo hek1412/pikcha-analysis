@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00134",
+  "customer": {
+    "customer_id": "cus-1008",
+    "first_name": "Казимир",
+    "last_name": "Андреев",
+    "email": "ermakovaviktorija@example.com",
+    "phone": "+75381044834",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4F972F65CD"
+  },
+  "store": {
+    "store_id": "str-07",
+    "store_name": "Большая Пикча — Магазин на алл. Новгородская",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Змеиногорск",
+      "street": "ш. 1 Мая",
+      "house": "567",
+      "postal_code": "234466",
+      "coordinates": {
+        "latitude": 17.5469485,
+        "longitude": 100.986353
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1023",
+      "name": "Фарш говяжий",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 374.14,
+      "total_price": 1122.42,
+      "kbju": {
+        "calories": 80.3,
+        "protein": 22.0,
+        "fat": 15.4,
+        "carbohydrates": 53.9
+      },
+      "manufacturer": {
+        "name": "Никифорова Групп",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "4383103065"
+      }
+    },
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 490.23,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    },
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 475.0,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    }
+  ],
+  "total_amount": 2087.65,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Курск",
+    "street": "пер. Кузнецкий",
+    "house": "7/6",
+    "apartment": "16",
+    "postal_code": "028846"
+  },
+  "purchase_datetime": "2025-08-21T04:17:02.427834"
+}

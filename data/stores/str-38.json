@@ -1,0 +1,39 @@
+{
+  "store_id": "str-38",
+  "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Аксенов Ким Антипович",
+    "phone": "+7 (407) 512-4282",
+    "email": "aleksandr_62@example.com"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "пр. Энтузиастов",
+    "house": "4/4",
+    "postal_code": "769240",
+    "coordinates": {
+      "latitude": -50.73,
+      "longitude": -148.760749
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-11-02"
+}

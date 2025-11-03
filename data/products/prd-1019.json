@@ -1,0 +1,24 @@
+{
+  "id": "prd-1019",
+  "name": "Маффин шоколадный",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Американский кекс с шоколадом",
+  "kbju": {
+    "calories": 135.1,
+    "protein": 3.3,
+    "fat": 2.2,
+    "carbohydrates": 54.6
+  },
+  "price": 139.09,
+  "unit": "шт",
+  "origin_country": "Казахстан",
+  "expiry_days": 25,
+  "is_organic": false,
+  "barcode": "6285287538871",
+  "manufacturer": {
+    "name": "ЗАО «Воронцова-Михайлов»",
+    "country": "Россия",
+    "website": "https://npo.org",
+    "inn": "1749214779"
+  }
+}

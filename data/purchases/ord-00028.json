@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00028",
+  "customer": {
+    "customer_id": "cus-1037",
+    "first_name": "Сократ",
+    "last_name": "Моисеев",
+    "email": "matveevalidija@example.org",
+    "phone": "+7 921 602 94 48",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-61DFE7B66C"
+  },
+  "store": {
+    "store_id": "str-21",
+    "store_name": "Большая Пикча — Магазин на пер. Северный",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Курган",
+      "street": "ш. Кирпичное",
+      "house": "199",
+      "postal_code": "707758",
+      "coordinates": {
+        "latitude": 83.6501215,
+        "longitude": -80.450832
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 379.15,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    },
+    {
+      "product_id": "prd-1046",
+      "name": "Ряженка 4%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 92.39,
+      "total_price": 92.39,
+      "kbju": {
+        "calories": 374.3,
+        "protein": 18.2,
+        "fat": 12.9,
+        "carbohydrates": 43.7
+      },
+      "manufacturer": {
+        "name": "Сафонов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://yarche.net",
+        "inn": "6001304148"
+      }
+    },
+    {
+      "product_id": "prd-1076",
+      "name": "Нектарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 248.35,
+      "total_price": 745.05,
+      "kbju": {
+        "calories": 220.0,
+        "protein": 11.5,
+        "fat": 8.0,
+        "carbohydrates": 35.0
+      },
+      "manufacturer": {
+        "name": "Суханова Лимитед",
+        "country": "Россия",
+        "website": "https://nikolaeva.net",
+        "inn": "6869706768"
+      }
+    },
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 889.02,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    },
+    {
+      "product_id": "prd-1054",
+      "name": "Сулугуни",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 650.23,
+      "total_price": 1950.69,
+      "kbju": {
+        "calories": 271.7,
+        "protein": 16.5,
+        "fat": 10.9,
+        "carbohydrates": 46.8
+      },
+      "manufacturer": {
+        "name": "Дорофеев Лимитед",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1926699750"
+      }
+    }
+  ],
+  "total_amount": 4056.3,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "ул. Вишневая",
+    "house": "84",
+    "apartment": "30",
+    "postal_code": "972387"
+  },
+  "purchase_datetime": "2025-10-12T19:16:02.370226"
+}

@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00091",
+  "customer": {
+    "customer_id": "cus-1033",
+    "first_name": "Самсон",
+    "last_name": "Фролов",
+    "email": "pimen1984@example.org",
+    "phone": "8 (970) 888-1422",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-E6E15B25D6"
+  },
+  "store": {
+    "store_id": "str-13",
+    "store_name": "Большая Пикча — Магазин на пр. Азовский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "ш. Нагорное",
+      "house": "9/5",
+      "postal_code": "585642",
+      "coordinates": {
+        "latitude": 6.2892765,
+        "longitude": 102.311677
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 908.36,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Пирожное эклер",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 85.27,
+      "total_price": 85.27,
+      "kbju": {
+        "calories": 265.9,
+        "protein": 5.4,
+        "fat": 7.8,
+        "carbohydrates": 0.7
+      },
+      "manufacturer": {
+        "name": "ЗАО «Рогов»",
+        "country": "Россия",
+        "website": "https://zao.edu",
+        "inn": "1480230320"
+      }
+    },
+    {
+      "product_id": "prd-1024",
+      "name": "Филе лосося",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 1092.36,
+      "total_price": 3277.08,
+      "kbju": {
+        "calories": 329.2,
+        "protein": 19.6,
+        "fat": 10.2,
+        "carbohydrates": 3.0
+      },
+      "manufacturer": {
+        "name": "ИП «Михайлов Савельев»",
+        "country": "Россия",
+        "website": "https://npo.ru",
+        "inn": "4270083093"
+      }
+    },
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 1298.32,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    },
+    {
+      "product_id": "prd-1032",
+      "name": "Мидии в ракушках",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 379.15,
+      "total_price": 758.3,
+      "kbju": {
+        "calories": 357.7,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrates": 34.0
+      },
+      "manufacturer": {
+        "name": "Слата супермаркет",
+        "country": "Россия",
+        "website": "https://gruppa.com",
+        "inn": "9517017905"
+      }
+    }
+  ],
+  "total_amount": 6327.33,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Пушкинские Горы",
+    "street": "алл. Кошевого",
+    "house": "927",
+    "apartment": "121",
+    "postal_code": "505905"
+  },
+  "purchase_datetime": "2025-08-07T11:58:02.404368"
+}

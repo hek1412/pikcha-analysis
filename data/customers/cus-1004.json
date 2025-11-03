@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1004",
+  "first_name": "Ермил",
+  "last_name": "Зыкова",
+  "email": "arsenimiheev@example.org",
+  "phone": "8 (044) 136-7593",
+  "birth_date": "1980-02-15",
+  "gender": "male",
+  "registration_date": "2025-08-13T21:50:02.336104",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-147C5698EC",
+  "purchase_location": {
+    "store_id": "str-05",
+    "store_name": "Большая Пикча — Магазин на бул. Садовый",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Надым",
+    "street": "пер. Береговой",
+    "house": "512",
+    "postal_code": "665788"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Надым",
+    "street": "алл. Энергетиков",
+    "house": "7/2",
+    "apartment": "5",
+    "postal_code": "460587"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

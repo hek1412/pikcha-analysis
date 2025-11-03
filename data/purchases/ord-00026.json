@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00026",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Святополк",
+    "last_name": "Потапова",
+    "email": "feliksilin@example.org",
+    "phone": "+7 (605) 769-17-45",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-ACECAE50F8"
+  },
+  "store": {
+    "store_id": "str-35",
+    "store_name": "Маленькая Пикча — Магазин на наб. Ермака",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Буйнакск",
+      "street": "пр. Хуторской",
+      "house": "8/6",
+      "postal_code": "115091",
+      "coordinates": {
+        "latitude": 80.5339905,
+        "longitude": -73.871973
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1064",
+      "name": "Мандарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 131.09,
+      "total_price": 131.09,
+      "kbju": {
+        "calories": 358.4,
+        "protein": 19.2,
+        "fat": 9.8,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Русагро",
+        "country": "Россия",
+        "website": "https://teterin.info",
+        "inn": "1617142606"
+      }
+    },
+    {
+      "product_id": "prd-1049",
+      "name": "Сыр пармезан",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1002.63,
+      "total_price": 2005.26,
+      "kbju": {
+        "calories": 311.5,
+        "protein": 12.7,
+        "fat": 14.8,
+        "carbohydrates": 13.4
+      },
+      "manufacturer": {
+        "name": "ЗАО «Карпова Лазарева»",
+        "country": "Россия",
+        "website": "https://velesstro.net",
+        "inn": "6677429032"
+      }
+    },
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 1124.54,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    }
+  ],
+  "total_amount": 3260.89,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Рыбинск",
+    "street": "наб. Геологов",
+    "house": "50",
+    "apartment": "5",
+    "postal_code": "431841"
+  },
+  "purchase_datetime": "2025-08-15T19:26:02.368656"
+}

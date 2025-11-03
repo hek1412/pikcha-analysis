@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00054",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-25",
+    "store_name": "Большая Пикча — Магазин на пр. Николаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Туруханск",
+      "street": "пер. Космический",
+      "house": "2",
+      "postal_code": "152069",
+      "coordinates": {
+        "latitude": 26.8916205,
+        "longitude": 33.078996
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1038",
+      "name": "Нут сухой",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 193.37,
+      "total_price": 580.11,
+      "kbju": {
+        "calories": 194.2,
+        "protein": 19.1,
+        "fat": 19.8,
+        "carbohydrates": 46.1
+      },
+      "manufacturer": {
+        "name": "ИП «Третьякова, Игнатов и Фокина»",
+        "country": "Россия",
+        "website": "https://voronov.net",
+        "inn": "0370721819"
+      }
+    },
+    {
+      "product_id": "prd-1052",
+      "name": "Простокваша",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 71.59,
+      "total_price": 143.18,
+      "kbju": {
+        "calories": 392.9,
+        "protein": 18.8,
+        "fat": 9.8,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "НПО «Пономарева Громов»",
+        "country": "Россия",
+        "website": "https://nikolaeva.info",
+        "inn": "2657803717"
+      }
+    },
+    {
+      "product_id": "prd-1071",
+      "name": "Хурма",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 171.13,
+      "total_price": 342.26,
+      "kbju": {
+        "calories": 263.9,
+        "protein": 5.6,
+        "fat": 8.2,
+        "carbohydrates": 5.3
+      },
+      "manufacturer": {
+        "name": "НПО «Жуков-Пестов»",
+        "country": "Россия",
+        "website": "https://panov.edu",
+        "inn": "4409437671"
+      }
+    },
+    {
+      "product_id": "prd-1064",
+      "name": "Мандарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 131.09,
+      "total_price": 262.18,
+      "kbju": {
+        "calories": 358.4,
+        "protein": 19.2,
+        "fat": 9.8,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Русагро",
+        "country": "Россия",
+        "website": "https://teterin.info",
+        "inn": "1617142606"
+      }
+    }
+  ],
+  "total_amount": 1327.73,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-10-22T10:18:02.384697"
+}

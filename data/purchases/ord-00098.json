@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00098",
+  "customer": {
+    "customer_id": "cus-1002",
+    "first_name": "Владимир",
+    "last_name": "Мельникова",
+    "email": "komarovairaida@example.net",
+    "phone": "8 428 277 1070",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-EE958EA417"
+  },
+  "store": {
+    "store_id": "str-03",
+    "store_name": "Большая Пикча — Магазин на ул. Гоголя",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Новочеркасск",
+      "street": "бул. Ленинградский",
+      "house": "80",
+      "postal_code": "531317",
+      "coordinates": {
+        "latitude": -5.944647,
+        "longitude": -92.588378
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1047",
+      "name": "Сыр российский",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 515.03,
+      "total_price": 515.03,
+      "kbju": {
+        "calories": 163.1,
+        "protein": 24.4,
+        "fat": 14.4,
+        "carbohydrates": 22.7
+      },
+      "manufacturer": {
+        "name": "НПО «Селезнев Прохоров»",
+        "country": "Россия",
+        "website": "https://t2.ru",
+        "inn": "4660525476"
+      }
+    },
+    {
+      "product_id": "prd-1062",
+      "name": "Бананы",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 117.45,
+      "total_price": 234.9,
+      "kbju": {
+        "calories": 178.9,
+        "protein": 9.4,
+        "fat": 7.7,
+        "carbohydrates": 59.4
+      },
+      "manufacturer": {
+        "name": "РАО «Никитина»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "0839856714"
+      }
+    }
+  ],
+  "total_amount": 749.93,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Новочеркасск",
+    "street": "пер. Снежный",
+    "house": "8",
+    "apartment": "34",
+    "postal_code": "254671"
+  },
+  "purchase_datetime": "2025-10-10T06:12:02.407527"
+}

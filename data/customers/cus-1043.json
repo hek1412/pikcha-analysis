@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1043",
+  "first_name": "Глафира",
+  "last_name": "Туров",
+  "email": "fshilova@example.net",
+  "phone": "8 (314) 249-9017",
+  "birth_date": "1993-01-08",
+  "gender": "male",
+  "registration_date": "2025-04-28T21:50:02.355074",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-63B0804C94",
+  "purchase_location": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "ш. 40 лет Победы",
+    "house": "59",
+    "postal_code": "231781"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Верхоянск",
+    "street": "бул. Хуторской",
+    "house": "2",
+    "apartment": "30",
+    "postal_code": "054310"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00116",
+  "customer": {
+    "customer_id": "cus-1044",
+    "first_name": "Амвросий",
+    "last_name": "Тихонов",
+    "email": "kuznetsovhristofor@example.org",
+    "phone": "82355946341",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-AD523062AC"
+  },
+  "store": {
+    "store_id": "str-41",
+    "store_name": "Маленькая Пикча — Магазин на наб. Главная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Чайковский",
+      "street": "пр. Родниковый",
+      "house": "388",
+      "postal_code": "472515",
+      "coordinates": {
+        "latitude": -4.423512,
+        "longitude": 41.850504
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1070",
+      "name": "Гранат",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 197.64,
+      "total_price": 197.64,
+      "kbju": {
+        "calories": 268.6,
+        "protein": 13.6,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "РАО «Гаврилов Быков»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "1063575140"
+      }
+    },
+    {
+      "product_id": "prd-1027",
+      "name": "Фасоль красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "банка",
+      "price_per_unit": 96.75,
+      "total_price": 290.25,
+      "kbju": {
+        "calories": 186.9,
+        "protein": 19.7,
+        "fat": 18.7,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "Евроцемент груп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "3137048874"
+      }
+    },
+    {
+      "product_id": "prd-1022",
+      "name": "Свинина корейка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 454.18,
+      "total_price": 454.18,
+      "kbju": {
+        "calories": 313.3,
+        "protein": 10.7,
+        "fat": 16.8,
+        "carbohydrates": 9.7
+      },
+      "manufacturer": {
+        "name": "Яковлева Лтд",
+        "country": "Россия",
+        "website": "https://novosibirskenergosbit.info",
+        "inn": "1735875996"
+      }
+    }
+  ],
+  "total_amount": 942.07,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Новый Уренгой",
+    "street": "алл. Глинки",
+    "house": "4",
+    "apartment": "46",
+    "postal_code": "964389"
+  },
+  "purchase_datetime": "2025-08-20T21:42:02.417575"
+}

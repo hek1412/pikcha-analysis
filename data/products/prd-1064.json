@@ -1,0 +1,24 @@
+{
+  "id": "prd-1064",
+  "name": "Мандарины",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сочные мандарины без косточек",
+  "kbju": {
+    "calories": 358.4,
+    "protein": 19.2,
+    "fat": 9.8,
+    "carbohydrates": 32.4
+  },
+  "price": 131.09,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 20,
+  "is_organic": false,
+  "barcode": "5649084097039",
+  "manufacturer": {
+    "name": "Русагро",
+    "country": "Россия",
+    "website": "https://teterin.info",
+    "inn": "1617142606"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00083",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Фока",
+    "last_name": "Некрасов",
+    "email": "david_15@example.com",
+    "phone": "+72571730078",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-8D03700CFF"
+  },
+  "store": {
+    "store_id": "str-36",
+    "store_name": "Маленькая Пикча — Магазин на бул. Невского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Медногорск",
+      "street": "алл. Набережная",
+      "house": "5",
+      "postal_code": "568397",
+      "coordinates": {
+        "latitude": 27.3794465,
+        "longitude": 113.998732
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1094",
+      "name": "Чеснок",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 213.88,
+      "total_price": 213.88,
+      "kbju": {
+        "calories": 156.6,
+        "protein": 24.2,
+        "fat": 15.7,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Исакова Морозова»",
+        "country": "Россия",
+        "website": "https://knjazeva.edu",
+        "inn": "3026174315"
+      }
+    },
+    {
+      "product_id": "prd-1093",
+      "name": "Руккола",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 101.42,
+      "total_price": 101.42,
+      "kbju": {
+        "calories": 162.9,
+        "protein": 19.1,
+        "fat": 16.3,
+        "carbohydrates": 14.7
+      },
+      "manufacturer": {
+        "name": "Носков Лимитед",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "9532665396"
+      }
+    },
+    {
+      "product_id": "prd-1076",
+      "name": "Нектарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 248.35,
+      "total_price": 496.7,
+      "kbju": {
+        "calories": 220.0,
+        "protein": 11.5,
+        "fat": 8.0,
+        "carbohydrates": 35.0
+      },
+      "manufacturer": {
+        "name": "Суханова Лимитед",
+        "country": "Россия",
+        "website": "https://nikolaeva.net",
+        "inn": "6869706768"
+      }
+    },
+    {
+      "product_id": "prd-1025",
+      "name": "Тунец консервированный",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 163.41,
+      "total_price": 163.41,
+      "kbju": {
+        "calories": 346.1,
+        "protein": 11.5,
+        "fat": 1.8,
+        "carbohydrates": 5.5
+      },
+      "manufacturer": {
+        "name": "ООО «Исаков»",
+        "country": "Россия",
+        "website": "https://zao.info",
+        "inn": "6160882473"
+      }
+    }
+  ],
+  "total_amount": 975.41,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Плесецк",
+    "street": "пр. Орловский",
+    "house": "3/7",
+    "apartment": "49",
+    "postal_code": "520604"
+  },
+  "purchase_datetime": "2025-08-28T13:18:02.400834"
+}

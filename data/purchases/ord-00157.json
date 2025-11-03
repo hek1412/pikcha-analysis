@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00157",
+  "customer": {
+    "customer_id": "cus-1013",
+    "first_name": "Чеслав",
+    "last_name": "Гурьева",
+    "email": "lebedevviktorin@example.net",
+    "phone": "+7 (336) 832-01-44",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-9FDC85AE0E"
+  },
+  "store": {
+    "store_id": "str-17",
+    "store_name": "Большая Пикча — Магазин на пр. Розы Люксембург",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Верхний Уфалей",
+      "street": "наб. Водопроводная",
+      "house": "39",
+      "postal_code": "921814",
+      "coordinates": {
+        "latitude": 20.214807,
+        "longitude": -125.091426
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1094",
+      "name": "Чеснок",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 213.88,
+      "total_price": 213.88,
+      "kbju": {
+        "calories": 156.6,
+        "protein": 24.2,
+        "fat": 15.7,
+        "carbohydrates": 16.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Исакова Морозова»",
+        "country": "Россия",
+        "website": "https://knjazeva.edu",
+        "inn": "3026174315"
+      }
+    },
+    {
+      "product_id": "prd-1087",
+      "name": "Баклажаны",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 166.95,
+      "total_price": 333.9,
+      "kbju": {
+        "calories": 279.0,
+        "protein": 10.8,
+        "fat": 15.1,
+        "carbohydrates": 55.3
+      },
+      "manufacturer": {
+        "name": "АО «Шилов Владимирова»",
+        "country": "Россия",
+        "website": "https://bankovski.info",
+        "inn": "1384983320"
+      }
+    }
+  ],
+  "total_amount": 547.78,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Тольятти",
+    "street": "алл. Логовая",
+    "house": "296",
+    "apartment": "97",
+    "postal_code": "809778"
+  },
+  "purchase_datetime": "2025-08-22T19:52:02.440021"
+}

@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00043",
+  "customer": {
+    "customer_id": "cus-1015",
+    "first_name": "Аполлон",
+    "last_name": "Брагин",
+    "email": "ereme1987@example.net",
+    "phone": "8 (017) 215-7216",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-13C993E4C6"
+  },
+  "store": {
+    "store_id": "str-04",
+    "store_name": "Большая Пикча — Магазин на алл. Нефтяников",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Станиславского",
+      "house": "3",
+      "postal_code": "651290",
+      "coordinates": {
+        "latitude": 22.659354,
+        "longitude": -94.697124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1046",
+      "name": "Ряженка 4%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 92.39,
+      "total_price": 92.39,
+      "kbju": {
+        "calories": 374.3,
+        "protein": 18.2,
+        "fat": 12.9,
+        "carbohydrates": 43.7
+      },
+      "manufacturer": {
+        "name": "Сафонов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://yarche.net",
+        "inn": "6001304148"
+      }
+    }
+  ],
+  "total_amount": 92.39,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Коммунальная",
+    "house": "82",
+    "apartment": "122",
+    "postal_code": "207674"
+  },
+  "purchase_datetime": "2025-09-26T10:54:02.377607"
+}

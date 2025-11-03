@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00168",
+  "customer": {
+    "customer_id": "cus-1044",
+    "first_name": "Амвросий",
+    "last_name": "Тихонов",
+    "email": "kuznetsovhristofor@example.org",
+    "phone": "82355946341",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-AD523062AC"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 297.81,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1057",
+      "name": "Молоко топленое",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 83.82,
+      "total_price": 167.64,
+      "kbju": {
+        "calories": 82.2,
+        "protein": 20.8,
+        "fat": 12.4,
+        "carbohydrates": 41.6
+      },
+      "manufacturer": {
+        "name": "НПО «Иванов»",
+        "country": "Россия",
+        "website": "https://danilova.info",
+        "inn": "7194478426"
+      }
+    },
+    {
+      "product_id": "prd-1097",
+      "name": "Зеленый лук",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "пучок",
+      "price_per_unit": 56.52,
+      "total_price": 56.52,
+      "kbju": {
+        "calories": 187.4,
+        "protein": 19.7,
+        "fat": 8.3,
+        "carbohydrates": 19.5
+      },
+      "manufacturer": {
+        "name": "Казакова Групп",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "9702567743"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Бублики традиционные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 101.13,
+      "total_price": 303.39,
+      "kbju": {
+        "calories": 346.7,
+        "protein": 6.7,
+        "fat": 18.3,
+        "carbohydrates": 40.2
+      },
+      "manufacturer": {
+        "name": "ОТП Банк",
+        "country": "Россия",
+        "website": "https://zao.net",
+        "inn": "5262234073"
+      }
+    }
+  ],
+  "total_amount": 825.36,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Новый Уренгой",
+    "street": "алл. Глинки",
+    "house": "4",
+    "apartment": "46",
+    "postal_code": "964389"
+  },
+  "purchase_datetime": "2025-09-27T13:59:02.445355"
+}

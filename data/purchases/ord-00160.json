@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00160",
+  "customer": {
+    "customer_id": "cus-1041",
+    "first_name": "Ладимир",
+    "last_name": "Прохоров",
+    "email": "florentinsergeev@example.com",
+    "phone": "+7 (958) 093-9002",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-EE5E3FE78C"
+  },
+  "store": {
+    "store_id": "str-08",
+    "store_name": "Большая Пикча — Магазин на пер. Геологов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Котельнич",
+      "street": "бул. Ворошилова",
+      "house": "242",
+      "postal_code": "604708",
+      "coordinates": {
+        "latitude": -17.9425715,
+        "longitude": 144.629673
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1053",
+      "name": "Айран",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "бутылка",
+      "price_per_unit": 84.52,
+      "total_price": 84.52,
+      "kbju": {
+        "calories": 62.6,
+        "protein": 13.0,
+        "fat": 13.9,
+        "carbohydrates": 47.8
+      },
+      "manufacturer": {
+        "name": "Дмитриева Лимитед",
+        "country": "Россия",
+        "website": "https://eppl.biz",
+        "inn": "8863514463"
+      }
+    }
+  ],
+  "total_amount": 84.52,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Великие Луки",
+    "street": "ш. Покровское",
+    "house": "78",
+    "apartment": "142",
+    "postal_code": "415933"
+  },
+  "purchase_datetime": "2025-09-07T22:51:02.441824"
+}

@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00120",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Святополк",
+    "last_name": "Потапова",
+    "email": "feliksilin@example.org",
+    "phone": "+7 (605) 769-17-45",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-ACECAE50F8"
+  },
+  "store": {
+    "store_id": "str-40",
+    "store_name": "Маленькая Пикча — Магазин на бул. Маяковского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Магнитогорск",
+      "street": "пер. Горный",
+      "house": "83",
+      "postal_code": "314017",
+      "coordinates": {
+        "latitude": -54.3100905,
+        "longitude": -3.014495
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1055",
+      "name": "Брынза",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 649.16,
+      "total_price": 649.16,
+      "kbju": {
+        "calories": 285.0,
+        "protein": 16.9,
+        "fat": 9.7,
+        "carbohydrates": 36.8
+      },
+      "manufacturer": {
+        "name": "Данилова Лтд",
+        "country": "Россия",
+        "website": "https://zatsev.com",
+        "inn": "8424393678"
+      }
+    },
+    {
+      "product_id": "prd-1043",
+      "name": "Сметана 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 96.34,
+      "total_price": 96.34,
+      "kbju": {
+        "calories": 230.3,
+        "protein": 3.9,
+        "fat": 13.0,
+        "carbohydrates": 44.8
+      },
+      "manufacturer": {
+        "name": "АО «Медведева, Суханов и Лукин»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "8646794662"
+      }
+    }
+  ],
+  "total_amount": 745.5,
+  "payment_method": "online_wallet",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Рыбинск",
+    "street": "наб. Геологов",
+    "house": "50",
+    "apartment": "5",
+    "postal_code": "431841"
+  },
+  "purchase_datetime": "2025-09-20T08:02:02.419205"
+}

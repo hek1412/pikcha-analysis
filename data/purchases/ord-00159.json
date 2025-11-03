@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00159",
+  "customer": {
+    "customer_id": "cus-1015",
+    "first_name": "Аполлон",
+    "last_name": "Брагин",
+    "email": "ereme1987@example.net",
+    "phone": "8 (017) 215-7216",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-13C993E4C6"
+  },
+  "store": {
+    "store_id": "str-44",
+    "store_name": "Маленькая Пикча — Магазин на пр. Черноморский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Верхоянск",
+      "street": "ш. 40 лет Победы",
+      "house": "59",
+      "postal_code": "231781",
+      "coordinates": {
+        "latitude": -69.7813015,
+        "longitude": 50.818443
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1026",
+      "name": "Яйца куриные С1",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "10 шт",
+      "price_per_unit": 93.7,
+      "total_price": 281.1,
+      "kbju": {
+        "calories": 337.7,
+        "protein": 8.1,
+        "fat": 11.6,
+        "carbohydrates": 50.9
+      },
+      "manufacturer": {
+        "name": "Трансмашхолдинг",
+        "country": "Россия",
+        "website": "https://zhuravlev.org",
+        "inn": "6407070459"
+      }
+    },
+    {
+      "product_id": "prd-1051",
+      "name": "Сливки 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 117.4,
+      "total_price": 352.2,
+      "kbju": {
+        "calories": 97.7,
+        "protein": 16.7,
+        "fat": 15.5,
+        "carbohydrates": 51.8
+      },
+      "manufacturer": {
+        "name": "АО «Константинов-Константинов»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "6453620962"
+      }
+    }
+  ],
+  "total_amount": 633.3,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Коммунальная",
+    "house": "82",
+    "apartment": "122",
+    "postal_code": "207674"
+  },
+  "purchase_datetime": "2025-09-25T22:43:02.441317"
+}

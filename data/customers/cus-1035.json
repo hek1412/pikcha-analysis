@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1035",
+  "first_name": "Прохор",
+  "last_name": "Григорьева",
+  "email": "gurevanonna@example.com",
+  "phone": "+70007474709",
+  "birth_date": "1959-12-30",
+  "gender": "female",
+  "registration_date": "2025-06-19T21:50:02.350968",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-7452B5721A",
+  "purchase_location": {
+    "store_id": "str-36",
+    "store_name": "Маленькая Пикча — Магазин на бул. Невского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "алл. Набережная",
+    "house": "5",
+    "postal_code": "568397"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Медногорск",
+    "street": "пер. Ильича",
+    "house": "8/3",
+    "apartment": "8",
+    "postal_code": "570368"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

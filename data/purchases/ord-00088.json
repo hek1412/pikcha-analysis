@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00088",
+  "customer": {
+    "customer_id": "cus-1040",
+    "first_name": "Яков",
+    "last_name": "Королева",
+    "email": "baranovdobroslav@example.org",
+    "phone": "8 (931) 578-9387",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-6A3FD3C15A"
+  },
+  "store": {
+    "store_id": "str-04",
+    "store_name": "Большая Пикча — Магазин на алл. Нефтяников",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Станиславского",
+      "house": "3",
+      "postal_code": "651290",
+      "coordinates": {
+        "latitude": 22.659354,
+        "longitude": -94.697124
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1092",
+      "name": "Салат айсберг",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 84.39,
+      "total_price": 253.17,
+      "kbju": {
+        "calories": 102.9,
+        "protein": 12.0,
+        "fat": 13.8,
+        "carbohydrates": 11.2
+      },
+      "manufacturer": {
+        "name": "ОАО «Кулаков Гущина»",
+        "country": "Россия",
+        "website": "https://guljaeva.info",
+        "inn": "1224062769"
+      }
+    },
+    {
+      "product_id": "prd-1016",
+      "name": "Вафли шоколадные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 165.36,
+      "total_price": 330.72,
+      "kbju": {
+        "calories": 265.4,
+        "protein": 8.7,
+        "fat": 4.8,
+        "carbohydrates": 17.4
+      },
+      "manufacturer": {
+        "name": "ООО «Ефимова-Чернова»",
+        "country": "Россия",
+        "website": "https://rao.info",
+        "inn": "1520050733"
+      }
+    },
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 128.69,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    },
+    {
+      "product_id": "prd-1051",
+      "name": "Сливки 20%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 117.4,
+      "total_price": 352.2,
+      "kbju": {
+        "calories": 97.7,
+        "protein": 16.7,
+        "fat": 15.5,
+        "carbohydrates": 51.8
+      },
+      "manufacturer": {
+        "name": "АО «Константинов-Константинов»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "6453620962"
+      }
+    },
+    {
+      "product_id": "prd-1049",
+      "name": "Сыр пармезан",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 1002.63,
+      "total_price": 2005.26,
+      "kbju": {
+        "calories": 311.5,
+        "protein": 12.7,
+        "fat": 14.8,
+        "carbohydrates": 13.4
+      },
+      "manufacturer": {
+        "name": "ЗАО «Карпова Лазарева»",
+        "country": "Россия",
+        "website": "https://velesstro.net",
+        "inn": "6677429032"
+      }
+    }
+  ],
+  "total_amount": 3070.04,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Чайковский",
+    "street": "алл. Нефтяников",
+    "house": "32",
+    "apartment": "112",
+    "postal_code": "001017"
+  },
+  "purchase_datetime": "2025-08-06T00:02:02.403368"
+}

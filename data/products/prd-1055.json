@@ -1,0 +1,24 @@
+{
+  "id": "prd-1055",
+  "name": "Брынза",
+  "group": "🥛 Молочные продукты",
+  "description": "Рассольный сыр из овечьего молока",
+  "kbju": {
+    "calories": 285.0,
+    "protein": 16.9,
+    "fat": 9.7,
+    "carbohydrates": 36.8
+  },
+  "price": 649.16,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 17,
+  "is_organic": true,
+  "barcode": "4119939575346",
+  "manufacturer": {
+    "name": "Данилова Лтд",
+    "country": "Россия",
+    "website": "https://zatsev.com",
+    "inn": "8424393678"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1016",
+  "first_name": "Макар",
+  "last_name": "Аксенова",
+  "email": "andronik_10@example.com",
+  "phone": "+7 324 619 36 08",
+  "birth_date": "1961-06-25",
+  "gender": "male",
+  "registration_date": "2024-12-31T21:50:02.341752",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-A35C670E04",
+  "purchase_location": {
+    "store_id": "str-17",
+    "store_name": "Большая Пикча — Магазин на пр. Розы Люксембург",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Водопроводная",
+    "house": "39",
+    "postal_code": "921814"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Верхний Уфалей",
+    "street": "наб. Одесская",
+    "house": "350",
+    "apartment": "101",
+    "postal_code": "157089"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

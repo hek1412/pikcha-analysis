@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00052",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Антип",
+    "last_name": "Воронцов",
+    "email": "azariborisov@example.net",
+    "phone": "83328138873",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-69C9BA218E"
+  },
+  "store": {
+    "store_id": "str-32",
+    "store_name": "Маленькая Пикча — Магазин на ул. Фадеева",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Рубцовск",
+      "street": "ул. Ореховая",
+      "house": "3",
+      "postal_code": "777489",
+      "coordinates": {
+        "latitude": 18.678726,
+        "longitude": 113.185566
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 75.24,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    },
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 363.21,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    },
+    {
+      "product_id": "prd-1036",
+      "name": "Индейка филе",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 450.66,
+      "total_price": 450.66,
+      "kbju": {
+        "calories": 305.6,
+        "protein": 13.2,
+        "fat": 17.7,
+        "carbohydrates": 34.2
+      },
+      "manufacturer": {
+        "name": "РАО «Жданова, Прохорова и Дроздова»",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "0512905454"
+      }
+    }
+  ],
+  "total_amount": 889.11,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Москва, МГУ",
+    "street": "ул. Прохладная",
+    "house": "517",
+    "apartment": "25",
+    "postal_code": "514668"
+  },
+  "purchase_datetime": "2025-08-15T13:37:02.384697"
+}

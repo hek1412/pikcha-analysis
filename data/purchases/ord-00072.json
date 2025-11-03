@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00072",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Агап",
+    "last_name": "Крюкова",
+    "email": "milen_1980@example.org",
+    "phone": "88041041194",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-92CECA924B"
+  },
+  "store": {
+    "store_id": "str-15",
+    "store_name": "Большая Пикча — Магазин на наб. Докучаева",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Апатиты",
+      "street": "пер. Авиационный",
+      "house": "6",
+      "postal_code": "762465",
+      "coordinates": {
+        "latitude": -17.0851825,
+        "longitude": -177.501066
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1014",
+      "name": "Печенье овсяное",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 149.54,
+      "total_price": 448.62,
+      "kbju": {
+        "calories": 196.4,
+        "protein": 21.5,
+        "fat": 12.7,
+        "carbohydrates": 3.7
+      },
+      "manufacturer": {
+        "name": "АО «Лазарева Горбачева»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "5333106456"
+      }
+    },
+    {
+      "product_id": "prd-1000",
+      "name": "Хлеб ржаной",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "булка",
+      "price_per_unit": 180.38,
+      "total_price": 541.14,
+      "kbju": {
+        "calories": 139.7,
+        "protein": 7.3,
+        "fat": 11.0,
+        "carbohydrates": 53.0
+      },
+      "manufacturer": {
+        "name": "Журавлева Инк",
+        "country": "Россия",
+        "website": "https://ao.net",
+        "inn": "8803224874"
+      }
+    }
+  ],
+  "total_amount": 989.76,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Буйнакск",
+    "street": "ул. Абрикосовая",
+    "house": "8/4",
+    "apartment": "21",
+    "postal_code": "836191"
+  },
+  "purchase_datetime": "2025-10-06T05:46:02.394276"
+}

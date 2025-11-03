@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00132",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-13",
+    "store_name": "Большая Пикча — Магазин на пр. Азовский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "ш. Нагорное",
+      "house": "9/5",
+      "postal_code": "585642",
+      "coordinates": {
+        "latitude": 6.2892765,
+        "longitude": 102.311677
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1057",
+      "name": "Молоко топленое",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "л",
+      "price_per_unit": 83.82,
+      "total_price": 83.82,
+      "kbju": {
+        "calories": 82.2,
+        "protein": 20.8,
+        "fat": 12.4,
+        "carbohydrates": 41.6
+      },
+      "manufacturer": {
+        "name": "НПО «Иванов»",
+        "country": "Россия",
+        "website": "https://danilova.info",
+        "inn": "7194478426"
+      }
+    },
+    {
+      "product_id": "prd-1083",
+      "name": "Капуста белокочанная",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.46,
+      "total_price": 37.46,
+      "kbju": {
+        "calories": 155.6,
+        "protein": 24.5,
+        "fat": 12.6,
+        "carbohydrates": 6.7
+      },
+      "manufacturer": {
+        "name": "НПО «Орехова Овчинников»",
+        "country": "Россия",
+        "website": "https://titova.biz",
+        "inn": "6705974413"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Батон нарезной",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "булка",
+      "price_per_unit": 51.84,
+      "total_price": 51.84,
+      "kbju": {
+        "calories": 289.2,
+        "protein": 24.2,
+        "fat": 0.6,
+        "carbohydrates": 55.5
+      },
+      "manufacturer": {
+        "name": "Журавлев Групп",
+        "country": "Россия",
+        "website": "https://trubnaja.ru",
+        "inn": "7056190499"
+      }
+    }
+  ],
+  "total_amount": 173.12,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-10-01T22:39:02.426756"
+}

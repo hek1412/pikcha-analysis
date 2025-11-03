@@ -1,0 +1,15 @@
+apiVersion: 1
+
+datasources:
+  - name: ClickHouse-Pikcha
+    type: grafana-clickhouse-datasource
+    access: proxy
+    url: http://pikcha-clickhouse:8123
+    jsonData:
+      defaultDatabase: pikcha_raw
+      username: pikcha_user
+      tlsSkipVerify: true
+    secureJsonData:
+      password: pikcha_clickhouse_2025
+    editable: true
+    isDefault: true

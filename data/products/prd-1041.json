@@ -1,0 +1,24 @@
+{
+  "id": "prd-1041",
+  "name": "Кефир 2.5%",
+  "group": "🥛 Молочные продукты",
+  "description": "Кисломолочный напиток",
+  "kbju": {
+    "calories": 267.5,
+    "protein": 1.8,
+    "fat": 16.3,
+    "carbohydrates": 10.5
+  },
+  "price": 79.83,
+  "unit": "л",
+  "origin_country": "Казахстан",
+  "expiry_days": 26,
+  "is_organic": false,
+  "barcode": "9855279890873",
+  "manufacturer": {
+    "name": "ЗАО «Яковлев Ларионов»",
+    "country": "Россия",
+    "website": "https://karpova.info",
+    "inn": "4124282219"
+  }
+}

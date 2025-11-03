@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00027",
+  "customer": {
+    "customer_id": "cus-1037",
+    "first_name": "Сократ",
+    "last_name": "Моисеев",
+    "email": "matveevalidija@example.org",
+    "phone": "+7 921 602 94 48",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-61DFE7B66C"
+  },
+  "store": {
+    "store_id": "str-41",
+    "store_name": "Маленькая Пикча — Магазин на наб. Главная",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Чайковский",
+      "street": "пр. Родниковый",
+      "house": "388",
+      "postal_code": "472515",
+      "coordinates": {
+        "latitude": -4.423512,
+        "longitude": 41.850504
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1029",
+      "name": "Чечевица красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 141.27,
+      "total_price": 141.27,
+      "kbju": {
+        "calories": 157.5,
+        "protein": 15.7,
+        "fat": 6.9,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "РАО «Бобылев Соловьева»",
+        "country": "Россия",
+        "website": "https://rosbank.ru",
+        "inn": "1371180535"
+      }
+    },
+    {
+      "product_id": "prd-1092",
+      "name": "Салат айсберг",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 84.39,
+      "total_price": 84.39,
+      "kbju": {
+        "calories": 102.9,
+        "protein": 12.0,
+        "fat": 13.8,
+        "carbohydrates": 11.2
+      },
+      "manufacturer": {
+        "name": "ОАО «Кулаков Гущина»",
+        "country": "Россия",
+        "website": "https://guljaeva.info",
+        "inn": "1224062769"
+      }
+    }
+  ],
+  "total_amount": 225.66,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "ул. Вишневая",
+    "house": "84",
+    "apartment": "30",
+    "postal_code": "972387"
+  },
+  "purchase_datetime": "2025-08-30T13:21:02.368656"
+}

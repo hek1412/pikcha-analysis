@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00122",
+  "customer": {
+    "customer_id": "cus-1010",
+    "first_name": "Наина",
+    "last_name": "Бурова",
+    "email": "natalja_2022@example.com",
+    "phone": "8 (977) 325-8096",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-746BDFBF25"
+  },
+  "store": {
+    "store_id": "str-20",
+    "store_name": "Большая Пикча — Магазин на ш. Ветеранов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Усолье Сибирское",
+      "street": "ш. Санаторное",
+      "house": "89",
+      "postal_code": "285735",
+      "coordinates": {
+        "latitude": -8.4297285,
+        "longitude": -134.314165
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 297.72,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    },
+    {
+      "product_id": "prd-1054",
+      "name": "Сулугуни",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 650.23,
+      "total_price": 650.23,
+      "kbju": {
+        "calories": 271.7,
+        "protein": 16.5,
+        "fat": 10.9,
+        "carbohydrates": 46.8
+      },
+      "manufacturer": {
+        "name": "Дорофеев Лимитед",
+        "country": "Россия",
+        "website": "https://rao.net",
+        "inn": "1926699750"
+      }
+    }
+  ],
+  "total_amount": 947.95,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Куртамыш",
+    "street": "пр. Крупской",
+    "house": "396",
+    "apartment": "65",
+    "postal_code": "295152"
+  },
+  "purchase_datetime": "2025-10-19T08:57:02.420208"
+}

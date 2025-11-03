@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00115",
+  "customer": {
+    "customer_id": "cus-1018",
+    "first_name": "Аггей",
+    "last_name": "Шестаков",
+    "email": "korolevnikon@example.com",
+    "phone": "8 (274) 879-8460",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4FB5F567E9"
+  },
+  "store": {
+    "store_id": "str-36",
+    "store_name": "Маленькая Пикча — Магазин на бул. Невского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Медногорск",
+      "street": "алл. Набережная",
+      "house": "5",
+      "postal_code": "568397",
+      "coordinates": {
+        "latitude": 27.3794465,
+        "longitude": 113.998732
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1062",
+      "name": "Бананы",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 117.45,
+      "total_price": 117.45,
+      "kbju": {
+        "calories": 178.9,
+        "protein": 9.4,
+        "fat": 7.7,
+        "carbohydrates": 59.4
+      },
+      "manufacturer": {
+        "name": "РАО «Никитина»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "0839856714"
+      }
+    },
+    {
+      "product_id": "prd-1095",
+      "name": "Свекла",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 69.56,
+      "total_price": 208.68,
+      "kbju": {
+        "calories": 240.7,
+        "protein": 7.7,
+        "fat": 5.2,
+        "carbohydrates": 18.5
+      },
+      "manufacturer": {
+        "name": "Маркова Групп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "5458530985"
+      }
+    },
+    {
+      "product_id": "prd-1039",
+      "name": "Соя текстурированная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 177.94,
+      "total_price": 533.82,
+      "kbju": {
+        "calories": 301.4,
+        "protein": 20.0,
+        "fat": 0.6,
+        "carbohydrates": 44.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Хохлова Кудрявцева»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "5933419005"
+      }
+    }
+  ],
+  "total_amount": 859.95,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Макушино",
+    "street": "пер. Крымский",
+    "house": "17",
+    "apartment": "48",
+    "postal_code": "672559"
+  },
+  "purchase_datetime": "2025-08-11T03:42:02.417575"
+}

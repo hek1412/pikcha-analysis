@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00144",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Агап",
+    "last_name": "Крюкова",
+    "email": "milen_1980@example.org",
+    "phone": "88041041194",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-92CECA924B"
+  },
+  "store": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Абинск",
+      "street": "ул. Подлесная",
+      "house": "2",
+      "postal_code": "747429",
+      "coordinates": {
+        "latitude": -61.394884,
+        "longitude": -97.912775
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 363.21,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    },
+    {
+      "product_id": "prd-1069",
+      "name": "Черника свежая",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 562.27,
+      "total_price": 1124.54,
+      "kbju": {
+        "calories": 178.3,
+        "protein": 9.2,
+        "fat": 16.4,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ОМПК",
+        "country": "Россия",
+        "website": "https://vad.ru",
+        "inn": "6336320795"
+      }
+    },
+    {
+      "product_id": "prd-1070",
+      "name": "Гранат",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 197.64,
+      "total_price": 197.64,
+      "kbju": {
+        "calories": 268.6,
+        "protein": 13.6,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "РАО «Гаврилов Быков»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "1063575140"
+      }
+    }
+  ],
+  "total_amount": 1685.39,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Буйнакск",
+    "street": "ул. Абрикосовая",
+    "house": "8/4",
+    "apartment": "21",
+    "postal_code": "836191"
+  },
+  "purchase_datetime": "2025-10-11T12:34:02.433732"
+}

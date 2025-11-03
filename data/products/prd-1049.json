@@ -1,0 +1,24 @@
+{
+  "id": "prd-1049",
+  "name": "Сыр пармезан",
+  "group": "🥛 Молочные продукты",
+  "description": "Твердый итальянский сыр",
+  "kbju": {
+    "calories": 311.5,
+    "protein": 12.7,
+    "fat": 14.8,
+    "carbohydrates": 13.4
+  },
+  "price": 1002.63,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 18,
+  "is_organic": true,
+  "barcode": "9663766370407",
+  "manufacturer": {
+    "name": "ЗАО «Карпова Лазарева»",
+    "country": "Россия",
+    "website": "https://velesstro.net",
+    "inn": "6677429032"
+  }
+}

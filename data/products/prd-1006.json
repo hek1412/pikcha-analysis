@@ -1,0 +1,24 @@
+{
+  "id": "prd-1006",
+  "name": "Хлеб бородинский",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Заварной ржаной хлеб",
+  "kbju": {
+    "calories": 89.3,
+    "protein": 20.4,
+    "fat": 19.8,
+    "carbohydrates": 12.3
+  },
+  "price": 100.06,
+  "unit": "булка",
+  "origin_country": "Россия",
+  "expiry_days": 20,
+  "is_organic": true,
+  "barcode": "1836184362653",
+  "manufacturer": {
+    "name": "ОАО «Коновалов, Фокина и Миронова»",
+    "country": "Россия",
+    "website": "https://zao.org",
+    "inn": "3605564479"
+  }
+}

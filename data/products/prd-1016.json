@@ -1,0 +1,24 @@
+{
+  "id": "prd-1016",
+  "name": "Вафли шоколадные",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Хрустящие вафли с шоколадом",
+  "kbju": {
+    "calories": 265.4,
+    "protein": 8.7,
+    "fat": 4.8,
+    "carbohydrates": 17.4
+  },
+  "price": 165.36,
+  "unit": "упаковка",
+  "origin_country": "Россия",
+  "expiry_days": 25,
+  "is_organic": true,
+  "barcode": "8880499915830",
+  "manufacturer": {
+    "name": "ООО «Ефимова-Чернова»",
+    "country": "Россия",
+    "website": "https://rao.info",
+    "inn": "1520050733"
+  }
+}

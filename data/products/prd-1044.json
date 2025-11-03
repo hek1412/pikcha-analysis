@@ -1,0 +1,24 @@
+{
+  "id": "prd-1044",
+  "name": "Масло сливочное 82.5%",
+  "group": "🥛 Молочные продукты",
+  "description": "Натуральное сливочное масло",
+  "kbju": {
+    "calories": 102.8,
+    "protein": 7.7,
+    "fat": 9.2,
+    "carbohydrates": 42.6
+  },
+  "price": 180.18,
+  "unit": "упаковка",
+  "origin_country": "Казахстан",
+  "expiry_days": 18,
+  "is_organic": true,
+  "barcode": "3580927263964",
+  "manufacturer": {
+    "name": "Егоров Лимитед",
+    "country": "Россия",
+    "website": "https://npo.org",
+    "inn": "1604164041"
+  }
+}

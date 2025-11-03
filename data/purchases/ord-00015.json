@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00015",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Марина",
+    "last_name": "Красильникова",
+    "email": "pbragin@example.net",
+    "phone": "+7 (065) 006-4451",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-4DDEF8822E"
+  },
+  "store": {
+    "store_id": "str-20",
+    "store_name": "Большая Пикча — Магазин на ш. Ветеранов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Усолье Сибирское",
+      "street": "ш. Санаторное",
+      "house": "89",
+      "postal_code": "285735",
+      "coordinates": {
+        "latitude": -8.4297285,
+        "longitude": -134.314165
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 273.66,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    }
+  ],
+  "total_amount": 273.66,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Магнитогорск",
+    "street": "бул. Пограничный",
+    "house": "228",
+    "apartment": "142",
+    "postal_code": "514738"
+  },
+  "purchase_datetime": "2025-10-03T16:53:02.364097"
+}

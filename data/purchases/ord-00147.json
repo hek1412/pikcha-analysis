@@ -1,0 +1,64 @@
+{
+  "purchase_id": "ord-00147",
+  "customer": {
+    "customer_id": "cus-1015",
+    "first_name": "Аполлон",
+    "last_name": "Брагин",
+    "email": "ereme1987@example.net",
+    "phone": "8 (017) 215-7216",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-13C993E4C6"
+  },
+  "store": {
+    "store_id": "str-37",
+    "store_name": "Маленькая Пикча — Магазин на бул. Карьерный",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Анива",
+      "street": "ш. Союзное",
+      "house": "31",
+      "postal_code": "945209",
+      "coordinates": {
+        "latitude": -7.1606715,
+        "longitude": 146.277943
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 592.68,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    }
+  ],
+  "total_amount": 592.68,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Касимов",
+    "street": "ул. Коммунальная",
+    "house": "82",
+    "apartment": "122",
+    "postal_code": "207674"
+  },
+  "purchase_datetime": "2025-10-24T19:21:02.435317"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1086",
+  "name": "Перец болгарский",
+  "group": "🥦 Овощи и зелень",
+  "description": "Сладкий перец",
+  "kbju": {
+    "calories": 398.4,
+    "protein": 2.3,
+    "fat": 12.1,
+    "carbohydrates": 40.1
+  },
+  "price": 274.56,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 21,
+  "is_organic": true,
+  "barcode": "0586979731027",
+  "manufacturer": {
+    "name": "АО «Крюков, Колесников и Белов»",
+    "country": "Россия",
+    "website": "https://zao.com",
+    "inn": "7093915636"
+  }
+}

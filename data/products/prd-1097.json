@@ -1,0 +1,24 @@
+{
+  "id": "prd-1097",
+  "name": "Зеленый лук",
+  "group": "🥦 Овощи и зелень",
+  "description": "Свежий зеленый лук",
+  "kbju": {
+    "calories": 187.4,
+    "protein": 19.7,
+    "fat": 8.3,
+    "carbohydrates": 19.5
+  },
+  "price": 56.52,
+  "unit": "пучок",
+  "origin_country": "Казахстан",
+  "expiry_days": 13,
+  "is_organic": false,
+  "barcode": "7718688587081",
+  "manufacturer": {
+    "name": "Казакова Групп",
+    "country": "Россия",
+    "website": "https://ip.edu",
+    "inn": "9702567743"
+  }
+}

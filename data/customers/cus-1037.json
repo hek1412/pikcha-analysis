@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1037",
+  "first_name": "Сократ",
+  "last_name": "Моисеев",
+  "email": "matveevalidija@example.org",
+  "phone": "+7 921 602 94 48",
+  "birth_date": "2002-12-19",
+  "gender": "male",
+  "registration_date": "2024-12-12T21:50:02.351991",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-61DFE7B66C",
+  "purchase_location": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "пр. Энтузиастов",
+    "house": "4/4",
+    "postal_code": "769240"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Вилюйск",
+    "street": "ул. Вишневая",
+    "house": "84",
+    "apartment": "30",
+    "postal_code": "972387"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

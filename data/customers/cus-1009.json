@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1009",
+  "first_name": "Антип",
+  "last_name": "Дмитриев",
+  "email": "pankrat_2019@example.com",
+  "phone": "8 316 462 2028",
+  "birth_date": "1960-10-14",
+  "gender": "female",
+  "registration_date": "2024-11-02T21:50:02.338234",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-174A6A118F",
+  "purchase_location": {
+    "store_id": "str-10",
+    "store_name": "Большая Пикча — Магазин на ул. Вишневая",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Енисейск",
+    "street": "наб. Колхозная",
+    "house": "83",
+    "postal_code": "859582"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Енисейск",
+    "street": "наб. Привокзальная",
+    "house": "75",
+    "apartment": "88",
+    "postal_code": "422585"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1061",
+  "name": "Груши Конференция",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сочные зеленые груши",
+  "kbju": {
+    "calories": 363.4,
+    "protein": 21.6,
+    "fat": 14.2,
+    "carbohydrates": 10.6
+  },
+  "price": 121.07,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 12,
+  "is_organic": true,
+  "barcode": "1626985053818",
+  "manufacturer": {
+    "name": "Самсонов Лтд",
+    "country": "Россия",
+    "website": "https://npo.org",
+    "inn": "6906274549"
+  }
+}

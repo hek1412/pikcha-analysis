@@ -1,0 +1,127 @@
+{
+  "purchase_id": "ord-00075",
+  "customer": {
+    "customer_id": "cus-1024",
+    "first_name": "Федот",
+    "last_name": "Щукина",
+    "email": "ilarionmiheev@example.org",
+    "phone": "+70683309351",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-F618679025"
+  },
+  "store": {
+    "store_id": "str-36",
+    "store_name": "Маленькая Пикча — Магазин на бул. Невского",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Медногорск",
+      "street": "алл. Набережная",
+      "house": "5",
+      "postal_code": "568397",
+      "coordinates": {
+        "latitude": 27.3794465,
+        "longitude": 113.998732
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1040",
+      "name": "Молоко 3.2%",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "л",
+      "price_per_unit": 99.27,
+      "total_price": 198.54,
+      "kbju": {
+        "calories": 53.6,
+        "protein": 10.1,
+        "fat": 10.3,
+        "carbohydrates": 35.6
+      },
+      "manufacturer": {
+        "name": "Гришин и партнеры",
+        "country": "Россия",
+        "website": "https://setevaja.org",
+        "inn": "9269814089"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 446.58,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    },
+    {
+      "product_id": "prd-1092",
+      "name": "Салат айсберг",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 84.39,
+      "total_price": 253.17,
+      "kbju": {
+        "calories": 102.9,
+        "protein": 12.0,
+        "fat": 13.8,
+        "carbohydrates": 11.2
+      },
+      "manufacturer": {
+        "name": "ОАО «Кулаков Гущина»",
+        "country": "Россия",
+        "website": "https://guljaeva.info",
+        "inn": "1224062769"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Маффин шоколадный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 139.09,
+      "total_price": 417.27,
+      "kbju": {
+        "calories": 135.1,
+        "protein": 3.3,
+        "fat": 2.2,
+        "carbohydrates": 54.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Воронцова-Михайлов»",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "1749214779"
+      }
+    }
+  ],
+  "total_amount": 1315.56,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Туруханск",
+    "street": "пер. Дачный",
+    "house": "2",
+    "apartment": "24",
+    "postal_code": "943707"
+  },
+  "purchase_datetime": "2025-09-22T15:27:02.396272"
+}

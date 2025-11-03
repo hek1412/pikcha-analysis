@@ -1,0 +1,24 @@
+{
+  "id": "prd-1084",
+  "name": "Огурцы свежие",
+  "group": "🥦 Овощи и зелень",
+  "description": "Парниковые огурцы",
+  "kbju": {
+    "calories": 387.4,
+    "protein": 1.9,
+    "fat": 13.1,
+    "carbohydrates": 47.4
+  },
+  "price": 166.92,
+  "unit": "кг",
+  "origin_country": "Беларусь",
+  "expiry_days": 10,
+  "is_organic": false,
+  "barcode": "9687180300420",
+  "manufacturer": {
+    "name": "РАО «Фомин-Ефремов»",
+    "country": "Россия",
+    "website": "https://ignatova.net",
+    "inn": "6627924599"
+  }
+}

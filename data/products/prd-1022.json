@@ -1,0 +1,24 @@
+{
+  "id": "prd-1022",
+  "name": "Свинина корейка",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Свиная корейка для жарки",
+  "kbju": {
+    "calories": 313.3,
+    "protein": 10.7,
+    "fat": 16.8,
+    "carbohydrates": 9.7
+  },
+  "price": 454.18,
+  "unit": "кг",
+  "origin_country": "Казахстан",
+  "expiry_days": 9,
+  "is_organic": true,
+  "barcode": "2734023302350",
+  "manufacturer": {
+    "name": "Яковлева Лтд",
+    "country": "Россия",
+    "website": "https://novosibirskenergosbit.info",
+    "inn": "1735875996"
+  }
+}

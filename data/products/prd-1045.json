@@ -1,0 +1,24 @@
+{
+  "id": "prd-1045",
+  "name": "Йогурт питьевой",
+  "group": "🥛 Молочные продукты",
+  "description": "Йогурт с фруктовым наполнителем",
+  "kbju": {
+    "calories": 311.7,
+    "protein": 6.8,
+    "fat": 10.1,
+    "carbohydrates": 5.7
+  },
+  "price": 63.2,
+  "unit": "бутылка",
+  "origin_country": "Беларусь",
+  "expiry_days": 23,
+  "is_organic": false,
+  "barcode": "5933444836407",
+  "manufacturer": {
+    "name": "ОАО «Лаврентьев-Копылова»",
+    "country": "Россия",
+    "website": "https://rao.org",
+    "inn": "6464616857"
+  }
+}

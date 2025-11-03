@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00108",
+  "customer": {
+    "customer_id": "cus-1028",
+    "first_name": "Святослав",
+    "last_name": "Никифорова",
+    "email": "ninel89@example.net",
+    "phone": "8 015 565 28 81",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-E36241FEDB"
+  },
+  "store": {
+    "store_id": "str-21",
+    "store_name": "Большая Пикча — Магазин на пер. Северный",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "д. Курган",
+      "street": "ш. Кирпичное",
+      "house": "199",
+      "postal_code": "707758",
+      "coordinates": {
+        "latitude": 83.6501215,
+        "longitude": -80.450832
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1045",
+      "name": "Йогурт питьевой",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "бутылка",
+      "price_per_unit": 63.2,
+      "total_price": 63.2,
+      "kbju": {
+        "calories": 311.7,
+        "protein": 6.8,
+        "fat": 10.1,
+        "carbohydrates": 5.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Лаврентьев-Копылова»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6464616857"
+      }
+    },
+    {
+      "product_id": "prd-1059",
+      "name": "Творожная масса с изюмом",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 128.69,
+      "total_price": 128.69,
+      "kbju": {
+        "calories": 81.5,
+        "protein": 23.7,
+        "fat": 3.0,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Инк",
+        "country": "Россия",
+        "website": "https://gruppa.biz",
+        "inn": "0928825190"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Бублики традиционные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 101.13,
+      "total_price": 303.39,
+      "kbju": {
+        "calories": 346.7,
+        "protein": 6.7,
+        "fat": 18.3,
+        "carbohydrates": 40.2
+      },
+      "manufacturer": {
+        "name": "ОТП Банк",
+        "country": "Россия",
+        "website": "https://zao.net",
+        "inn": "5262234073"
+      }
+    },
+    {
+      "product_id": "prd-1033",
+      "name": "Бедро куриное",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 269.65,
+      "total_price": 539.3,
+      "kbju": {
+        "calories": 164.6,
+        "protein": 6.8,
+        "fat": 2.4,
+        "carbohydrates": 6.3
+      },
+      "manufacturer": {
+        "name": "ОАО «Харитонов, Рыбаков и Мельников»",
+        "country": "Россия",
+        "website": "https://mts-bank.net",
+        "inn": "4766488645"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Багет французский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 142.13,
+      "total_price": 142.13,
+      "kbju": {
+        "calories": 369.8,
+        "protein": 9.8,
+        "fat": 10.7,
+        "carbohydrates": 28.5
+      },
+      "manufacturer": {
+        "name": "РАО «Суханов-Воробьев»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "9338257411"
+      }
+    }
+  ],
+  "total_amount": 1176.71,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Кашира",
+    "street": "наб. Зои Космодемьянской",
+    "house": "96",
+    "apartment": "12",
+    "postal_code": "796899"
+  },
+  "purchase_datetime": "2025-09-12T19:39:02.413576"
+}

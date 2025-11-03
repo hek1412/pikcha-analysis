@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00086",
+  "customer": {
+    "customer_id": "cus-1028",
+    "first_name": "Святослав",
+    "last_name": "Никифорова",
+    "email": "ninel89@example.net",
+    "phone": "8 015 565 28 81",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-E36241FEDB"
+  },
+  "store": {
+    "store_id": "str-18",
+    "store_name": "Большая Пикча — Магазин на пр. Специалистов",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "клх Краснокамск",
+      "street": "бул. Энергетический",
+      "house": "7/9",
+      "postal_code": "621097",
+      "coordinates": {
+        "latitude": -9.85449,
+        "longitude": -47.266943
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1031",
+      "name": "Креветки королевские",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 471.93,
+      "total_price": 1415.79,
+      "kbju": {
+        "calories": 256.0,
+        "protein": 20.0,
+        "fat": 4.1,
+        "carbohydrates": 49.1
+      },
+      "manufacturer": {
+        "name": "Юг Руси",
+        "country": "Россия",
+        "website": "https://bashkirskaja.net",
+        "inn": "8860292375"
+      }
+    },
+    {
+      "product_id": "prd-1027",
+      "name": "Фасоль красная",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "банка",
+      "price_per_unit": 96.75,
+      "total_price": 96.75,
+      "kbju": {
+        "calories": 186.9,
+        "protein": 19.7,
+        "fat": 18.7,
+        "carbohydrates": 30.0
+      },
+      "manufacturer": {
+        "name": "Евроцемент груп",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "3137048874"
+      }
+    },
+    {
+      "product_id": "prd-1070",
+      "name": "Гранат",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 197.64,
+      "total_price": 197.64,
+      "kbju": {
+        "calories": 268.6,
+        "protein": 13.6,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "РАО «Гаврилов Быков»",
+        "country": "Россия",
+        "website": "https://oao.info",
+        "inn": "1063575140"
+      }
+    }
+  ],
+  "total_amount": 1710.18,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Кашира",
+    "street": "наб. Зои Космодемьянской",
+    "house": "96",
+    "apartment": "12",
+    "postal_code": "796899"
+  },
+  "purchase_datetime": "2025-09-14T05:20:02.402368"
+}

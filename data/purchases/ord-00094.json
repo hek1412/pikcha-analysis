@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00094",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Парамон",
+    "last_name": "Большаков",
+    "email": "rjabovdorofe@example.com",
+    "phone": "+7 (556) 870-0511",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-2139A14D90"
+  },
+  "store": {
+    "store_id": "str-31",
+    "store_name": "Маленькая Пикча — Магазин на пр. Правды",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "п. Плесецк",
+      "street": "ш. Киевское",
+      "house": "6",
+      "postal_code": "352491",
+      "coordinates": {
+        "latitude": -43.175736,
+        "longitude": 79.155368
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1011",
+      "name": "Хлебцы ржаные",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 126.53,
+      "total_price": 379.59,
+      "kbju": {
+        "calories": 185.1,
+        "protein": 4.3,
+        "fat": 14.6,
+        "carbohydrates": 56.6
+      },
+      "manufacturer": {
+        "name": "ООО «Шаров, Ефимова и Князев»",
+        "country": "Россия",
+        "website": "https://smirnova.edu",
+        "inn": "4709929010"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Печенье овсяное",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 149.54,
+      "total_price": 149.54,
+      "kbju": {
+        "calories": 196.4,
+        "protein": 21.5,
+        "fat": 12.7,
+        "carbohydrates": 3.7
+      },
+      "manufacturer": {
+        "name": "АО «Лазарева Горбачева»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "5333106456"
+      }
+    },
+    {
+      "product_id": "prd-1078",
+      "name": "Черешня",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 470.07,
+      "total_price": 470.07,
+      "kbju": {
+        "calories": 236.9,
+        "protein": 24.9,
+        "fat": 2.0,
+        "carbohydrates": 59.5
+      },
+      "manufacturer": {
+        "name": "ЗАО «Федоров Сорокин»",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "6640406768"
+      }
+    }
+  ],
+  "total_amount": 999.2,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Котельнич",
+    "street": "пр. Клубный",
+    "house": "7",
+    "apartment": "88",
+    "postal_code": "914033"
+  },
+  "purchase_datetime": "2025-09-04T02:46:02.405995"
+}

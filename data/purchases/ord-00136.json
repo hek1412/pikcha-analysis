@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00136",
+  "customer": {
+    "customer_id": "cus-1038",
+    "first_name": "Фотий",
+    "last_name": "Фролов",
+    "email": "zahar26@example.com",
+    "phone": "8 039 849 93 43",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-DB5AF5AC07"
+  },
+  "store": {
+    "store_id": "str-32",
+    "store_name": "Маленькая Пикча — Магазин на ул. Фадеева",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Рубцовск",
+      "street": "ул. Ореховая",
+      "house": "3",
+      "postal_code": "777489",
+      "coordinates": {
+        "latitude": 18.678726,
+        "longitude": 113.185566
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1080",
+      "name": "Картофель",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 37.04,
+      "total_price": 37.04,
+      "kbju": {
+        "calories": 55.1,
+        "protein": 4.2,
+        "fat": 10.4,
+        "carbohydrates": 43.5
+      },
+      "manufacturer": {
+        "name": "ИП «Семенова, Логинов и Красильникова»",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7363145802"
+      }
+    },
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 592.68,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    }
+  ],
+  "total_amount": 629.72,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Кунгур",
+    "street": "ш. Победы",
+    "house": "2",
+    "apartment": "84",
+    "postal_code": "209153"
+  },
+  "purchase_datetime": "2025-10-24T16:51:02.428917"
+}

@@ -1,0 +1,148 @@
+{
+  "purchase_id": "ord-00102",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Фока",
+    "last_name": "Некрасов",
+    "email": "david_15@example.com",
+    "phone": "+72571730078",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-8D03700CFF"
+  },
+  "store": {
+    "store_id": "str-38",
+    "store_name": "Маленькая Пикча — Магазин на пр. Новгородский",
+    "store_network": "Маленькая Пикча",
+    "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Вилюйск",
+      "street": "пр. Энтузиастов",
+      "house": "4/4",
+      "postal_code": "769240",
+      "coordinates": {
+        "latitude": -50.73,
+        "longitude": -148.760749
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Багет французский",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 142.13,
+      "total_price": 284.26,
+      "kbju": {
+        "calories": 369.8,
+        "protein": 9.8,
+        "fat": 10.7,
+        "carbohydrates": 28.5
+      },
+      "manufacturer": {
+        "name": "РАО «Суханов-Воробьев»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "9338257411"
+      }
+    },
+    {
+      "product_id": "prd-1020",
+      "name": "Куриная грудка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "кг",
+      "price_per_unit": 313.9,
+      "total_price": 313.9,
+      "kbju": {
+        "calories": 322.8,
+        "protein": 1.8,
+        "fat": 18.5,
+        "carbohydrates": 9.2
+      },
+      "manufacturer": {
+        "name": "НПО «Емельянов Калашников»",
+        "country": "Россия",
+        "website": "https://ao.com",
+        "inn": "2155040976"
+      }
+    },
+    {
+      "product_id": "prd-1064",
+      "name": "Мандарины",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 131.09,
+      "total_price": 393.27,
+      "kbju": {
+        "calories": 358.4,
+        "protein": 19.2,
+        "fat": 9.8,
+        "carbohydrates": 32.4
+      },
+      "manufacturer": {
+        "name": "Русагро",
+        "country": "Россия",
+        "website": "https://teterin.info",
+        "inn": "1617142606"
+      }
+    },
+    {
+      "product_id": "prd-1085",
+      "name": "Помидоры",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 200.95,
+      "total_price": 401.9,
+      "kbju": {
+        "calories": 328.7,
+        "protein": 7.8,
+        "fat": 8.3,
+        "carbohydrates": 7.5
+      },
+      "manufacturer": {
+        "name": "РАО «Копылова, Голубев и Кошелева»",
+        "country": "Россия",
+        "website": "https://angk.com",
+        "inn": "6823136556"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Печенье овсяное",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "упаковка",
+      "price_per_unit": 149.54,
+      "total_price": 448.62,
+      "kbju": {
+        "calories": 196.4,
+        "protein": 21.5,
+        "fat": 12.7,
+        "carbohydrates": 3.7
+      },
+      "manufacturer": {
+        "name": "АО «Лазарева Горбачева»",
+        "country": "Россия",
+        "website": "https://ao.ru",
+        "inn": "5333106456"
+      }
+    }
+  ],
+  "total_amount": 1841.95,
+  "payment_method": "online_wallet",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Плесецк",
+    "street": "пр. Орловский",
+    "house": "3/7",
+    "apartment": "49",
+    "postal_code": "520604"
+  },
+  "purchase_datetime": "2025-09-03T06:43:02.409533"
+}

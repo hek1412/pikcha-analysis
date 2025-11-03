@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1026",
+  "first_name": "Кирилл",
+  "last_name": "Мухин",
+  "email": "nikon66@example.org",
+  "phone": "8 (182) 159-0186",
+  "birth_date": "1992-07-14",
+  "gender": "female",
+  "registration_date": "2024-12-01T21:50:02.346308",
+  "is_loyalty_member": false,
+  "loyalty_card_number": "LOYAL-B8EDB35EDD",
+  "purchase_location": {
+    "store_id": "str-27",
+    "store_name": "Большая Пикча — Магазин на пр. Дарвина",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "country": "Россия",
+    "city": "клх Красноселькуп",
+    "street": "алл. Металлистов",
+    "house": "9/2",
+    "postal_code": "379326"
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Красноселькуп",
+    "street": "наб. Высокая",
+    "house": "1",
+    "apartment": "103",
+    "postal_code": "203182"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1090",
+  "name": "Цветная капуста",
+  "group": "🥦 Овощи и зелень",
+  "description": "Белая цветная капуста",
+  "kbju": {
+    "calories": 160.3,
+    "protein": 9.1,
+    "fat": 13.0,
+    "carbohydrates": 9.2
+  },
+  "price": 165.68,
+  "unit": "кг",
+  "origin_country": "Россия",
+  "expiry_days": 7,
+  "is_organic": true,
+  "barcode": "6991586089975",
+  "manufacturer": {
+    "name": "РАО «Некрасова, Казаков и Муравьев»",
+    "country": "Россия",
+    "website": "https://ooo.info",
+    "inn": "8629254037"
+  }
+}

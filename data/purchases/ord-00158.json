@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00158",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Аполлинарий",
+    "last_name": "Елисеев",
+    "email": "sokrat19@example.net",
+    "phone": "8 837 673 0378",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-733A47FA3F"
+  },
+  "store": {
+    "store_id": "str-16",
+    "store_name": "Большая Пикча — Магазин на ш. Гафури",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Касимов",
+      "street": "ул. Микрорайон",
+      "house": "4/2",
+      "postal_code": "937871",
+      "coordinates": {
+        "latitude": 68.629775,
+        "longitude": 61.305904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1066",
+      "name": "Виноград зеленый",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 296.34,
+      "total_price": 889.02,
+      "kbju": {
+        "calories": 323.2,
+        "protein": 19.8,
+        "fat": 12.3,
+        "carbohydrates": 3.1
+      },
+      "manufacturer": {
+        "name": "Гала-Форм",
+        "country": "Россия",
+        "website": "https://pahomov.biz",
+        "inn": "9132922883"
+      }
+    },
+    {
+      "product_id": "prd-1035",
+      "name": "Сосиски молочные",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "упаковка",
+      "price_per_unit": 237.5,
+      "total_price": 475.0,
+      "kbju": {
+        "calories": 299.2,
+        "protein": 4.5,
+        "fat": 5.3,
+        "carbohydrates": 50.0
+      },
+      "manufacturer": {
+        "name": "ИП «Колесникова»",
+        "country": "Россия",
+        "website": "https://ao.org",
+        "inn": "9911216737"
+      }
+    }
+  ],
+  "total_amount": 1364.02,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Рубцовск",
+    "street": "ш. Гаражное",
+    "house": "661",
+    "apartment": "71",
+    "postal_code": "926801"
+  },
+  "purchase_datetime": "2025-08-12T13:28:02.440021"
+}

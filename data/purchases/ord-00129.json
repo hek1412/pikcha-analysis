@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00129",
+  "customer": {
+    "customer_id": "cus-1013",
+    "first_name": "Чеслав",
+    "last_name": "Гурьева",
+    "email": "lebedevviktorin@example.net",
+    "phone": "+7 (336) 832-01-44",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-9FDC85AE0E"
+  },
+  "store": {
+    "store_id": "str-24",
+    "store_name": "Большая Пикча — Магазин на пер. Смоленский",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Абинск",
+      "street": "ул. Подлесная",
+      "house": "2",
+      "postal_code": "747429",
+      "coordinates": {
+        "latitude": -61.394884,
+        "longitude": -97.912775
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Пряники медовые",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "упаковка",
+      "price_per_unit": 148.86,
+      "total_price": 148.86,
+      "kbju": {
+        "calories": 277.0,
+        "protein": 8.6,
+        "fat": 9.6,
+        "carbohydrates": 6.0
+      },
+      "manufacturer": {
+        "name": "Абрамова и партнеры",
+        "country": "Россия",
+        "website": "https://zao.biz",
+        "inn": "1442836882"
+      }
+    },
+    {
+      "product_id": "prd-1061",
+      "name": "Груши Конференция",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "кг",
+      "price_per_unit": 121.07,
+      "total_price": 242.14,
+      "kbju": {
+        "calories": 363.4,
+        "protein": 21.6,
+        "fat": 14.2,
+        "carbohydrates": 10.6
+      },
+      "manufacturer": {
+        "name": "Самсонов Лтд",
+        "country": "Россия",
+        "website": "https://npo.org",
+        "inn": "6906274549"
+      }
+    }
+  ],
+  "total_amount": 391.0,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Тольятти",
+    "street": "алл. Логовая",
+    "house": "296",
+    "apartment": "97",
+    "postal_code": "809778"
+  },
+  "purchase_datetime": "2025-09-11T21:24:02.425143"
+}

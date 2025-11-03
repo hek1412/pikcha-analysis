@@ -1,0 +1,85 @@
+{
+  "purchase_id": "ord-00038",
+  "customer": {
+    "customer_id": "cus-1006",
+    "first_name": "Марк",
+    "last_name": "Дементьев",
+    "email": "molchanovnazar@example.org",
+    "phone": "+7 249 133 19 74",
+    "is_loyalty_member": false,
+    "loyalty_card_number": "LOYAL-11AD2EC30E"
+  },
+  "store": {
+    "store_id": "str-07",
+    "store_name": "Большая Пикча — Магазин на алл. Новгородская",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "с. Змеиногорск",
+      "street": "ш. 1 Мая",
+      "house": "567",
+      "postal_code": "234466",
+      "coordinates": {
+        "latitude": 17.5469485,
+        "longitude": 100.986353
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Слойка с яблоком",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 75.24,
+      "total_price": 225.72,
+      "kbju": {
+        "calories": 348.5,
+        "protein": 22.0,
+        "fat": 13.4,
+        "carbohydrates": 56.7
+      },
+      "manufacturer": {
+        "name": "ОАО «Власова»",
+        "country": "Россия",
+        "website": "https://krjukova.net",
+        "inn": "6076612834"
+      }
+    },
+    {
+      "product_id": "prd-1050",
+      "name": "Творожок глазированный",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 39.39,
+      "total_price": 39.39,
+      "kbju": {
+        "calories": 96.1,
+        "protein": 1.0,
+        "fat": 18.2,
+        "carbohydrates": 27.1
+      },
+      "manufacturer": {
+        "name": "ОАО «Котова-Александрова»",
+        "country": "Россия",
+        "website": "https://npo.biz",
+        "inn": "7448951131"
+      }
+    }
+  ],
+  "total_amount": 265.11,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Змеиногорск",
+    "street": "наб. Малиновая",
+    "house": "953",
+    "apartment": "17",
+    "postal_code": "225991"
+  },
+  "purchase_datetime": "2025-09-27T21:49:02.375048"
+}

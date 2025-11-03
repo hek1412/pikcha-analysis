@@ -1,0 +1,24 @@
+{
+  "id": "prd-1068",
+  "name": "Малина свежая",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Лесная малина",
+  "kbju": {
+    "calories": 56.4,
+    "protein": 4.6,
+    "fat": 6.4,
+    "carbohydrates": 21.2
+  },
+  "price": 358.17,
+  "unit": "упаковка",
+  "origin_country": "Беларусь",
+  "expiry_days": 27,
+  "is_organic": false,
+  "barcode": "2543249610695",
+  "manufacturer": {
+    "name": "АО «Сысоева, Емельянов и Дьячков»",
+    "country": "Россия",
+    "website": "https://npo.ru",
+    "inn": "0706144359"
+  }
+}

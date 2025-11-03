@@ -1,0 +1,106 @@
+{
+  "purchase_id": "ord-00096",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Мариан",
+    "last_name": "Уварова",
+    "email": "anzhelika_1974@example.net",
+    "phone": "+7 677 965 1553",
+    "is_loyalty_member": true,
+    "loyalty_card_number": "LOYAL-7A98EBFED1"
+  },
+  "store": {
+    "store_id": "str-01",
+    "store_name": "Большая Пикча — Магазин на наб. Аэродромная",
+    "store_network": "Большая Пикча",
+    "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+    "location": {
+      "country": "Россия",
+      "city": "к. Калачинск",
+      "street": "пер. Черняховского",
+      "house": "4",
+      "postal_code": "231224",
+      "coordinates": {
+        "latitude": -34.046527,
+        "longitude": -173.353438
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1034",
+      "name": "Колбаса докторская",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 511.56,
+      "total_price": 1534.68,
+      "kbju": {
+        "calories": 150.8,
+        "protein": 21.1,
+        "fat": 12.3,
+        "carbohydrates": 30.6
+      },
+      "manufacturer": {
+        "name": "ЗАО «Кудряшов, Алексеев и Савельев»",
+        "country": "Россия",
+        "website": "https://oao.edu",
+        "inn": "4400278178"
+      }
+    },
+    {
+      "product_id": "prd-1075",
+      "name": "Персики",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "кг",
+      "price_per_unit": 229.63,
+      "total_price": 688.89,
+      "kbju": {
+        "calories": 168.6,
+        "protein": 12.6,
+        "fat": 7.5,
+        "carbohydrates": 1.5
+      },
+      "manufacturer": {
+        "name": "АО «Устинова Сысоев»",
+        "country": "Россия",
+        "website": "https://nova.ru",
+        "inn": "9950617205"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Кекс ванильный",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 136.83,
+      "total_price": 273.66,
+      "kbju": {
+        "calories": 261.3,
+        "protein": 15.0,
+        "fat": 7.6,
+        "carbohydrates": 44.4
+      },
+      "manufacturer": {
+        "name": "ООО «Емельянова-Кузьмин»",
+        "country": "Россия",
+        "website": "https://ooo.ru",
+        "inn": "6384971389"
+      }
+    }
+  ],
+  "total_amount": 2497.23,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Усть-Кут",
+    "street": "алл. Главная",
+    "house": "4",
+    "apartment": "80",
+    "postal_code": "921868"
+  },
+  "purchase_datetime": "2025-08-14T07:01:02.406998"
+}
